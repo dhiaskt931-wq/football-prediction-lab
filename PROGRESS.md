@@ -1,13 +1,27 @@
 # Progress
 
-Status: **milestone 3 done, milestone 4 waits for Understat. Understat part of milestone 1 still open**
+Status: **milestone 5 done for Model A. Next: milestone 7 (SHAP + xg(shot)). Model B is possible**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
 ## Waiting for
-- **Understat was down on 17.12.2026** (maintenance page). Check it again at
-  the start of each session. Milestone 4 and the Understat part of
-  milestone 1 wait for it. Last check: 17.12.2026, still down.
+- **Understat: offline since 2 November 2026**, first noticed on 17.12.2026.
+  Check it again at the start of each session.
+  Last check: 17.12.2026 21:41, still down.
+- Decision: build Model B from the archived shots?
+
+## Archived Understat data for the Bundesliga (downloaded and checked 17.12.2026)
+In `data/raw/understat_archive/` (gitignored, private use only, don't republish).
+- `kaggle/`: match xG 2020/21 to 2025/26, 306 matches per season, complete.
+- `wayback/`: match xG 2017/18 to 2024/25, 306 matches per season, complete.
+  All 1,530 matches that are in both files have identical xG, goals and teams.
+- `worldfootballr/`: 88,214 shots. 2014/15 to 2024/25 nearly complete (305 or 306
+  matches per season), plus 27 matches of 2025/26. Has `lastAction`.
+  Goals match the final score in all 2,472 matches compared.
+  Shot xG adds up to match xG (typical difference 0, correlation 0.996).
+- Together: match xG for 2017/18 to 2025/26. No full shot data for 2025/26,
+  almost nothing for 2026/27.
+- Own goals are listed as shots of the player's own team (`OwnGoal`).
 
 ## Part A: my xG model
 - [ ] 1. Setup + shot data
@@ -15,13 +29,13 @@ Status: **milestone 3 done, milestone 4 waits for Understat. Understat part of m
   - [ ] Understat shots (loader written, NOT yet tested on real data)
 - [x] 2. Exploration + baseline (test log loss 0.2987; average 0.3290, StatsBomb 0.2704)
 - [x] 3. Model A (StatsBomb, detailed): XGBoost test log loss 0.2697, logistic 0.2733, StatsBomb 0.2693
-- [ ] 4. Model B (Understat, simpler)
-- [ ] 5. Evaluation (incl. experiment: men-only vs men+women)
-- [ ] 6. Drift check
-- [ ] 7. Explainability + export
+- [x] 5. Evaluation of Model A (comparison with Model B and Understat still open)
+- [ ] 7. Explainability + export (Model A)
+- [ ] 4. Model B (Understat, simpler): OPTIONAL, archived shots are there
+- [ ] 6. Drift check: waits for Model B
 
 ## Part B: Bundesliga prediction + paper betting
-- [ ] 8. Match data pipeline
+- [ ] 8. Match data pipeline (common xG table, independent of the source)
 - [ ] 9. Team ratings
 - [ ] 10. Match model
 - [ ] 11. Model evaluation
@@ -50,3 +64,8 @@ Status: **milestone 3 done, milestone 4 waits for Understat. Understat part of m
 - 2026-12-17: Milestone 3 done. XGBoost (200 trees, depth 3, min_child_weight 5),
   settings chosen on training matches only. Leak checks passed: no shared
   matches, shuffled goals give AUC 0.50.
+- 2026-12-17: Plan change because of the Understat outage (see CLAUDE.md).
+- 2026-12-17: Milestone 5 done. Model A is well calibrated (1,332 xG, 1,327 goals).
+  Freeze frame and location matter most, "under pressure" adds nothing measurable.
+  Men + women changes nothing measurable (0.2698 vs 0.2696): we stay with men only.
+  Known weakness: through balls are underrated (159 goals, 140 xG).

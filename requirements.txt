@@ -16,3 +16,4 @@ soccerdata
 python-dotenv
 jupyterlab
 pytest
+pyreadr  # reads the archived R file with Understat shots

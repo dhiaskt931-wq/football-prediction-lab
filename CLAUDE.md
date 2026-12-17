@@ -45,6 +45,35 @@ and statistics. I want to UNDERSTAND what I build, not just have it work.
   results, tests/ for the important logic.
 - Python, pandas, numpy, scikit-learn, xgboost, shap, scipy, matplotlib.
 
+## Plan change (17.12.2026): Understat is offline
+This section wins over anything older in this file.
+- Understat has been offline since 2 November 2026 (no announcement, cause
+  unconfirmed, no return date). Model A does not depend on it.
+- Order now: milestone 5 (Model A only), then milestone 7. No Understat
+  comparison until archived shots are approved and loaded.
+- Model B (milestone 4) is OPTIONAL: only if the archive has shot-level
+  Understat data. Otherwise Part B uses match xG directly.
+- Milestone 6 (drift check) needs Understat shots, so it waits for Model B.
+- Archive downloads: show me the findings first and wait for my OK.
+- Current season (needed at milestone 14): decide later. Understat if it is
+  back, otherwise a paid API (e.g. Sportmonks).
+
+### Part B must not depend on one xG source
+Every source is converted into ONE common table, one row per team per match.
+Ratings and match models only ever read this table:
+`source, source_match_id, league, season, match_date, team, opponent,
+is_home, goals, xg`
+- `source` is stored with every row, e.g. `model_b`, `understat_archive`,
+  `sportmonks`. Never mix sources silently.
+- Team names are translated to the project's own names while loading.
+- Adding a source = writing one loader. Nothing else changes.
+
+### Planned, don't build yet: calibration between xG sources
+If we ever switch source, compare old and new on overlapping seasons (e.g.
+2024/25 and 2025/26), match by match. Check the average level, the spread and
+single teams, then adjust the new source so team ratings don't jump.
+Fit the adjustment only on matches before the ones it is used for (no leakage).
+
 ## Milestones
 
 ### PART A: my xG model

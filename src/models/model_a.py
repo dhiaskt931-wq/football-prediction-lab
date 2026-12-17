@@ -57,16 +57,20 @@ class LogisticA(BaselineXG):
 
 
 class XGBoostA(BaselineXG):
-    features = FEATURES
-
-    def __init__(self, n_trees=300, max_depth=4, min_child_weight=20):
+    # Defaults = the winner of the practice exams in milestone 3
+    def __init__(
+        self, n_trees=200, max_depth=3, min_child_weight=5, features=FEATURES, seed=0
+    ):
+        self.features = list(features)
+        self.seed = seed
         self.n_trees = n_trees
         self.max_depth = max_depth
         self.min_child_weight = min_child_weight
 
     def make_estimator(self):
+        categories = [f for f in self.features if f in CONTEXT_CATEGORIES]
         columns = make_column_transformer(
-            (_one_column_per_category(), CONTEXT_CATEGORIES),
+            (_one_column_per_category(), categories),
             remainder="passthrough",
             verbose_feature_names_out=False,
         )
@@ -77,7 +81,7 @@ class XGBoostA(BaselineXG):
             learning_rate=LEARNING_RATE,
             subsample=0.8,  # each tree sees 80% of the shots ...
             colsample_bytree=0.8,  # ... and 80% of the columns: less memorising
-            random_state=0,
+            random_state=self.seed,
         )
         return make_pipeline(columns, trees)
 
