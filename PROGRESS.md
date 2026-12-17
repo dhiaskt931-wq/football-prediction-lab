@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 11 done. Next: milestone 12 (value rule + backtest)**
+Status: **milestone 12 done. Next: milestone 13 (coach changes)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -53,7 +53,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 10. Match model: Poisson + Dixon-Coles (factor 1.035, rho -0.141), `python -m src.pipeline.build_predictions`
 - [x] 11. Model evaluation: walk-forward on 2021/22-2025/26, bookmakers clearly better
 - [x] 11b. Extra features (congestion, motivation): tested walk-forward, neither kept
-- [ ] 12. Value + backtest
+- [x] 12. Value + backtest: no edge shown (see reports/12_backtest_report.md)
 - [ ] 13. Experiment: coach changes
 - [ ] 14. Daily pipeline + paper betting
 - [ ] 15. Dashboard export
@@ -111,3 +111,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   play for" in the last 8 games): 1X2 -0.0004, O/U +0.0018 (range -0.0010 to 0.0048)
   -> dropped. It learned that such games have more goals (+10-12% per side), worth
   re-testing with more seasons. Note: 2021/22+ was used to judge these features.
+- 2026-12-17: Milestone 12 done. EV >= 5% at best pre-closing odds, 1 unit, 2021/22-2025/26.
+  1X2: 1,137 bets, ROI +0.6% (range -10.4% to +11.4%), CLV +1.3%, falling every season.
+  O/U: 892 bets, ROI -5.0% (range -12.1% to +2.0%), CLV -1.1%. Against Pinnacle pre-closing
+  odds CLV is -2%: "best odds" contain stale prices. Cheat-model check: +199% ROI (counting works).
