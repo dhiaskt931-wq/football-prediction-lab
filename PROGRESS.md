@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 10 done. Next: milestone 11 (walk-forward evaluation vs bookmakers)**
+Status: **milestone 11 done. Next: milestone 12 (value rule + backtest)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -48,7 +48,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 8. Match data pipeline: 2,871 matches (2017/18 to 13.12.2026), `python -m src.pipeline.build_matches`
 - [x] 9. Team ratings: Elo (k 20, home bonus 90) + xG attack/defence (half-life 120 days, strength 1), `python -m src.pipeline.build_ratings`
 - [x] 10. Match model: Poisson + Dixon-Coles (factor 1.035, rho -0.141), `python -m src.pipeline.build_predictions`
-- [ ] 11. Model evaluation
+- [x] 11. Model evaluation: walk-forward on 2021/22-2025/26, bookmakers clearly better
 - [ ] 12. Value + backtest
 - [ ] 13. Experiment: coach changes
 - [ ] 14. Daily pipeline + paper betting
@@ -94,3 +94,10 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - 2026-12-17: Milestone 10 done. Settings chosen on 2018/19-2020/21. There, Dixon-Coles
   fits draws (24.7% vs real 24.2%) much better than Poisson (21.9%). Over/under and
   BTTS are the same for both. 1X2 log loss 0.9873 vs 0.9891 (in-sample).
+- 2026-12-17: Milestone 11 done. First look at 2021/22-2025/26 (1,530 matches).
+  1X2 log loss: bookmakers (closing) 0.9719, Dixon-Coles xG 0.9863, Poisson 0.9901,
+  Dixon-Coles Elo 0.9926. Bookmakers better in every season, gap 0.014 (range 0.007-0.022).
+  Over/under: bookmakers 0.6462, model 0.6596, constant 0.6691.
+  BTTS: model barely beats a constant (gain 0.005, range -0.001 to 0.011).
+  xG ratings vs Elo: 0.006 better, but could be luck (range -0.003 to 0.016).
+  Biggest gaps to the bookmakers are often late-season games (rotation, motivation).
