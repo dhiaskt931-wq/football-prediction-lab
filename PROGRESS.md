@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 2 done, milestone 3 next. Understat part of milestone 1 still open**
+Status: **milestone 3 done, milestone 4 waits for Understat. Understat part of milestone 1 still open**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -14,7 +14,7 @@ Status: **milestone 2 done, milestone 3 next. Understat part of milestone 1 stil
   - [x] StatsBomb shots (3,961 matches, 100,864 shots without shoot-outs)
   - [ ] Understat shots (loader written, NOT yet tested on real data)
 - [x] 2. Exploration + baseline (test log loss 0.2987; average 0.3290, StatsBomb 0.2704)
-- [ ] 3. Model A (StatsBomb, detailed)
+- [x] 3. Model A (StatsBomb, detailed): XGBoost test log loss 0.2697, logistic 0.2733, StatsBomb 0.2693
 - [ ] 4. Model B (Understat, simpler)
 - [ ] 5. Evaluation (incl. experiment: men-only vs men+women)
 - [ ] 6. Drift check
@@ -46,3 +46,7 @@ Status: **milestone 2 done, milestone 3 next. Understat part of milestone 1 stil
   531 test matches (from 21.09.2019). Penalty value 0.770 (451 of 586).
 - Known data quirks: the La Liga data is mostly Barcelona matches (525 of 867).
   Corners are mostly logged as shots when they went in, so their goal rate is not real.
+- 2026-12-17: Decision: direct corners are left out of training and testing.
+- 2026-12-17: Milestone 3 done. XGBoost (200 trees, depth 3, min_child_weight 5),
+  settings chosen on training matches only. Leak checks passed: no shared
+  matches, shuffled goals give AUC 0.50.

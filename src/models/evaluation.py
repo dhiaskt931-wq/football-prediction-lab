@@ -1,5 +1,6 @@
 """Honest splitting and scoring, shared by all xG models."""
 
+import numpy as np
 import pandas as pd
 from sklearn.metrics import brier_score_loss, log_loss, roc_auc_score
 
@@ -15,6 +16,43 @@ def split_by_time(shots: pd.DataFrame, test_fraction: float = 0.2):
     train = shots[shots["match_date"] < cutoff].reset_index(drop=True)
     test = shots[shots["match_date"] >= cutoff].reset_index(drop=True)
     return train, test
+
+
+def practice_exams(train: pd.DataFrame, n_exams: int = 4):
+    """Split the TRAINING matches into several "learn on old, check on new" rounds.
+
+    Round 1 learns on the oldest part and checks on the next one, round 2 learns
+    on both and checks on the third one, and so on. Yields two row masks.
+    """
+    match_dates = train.groupby("match_id")["match_date"].first().sort_values()
+    position = np.linspace(0, len(match_dates), n_exams + 2).astype(int)[1:-1]
+    starts = [*match_dates.iloc[position], pd.Timestamp.max]
+    for start, end in zip(starts, starts[1:]):
+        learn = train["match_date"] < start
+        check = (train["match_date"] >= start) & (train["match_date"] < end)
+        yield learn, check
+
+
+def log_loss_gain(shots, old_xg, new_xg, repeats: int = 1000, seed: int = 0):
+    """How much lower is the log loss of new_xg, and could it be luck?
+
+    Draws whole matches again and again (bootstrap) and returns the gain with
+    the range that contains 95% of the repeats. If the range doesn't include 0,
+    luck in the choice of matches is an unlikely explanation.
+    """
+    goal = shots["is_goal"].to_numpy()
+
+    def loss(xg):
+        return -np.log(np.where(goal, xg, 1 - np.asarray(xg)))
+
+    gain = pd.Series(loss(old_xg) - loss(new_xg))
+    per_match = gain.groupby(shots["match_id"].to_numpy()).agg(["sum", "size"])
+    rng = np.random.default_rng(seed)
+    picks = rng.integers(0, len(per_match), (repeats, len(per_match)))
+    sums, sizes = per_match["sum"].to_numpy(), per_match["size"].to_numpy()
+    repeated = sums[picks].sum(axis=1) / sizes[picks].sum(axis=1)
+    low, high = np.percentile(repeated, [2.5, 97.5])
+    return {"gain": gain.mean(), "low": low, "high": high}
 
 
 def score(is_goal, xg) -> dict:

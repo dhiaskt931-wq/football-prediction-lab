@@ -118,6 +118,7 @@ and statistics. I want to UNDERSTAND what I build, not just have it work.
 - Never train on penalty shoot-outs (period 5): use `drop_shootouts()`.
 - Train the baseline and Model A on MEN'S matches only (the predictions are
   for the men's Bundesliga). Women's shots stay in the dataset (`gender`).
+- Direct corners are left out of Model A (logged mostly when they went in).
 - Penalties get one fixed xG: the in-match goal rate of men's TRAINING
   matches. They are not part of the distance + angle model.
 - Test on the newest 20% of matches, whole matches only (`split_by_time()`).

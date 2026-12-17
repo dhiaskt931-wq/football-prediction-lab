@@ -1,5 +1,7 @@
 """One look for all charts of the project."""
 
+import json
+
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 
@@ -54,3 +56,24 @@ def draw_attacking_half(ax, color=INK_SOFT) -> None:
     ax.plot(40, 108, "o", color=color, ms=3)
     ax.set_aspect("equal")
     ax.axis("off")
+
+
+def draw_shot(ax, shot) -> None:
+    """One shot from above: cone to the goal, defenders, keeper, teammates."""
+    draw_attacking_half(ax, color=AXIS)
+    ax.fill([shot["y"], 36, 44], [shot["x"], 120, 120], color=BLUE, alpha=0.12, lw=0)
+    groups = {"Teammate": [], "Defender": [], "Keeper": []}
+    for p in json.loads(shot["freeze_frame"]):
+        if p["teammate"]:
+            groups["Teammate"].append(p["location"])
+        elif p["position"]["name"] == "Goalkeeper":
+            groups["Keeper"].append(p["location"])
+        else:
+            groups["Defender"].append(p["location"])
+    looks = {"Teammate": (BLUE, "o"), "Defender": (ORANGE, "o"), "Keeper": (ORANGE, "s")}
+    for name, places in groups.items():
+        color, marker = looks[name]
+        if places:
+            xs, ys = zip(*places)
+            ax.scatter(ys, xs, s=70, c=color, marker=marker, ec="white", lw=1.5, label=name, zorder=3)  # fmt: skip
+    ax.scatter(shot["y"], shot["x"], s=170, c=INK, marker="*", ec="white", lw=1, label="Shot", zorder=4)  # fmt: skip
