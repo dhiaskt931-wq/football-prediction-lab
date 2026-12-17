@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 9 done. Next: milestone 10 (Poisson / Dixon-Coles match model)**
+Status: **milestone 10 done. Next: milestone 11 (walk-forward evaluation vs bookmakers)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -47,7 +47,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 ## Part B: Bundesliga prediction + paper betting
 - [x] 8. Match data pipeline: 2,871 matches (2017/18 to 13.12.2026), `python -m src.pipeline.build_matches`
 - [x] 9. Team ratings: Elo (k 20, home bonus 90) + xG attack/defence (half-life 120 days, strength 1), `python -m src.pipeline.build_ratings`
-- [ ] 10. Match model
+- [x] 10. Match model: Poisson + Dixon-Coles (factor 1.035, rho -0.141), `python -m src.pipeline.build_predictions`
 - [ ] 11. Model evaluation
 - [ ] 12. Value + backtest
 - [ ] 13. Experiment: coach changes
@@ -91,3 +91,6 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   Known weaknesses: promoted teams swing a lot in their first weeks (Union 0-4 vs
   Leipzig, Aug 2019). After Xabi Alonso arrived (Oct 2022), both ratings needed
   until spring 2023 to show the change. No xG ratings in 2026/27 until milestone 14.
+- 2026-12-17: Milestone 10 done. Settings chosen on 2018/19-2020/21. There, Dixon-Coles
+  fits draws (24.7% vs real 24.2%) much better than Poisson (21.9%). Over/under and
+  BTTS are the same for both. 1X2 log loss 0.9873 vs 0.9891 (in-sample).
