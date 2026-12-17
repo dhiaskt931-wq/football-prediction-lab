@@ -68,6 +68,18 @@ is_home, goals, xg`
 - Team names are translated to the project's own names while loading.
 - Adding a source = writing one loader. Nothing else changes.
 
+### Odds and xG rules (decided at milestone 8)
+- CLV benchmark: Pinnacle closing odds where they exist, otherwise market
+  average closing odds. Pinnacle stops on 14.01.2026 and is missing in 2026/27.
+  Over/under closing odds only exist from 2019/20.
+- No odds for both teams to score: BTTS predictions are never backtested
+  against bookmakers.
+- Ratings use `understat_archive` xG. football-data's own xG (2026/27) is in
+  the common table as `football_data` but NOT used until milestone 14, after
+  comparing it with the 35 archived Understat matches of 2026/27.
+- Matches are paired across sources by season + home team + away team, never
+  by date alone (dates can differ by a day).
+
 ### Planned, don't build yet: calibration between xG sources
 If we ever switch source, compare old and new on overlapping seasons (e.g.
 2024/25 and 2025/26), match by match. Check the average level, the spread and

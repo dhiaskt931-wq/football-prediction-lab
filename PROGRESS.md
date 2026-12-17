@@ -1,6 +1,6 @@
 # Progress
 
-Status: **Part A done for Model A. Next: decide on Model B (milestone 4) or start Part B (milestone 8)**
+Status: **milestone 8 done. Next: milestone 9 (team ratings)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -23,6 +23,16 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   almost nothing for 2026/27.
 - Own goals are listed as shots of the player's own team (`OwnGoal`).
 
+## Known limits for Part B
+- **No BTTS odds** at football-data.co.uk: BTTS predictions can't be
+  backtested against bookmakers.
+- Pinnacle closing odds end on 14.01.2026, none in 2026/27. Where missing, CLV
+  uses market average closing odds.
+- Closing odds (market average, over/under) only from 2019/20. 2017/18 and
+  2018/19 only have Pinnacle closing odds for 1X2.
+- football-data's xG (2026/27) has an unknown origin. Compare it with the 35
+  archived Understat matches of 2026/27 at milestone 14, then decide.
+
 ## Part A: my xG model
 - [ ] 1. Setup + shot data
   - [x] StatsBomb shots (3,961 matches, 100,864 shots without shoot-outs)
@@ -35,7 +45,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [ ] 6. Drift check: waits for Model B
 
 ## Part B: Bundesliga prediction + paper betting
-- [ ] 8. Match data pipeline (common xG table, independent of the source)
+- [x] 8. Match data pipeline: 2,871 matches (2017/18 to 13.12.2026), `python -m src.pipeline.build_matches`
 - [ ] 9. Team ratings
 - [ ] 10. Match model
 - [ ] 11. Model evaluation
@@ -72,3 +82,6 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - 2026-12-17: Milestone 7 done. Two exported models (trained on all men's matches):
   full, and simple for shots without player positions (honest test log loss 0.2766).
   The simple one expects about 5% too many goals on the test matches (1,391 vs 1,327).
+- 2026-12-17: Milestone 8 done. All 2,754 matches 2017/18-2025/26 have xG and the same
+  score in both sources, except Union Berlin - Bochum 2024/25 (played 1-1,
+  awarded 0-2). St Pauli - Kiel 2024/25 is one day apart between the sources.

@@ -22,3 +22,6 @@ UNDERSTAT_LEAGUES = {
 }
 # Full form on purpose: "2021" could mean 2020/21 or 2021/22
 UNDERSTAT_SEASONS = [f"{y}-{y + 1}" for y in range(2021, 2027)]  # 2021/22 - 2026/27
+
+# Seasons are named by the year they start in: 2017 = 2017/18
+FIRST_SEASON = 2017
