@@ -33,6 +33,9 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - football-data's xG (2026/27) has an unknown origin. Compare it with the 35
   archived Understat matches of 2026/27 at milestone 14, then decide.
 
+## Open idea (needs API-Football)
+- Injuries, suspensions and confirmed lineups. Test them the same way as 11b.
+
 ## Part A: my xG model
 - [ ] 1. Setup + shot data
   - [x] StatsBomb shots (3,961 matches, 100,864 shots without shoot-outs)
@@ -49,6 +52,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 9. Team ratings: Elo (k 20, home bonus 90) + xG attack/defence (half-life 120 days, strength 1), `python -m src.pipeline.build_ratings`
 - [x] 10. Match model: Poisson + Dixon-Coles (factor 1.035, rho -0.141), `python -m src.pipeline.build_predictions`
 - [x] 11. Model evaluation: walk-forward on 2021/22-2025/26, bookmakers clearly better
+- [x] 11b. Extra features (congestion, motivation): tested walk-forward, neither kept
 - [ ] 12. Value + backtest
 - [ ] 13. Experiment: coach changes
 - [ ] 14. Daily pipeline + paper betting
@@ -101,3 +105,9 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   BTTS: model barely beats a constant (gain 0.005, range -0.001 to 0.011).
   xG ratings vs Elo: 0.006 better, but could be luck (range -0.003 to 0.016).
   Biggest gaps to the bookmakers are often late-season games (rotation, motivation).
+- 2026-12-17: Milestone 11b. Extra features, weights refitted walk-forward, kept only if the
+  log loss gain is beyond the luck range. Congestion (openfootball, CC0; complete only
+  2020/21-2024/25): 1X2 -0.0004, O/U -0.0041 -> dropped. Motivation ("nothing left to
+  play for" in the last 8 games): 1X2 -0.0004, O/U +0.0018 (range -0.0010 to 0.0048)
+  -> dropped. It learned that such games have more goals (+10-12% per side), worth
+  re-testing with more seasons. Note: 2021/22+ was used to judge these features.
