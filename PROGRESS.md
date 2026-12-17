@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 8 done. Next: milestone 9 (team ratings)**
+Status: **milestone 9 done. Next: milestone 10 (Poisson / Dixon-Coles match model)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -46,7 +46,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 
 ## Part B: Bundesliga prediction + paper betting
 - [x] 8. Match data pipeline: 2,871 matches (2017/18 to 13.12.2026), `python -m src.pipeline.build_matches`
-- [ ] 9. Team ratings
+- [x] 9. Team ratings: Elo (k 20, home bonus 90) + xG attack/defence (half-life 120 days, strength 1), `python -m src.pipeline.build_ratings`
 - [ ] 10. Match model
 - [ ] 11. Model evaluation
 - [ ] 12. Value + backtest
@@ -85,3 +85,9 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - 2026-12-17: Milestone 8 done. All 2,754 matches 2017/18-2025/26 have xG and the same
   score in both sources, except Union Berlin - Bochum 2024/25 (played 1-1,
   awarded 0-2). St Pauli - Kiel 2024/25 is one day apart between the sources.
+- 2026-12-17: Milestone 9 done. Settings chosen on 2018/19-2020/21 only. Error of the
+  next match's xG difference there: xG ratings 1.196, Elo 1.219, season average 1.268,
+  home advantage only 1.453. 2021/22+ not looked at yet.
+  Known weaknesses: promoted teams swing a lot in their first weeks (Union 0-4 vs
+  Leipzig, Aug 2019). After Xabi Alonso arrived (Oct 2022), both ratings needed
+  until spring 2023 to show the change. No xG ratings in 2026/27 until milestone 14.
