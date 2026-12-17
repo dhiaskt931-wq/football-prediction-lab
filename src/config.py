@@ -1,0 +1,24 @@
+"""Project-wide settings. Change leagues or folders here, nowhere else."""
+
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+DATA_DIR = ROOT / "data"
+RAW_DIR = DATA_DIR / "raw"  # downloaded files, never edited by hand
+PROCESSED_DIR = DATA_DIR / "processed"  # cleaned tables built from raw
+REPORTS_DIR = ROOT / "reports"
+
+# football-data.co.uk codes. Later: ["D1", "E0", "SP1", "I1", "F1"]
+LEAGUES = ["D1"]
+
+# The same leagues as they are called in the soccerdata library
+UNDERSTAT_LEAGUES = {
+    "D1": "GER-Bundesliga",
+    "E0": "ENG-Premier League",
+    "SP1": "ESP-La Liga",
+    "I1": "ITA-Serie A",
+    "F1": "FRA-Ligue 1",
+}
+# Full form on purpose: "2021" could mean 2020/21 or 2021/22
+UNDERSTAT_SEASONS = [f"{y}-{y + 1}" for y in range(2021, 2027)]  # 2021/22 - 2026/27

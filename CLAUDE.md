@@ -1,0 +1,130 @@
+# football-prediction-lab
+
+## About me
+I'm a 2nd-semester Technische Informatik student at BHT Berlin. I already
+built a Football Analytics Dashboard (FastAPI + React, StatsBomb data) and
+JobRadar (AI job search agent). This project is about machine learning
+and statistics. I want to UNDERSTAND what I build, not just have it work.
+
+## The big picture (in simple words)
+1. Train my own xG model ONCE on many past shots (old data is fine,
+   because what makes a good chance doesn't change over the years).
+2. Use the model on RECENT shots (after every matchday) to get each
+   team's xG for and against.
+3. Rate teams with their recent xG (attack + defence, recent matches
+   weighted more), so changes like a new coach show up quickly.
+4. Predict upcoming Bundesliga matches with a Poisson / Dixon-Coles model
+   (home/draw/away, over/under 2.5, both teams to score).
+5. Compare with bookmaker odds, run an honest walk-forward backtest, and
+   log PAPER bets only. No real money, no real betting features.
+6. Later: scale from the Bundesliga to the top 5 leagues.
+
+## Data sources (cache everything locally, be gentle with requests)
+- StatsBomb open data (via statsbombpy or kloppy): detailed shots incl.
+  body part, technique, assist type, under pressure, freeze frames
+  (positions of keeper and defenders). Mostly up to 2024.
+- Understat (via the soccerdata library): every shot in the top 5
+  leagues from 2014/15 to today, incl. the full current Bundesliga,
+  updated after every match. No official API: only download new matches,
+  cache everything, max once or twice a day.
+- football-data.co.uk CSVs: https://football-data.co.uk/mmz4281/YYMM/D1.csv
+  (YYMM e.g. 2627 = 2026/27; E0, SP1, I1, F1 for the other top leagues).
+  Results, match stats, odds from several bookmakers, closing odds ("C"
+  columns) and Pinnacle closing odds. Use 2017/18 to now.
+- Later: API-Football (free, upcoming fixtures) and The Odds API (free,
+  current odds). Keys only in .env, never committed.
+
+## Rules for the whole project
+- NO data leakage: every feature and prediction may only use information
+  known BEFORE that match. Always use time-based / walk-forward
+  evaluation, never random splits across time.
+- League-independent: the league list is a config value (start ["D1"]).
+- Paper betting only. No features for placing real bets.
+- Clean structure: data/ (gitignored), src/ (data, features, models,
+  backtest, pipeline), notebooks/ for exploration, reports/ for charts and
+  results, tests/ for the important logic.
+- Python, pandas, numpy, scikit-learn, xgboost, shap, scipy, matplotlib.
+
+## Milestones
+
+### PART A: my xG model
+1. Setup + shot data: load StatsBomb shots (all open competitions) and
+   Understat shots (Bundesliga, several seasons incl. the current one).
+   Cache them, show me how many shots we have and a sample row of each.
+2. Exploration + baseline: charts of goal rate by distance and angle;
+   first model with only distance + angle (logistic regression).
+3. Model A (StatsBomb, detailed): features like body part, technique,
+   first time, assist type, situation (open play / corner / free kick /
+   penalty / counter), under pressure, plus freeze-frame features
+   (defenders in the shooting cone, keeper distance and position).
+   Compare logistic regression vs XGBoost. Split by match, not by shot.
+4. Model B (Understat, simpler): only the features Understat has
+   (location, body part, situation, last action). Train on many seasons.
+5. Evaluation: log loss, Brier score, ROC AUC, calibration charts.
+   Compare Model A and B with each other, with StatsBomb's xG and with
+   Understat's xG. Show how much each feature group adds.
+   Extra experiment: men-only vs men+women (or gender as a feature). Does
+   it help or hurt on men's test matches?
+6. Drift check: train on older seasons, test calibration on the newest
+   Understat seasons (2025/26 + current). Does the model still hold up?
+7. Explainability: SHAP charts + a reusable xg(shot) function. Export
+   Model A for my dashboard's xG calculator (dashboard integration later).
+
+### PART B: Bundesliga prediction + paper-betting system
+8. Match data pipeline: football-data.co.uk results + odds (incl.
+   closing and Pinnacle) + match xG from my Model B applied to Understat
+   shots. Match team names across sources. Strict date ordering.
+9. Team ratings: Elo + recency-weighted xG attack/defence ratings, using
+   only past matches. Charts of ratings over time per team.
+10. Match model: Poisson first, then Dixon-Coles. Probabilities for
+    home/draw/away, over/under 2.5 and both teams to score.
+11. Model evaluation: walk-forward over past seasons. Compare my
+    probabilities with bookmaker probabilities (margin removed): log
+    loss, Brier, calibration.
+12. Value + backtest: expected value rule, flat stakes, best available
+    odds vs Pinnacle, ROI, closing line value (CLV), drawdown. Check for
+    leakage. Write an honest report in reports/.
+13. Experiment: coach changes. Collect Bundesliga coach-change dates and
+    test whether my ratings adapt faster than the odds (esp. over/under).
+14. Daily pipeline + paper betting: after every matchday, download new
+    data, update xG + ratings, predict the next round, compare with
+    current odds, and log virtual bets in a paper-bet log. Runnable with
+    one command and schedulable (Windows Task Scheduler).
+15. Dashboard export (later in my Football Analytics Dashboard): an API
+    or files with predictions, paper bets, ROI/CLV and model health.
+16. Scale to the top 5 leagues (E0, SP1, I1, F1) and compare results per
+    league.
+
+## How to work with me
+- One milestone at a time. Each ends with something I can see (a chart,
+  a table, a number).
+- Before coding a milestone, explain the idea simply with a football
+  example, and wait for my OK.
+- After each milestone: max 5 bullet points on how it works, 2–3 check
+  questions for me, and one small task I do myself (hints, not the
+  solution). Review my code afterwards.
+- Use notebooks for exploration, and move reusable logic into src/ with
+  tests.
+- Track progress in PROGRESS.md. One git commit per milestone.
+- Ask before big decisions or anything that downloads a lot of data.
+
+## At the start of each session
+- Read PROGRESS.md.
+- If it still lists Understat as down: check https://understat.com once
+  ("We will come back soon" = still down), tell me the result and update the
+  "Last check" line. The page has status 200 even when the site is down.
+
+## Data decisions
+- Never train on penalty shoot-outs (period 5): use `drop_shootouts()`.
+- Train the baseline and Model A on MEN'S matches only (the predictions are
+  for the men's Bundesliga). Women's shots stay in the dataset (`gender`).
+- Penalties get one fixed xG: the in-match goal rate of men's TRAINING
+  matches. They are not part of the distance + angle model.
+- Test on the newest 20% of matches, whole matches only (`split_by_time()`).
+- Shot totals: always show men and women separately.
+- Columns starting with `post_` are only known after the shot: never features.
+
+## Commands (Windows PowerShell)
+- Activate the environment: `.venv\Scripts\Activate.ps1`
+- Run tests: `.venv\Scripts\python -m pytest`
+- Settings (league list, folders): `src/config.py`
