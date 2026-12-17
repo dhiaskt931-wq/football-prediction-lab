@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 5 done for Model A. Next: milestone 7 (SHAP + xg(shot)). Model B is possible**
+Status: **Part A done for Model A. Next: decide on Model B (milestone 4) or start Part B (milestone 8)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -30,7 +30,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 2. Exploration + baseline (test log loss 0.2987; average 0.3290, StatsBomb 0.2704)
 - [x] 3. Model A (StatsBomb, detailed): XGBoost test log loss 0.2697, logistic 0.2733, StatsBomb 0.2693
 - [x] 5. Evaluation of Model A (comparison with Model B and Understat still open)
-- [ ] 7. Explainability + export (Model A)
+- [x] 7. Explainability + export (Model A): `xg(shot)` in `src/models/xg.py`, files in `exports/xg_model_a/`
 - [ ] 4. Model B (Understat, simpler): OPTIONAL, archived shots are there
 - [ ] 6. Drift check: waits for Model B
 
@@ -69,3 +69,6 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   Freeze frame and location matter most, "under pressure" adds nothing measurable.
   Men + women changes nothing measurable (0.2698 vs 0.2696): we stay with men only.
   Known weakness: through balls are underrated (159 goals, 140 xG).
+- 2026-12-17: Milestone 7 done. Two exported models (trained on all men's matches):
+  full, and simple for shots without player positions (honest test log loss 0.2766).
+  The simple one expects about 5% too many goals on the test matches (1,391 vs 1,327).

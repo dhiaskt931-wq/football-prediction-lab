@@ -1,0 +1,97 @@
+{
+  "trained_on": "2651 men's matches (StatsBomb open data)",
+  "last_match": "2024-07-15",
+  "penalty_xg": 0.7632275132275133,
+  "categories": {
+    "body": [
+      "Foot",
+      "Head",
+      "Other"
+    ],
+    "technique": [
+      "Backheel",
+      "Diving Header",
+      "Half Volley",
+      "Lob",
+      "Normal",
+      "Overhead Kick",
+      "Volley"
+    ],
+    "situation": [
+      "after corner",
+      "after free kick",
+      "counter",
+      "direct free kick",
+      "open play"
+    ],
+    "assist": [
+      "cross",
+      "cut-back",
+      "high pass",
+      "low pass",
+      "none",
+      "through ball"
+    ]
+  },
+  "columns": {
+    "full": [
+      "body_Foot",
+      "body_Head",
+      "body_Other",
+      "technique_Backheel",
+      "technique_Diving Header",
+      "technique_Half Volley",
+      "technique_Lob",
+      "technique_Normal",
+      "technique_Overhead Kick",
+      "technique_Volley",
+      "situation_after corner",
+      "situation_after free kick",
+      "situation_counter",
+      "situation_direct free kick",
+      "situation_open play",
+      "assist_cross",
+      "assist_cut-back",
+      "assist_high pass",
+      "assist_low pass",
+      "assist_none",
+      "assist_through ball",
+      "distance",
+      "angle",
+      "defenders_in_cone",
+      "closest_defender",
+      "keeper_distance",
+      "keeper_off_goal",
+      "keeper_off_centre",
+      "first_time",
+      "under_pressure"
+    ],
+    "simple": [
+      "body_Foot",
+      "body_Head",
+      "body_Other",
+      "technique_Backheel",
+      "technique_Diving Header",
+      "technique_Half Volley",
+      "technique_Lob",
+      "technique_Normal",
+      "technique_Overhead Kick",
+      "technique_Volley",
+      "situation_after corner",
+      "situation_after free kick",
+      "situation_counter",
+      "situation_direct free kick",
+      "situation_open play",
+      "assist_cross",
+      "assist_cut-back",
+      "assist_high pass",
+      "assist_low pass",
+      "assist_none",
+      "assist_through ball",
+      "distance",
+      "angle",
+      "first_time",
+      "under_pressure"
+    ]
+  }
+}
