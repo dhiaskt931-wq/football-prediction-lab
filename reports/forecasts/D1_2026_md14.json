@@ -6,30 +6,30 @@
     "planned_date": "2026-12-19",
     "home_team": "Schalke 04",
     "away_team": "M'gladbach",
-    "home_xg": 1.8395,
-    "away_xg": 1.9507,
-    "p_home": 0.3601,
-    "p_draw": 0.2358,
-    "p_away": 0.4041,
-    "p_over_2_5": 0.7295,
-    "p_under_2_5": 0.2705,
-    "p_btts": 0.733,
+    "home_xg": 1.846,
+    "away_xg": 1.9609,
+    "p_home": 0.3598,
+    "p_draw": 0.2351,
+    "p_away": 0.4051,
+    "p_over_2_5": 0.7322,
+    "p_under_2_5": 0.2678,
+    "p_btts": 0.735,
     "likely_scores": [
       [
         "1-1",
-        0.0925
+        0.0918
       ],
       [
         "1-2",
-        0.0791
+        0.0788
       ],
       [
         "2-1",
-        0.0746
+        0.0742
       ]
     ],
     "why": [
-      "Schalke 04 have the weakest defence in the league: they allow about 29% more xG than an average team.",
+      "Schalke 04 have the weakest defence in the league: they allow about 30% more xG than an average team.",
       "Schalke 04 have the 3rd weakest attack in the league: they create about 22% less xG than an average team."
     ],
     "data_until": "2026-12-13",
@@ -43,32 +43,32 @@
     "planned_date": "2026-12-19",
     "home_team": "Bayern Munich",
     "away_team": "Werder Bremen",
-    "home_xg": 3.1855,
-    "away_xg": 1.2194,
-    "p_home": 0.7517,
-    "p_draw": 0.1447,
-    "p_away": 0.1036,
-    "p_over_2_5": 0.8154,
-    "p_under_2_5": 0.1846,
-    "p_btts": 0.6822,
+    "home_xg": 3.1963,
+    "away_xg": 1.2242,
+    "p_home": 0.7523,
+    "p_draw": 0.1442,
+    "p_away": 0.1035,
+    "p_over_2_5": 0.8173,
+    "p_under_2_5": 0.1827,
+    "p_btts": 0.6838,
     "likely_scores": [
       [
         "3-1",
-        0.0803
+        0.0801
       ],
       [
         "2-1",
-        0.0756
+        0.0752
       ],
       [
         "3-0",
-        0.0658
+        0.0655
       ]
     ],
     "why": [
-      "Bayern Munich have the best attack in the league: they create about 54% more xG than an average team.",
+      "Bayern Munich have the best attack in the league: they create about 55% more xG than an average team.",
       "Bayern Munich's attack has got worse over the last 4 weeks (they create about 18% less xG than 4 weeks ago).",
-      "Bayern Munich have the 3rd best defence in the league: they allow about 15% less xG than an average team."
+      "Bayern Munich's defence has got worse over the last 4 weeks (they allow about 18% more xG than 4 weeks ago)."
     ],
     "data_until": "2026-12-13",
     "made_on": "2026-12-20",
@@ -81,32 +81,32 @@
     "planned_date": "2026-12-19",
     "home_team": "Elversberg",
     "away_team": "Hamburg",
-    "home_xg": 2.3234,
-    "away_xg": 1.5779,
+    "home_xg": 2.3288,
+    "away_xg": 1.5831,
     "p_home": 0.5338,
-    "p_draw": 0.2182,
-    "p_away": 0.248,
-    "p_over_2_5": 0.7471,
-    "p_under_2_5": 0.2529,
-    "p_btts": 0.7263,
+    "p_draw": 0.2178,
+    "p_away": 0.2484,
+    "p_over_2_5": 0.7487,
+    "p_under_2_5": 0.2513,
+    "p_btts": 0.7277,
     "likely_scores": [
       [
         "2-1",
-        0.0861
+        0.0859
       ],
       [
         "1-1",
-        0.0846
+        0.0841
       ],
       [
         "2-2",
-        0.0679
+        0.068
       ]
     ],
     "why": [
       "Hamburg have the 2nd weakest attack in the league: they create about 23% less xG than an average team.",
-      "Elversberg's attack has improved over the last 4 weeks (they create about 20% more xG than 4 weeks ago).",
-      "Elversberg have the 3rd weakest defence in the league: they allow about 16% more xG than an average team."
+      "Elversberg's attack has improved over the last 4 weeks (they create about 21% more xG than 4 weeks ago).",
+      "Elversberg have the 3rd weakest defence in the league: they allow about 17% more xG than an average team."
     ],
     "data_until": "2026-12-13",
     "made_on": "2026-12-20",
@@ -119,18 +119,18 @@
     "planned_date": "2026-12-19",
     "home_team": "Leverkusen",
     "away_team": "Ein Frankfurt",
-    "home_xg": 2.85,
-    "away_xg": 1.4698,
-    "p_home": 0.6533,
-    "p_draw": 0.1787,
-    "p_away": 0.168,
-    "p_over_2_5": 0.8051,
-    "p_under_2_5": 0.1949,
-    "p_btts": 0.7334,
+    "home_xg": 2.8597,
+    "away_xg": 1.4749,
+    "p_home": 0.6539,
+    "p_draw": 0.1782,
+    "p_away": 0.1679,
+    "p_over_2_5": 0.8069,
+    "p_under_2_5": 0.1931,
+    "p_btts": 0.7348,
     "likely_scores": [
       [
         "2-1",
-        0.0794
+        0.079
       ],
       [
         "3-1",
@@ -138,13 +138,13 @@
       ],
       [
         "1-1",
-        0.0636
+        0.0631
       ]
     ],
     "why": [
       "Leverkusen have the 3rd best attack in the league: they create about 34% more xG than an average team.",
-      "Leverkusen's defence has improved over the last 4 weeks (they allow about 11% less xG than 4 weeks ago).",
-      "Leverkusen's attack has improved over the last 4 weeks (they create about 12% more xG than 4 weeks ago)."
+      "Leverkusen have the 3rd best defence in the league: they allow about 15% less xG than an average team.",
+      "Leverkusen's defence has improved over the last 4 weeks (they allow about 11% less xG than 4 weeks ago)."
     ],
     "data_until": "2026-12-13",
     "made_on": "2026-12-20",
@@ -157,26 +157,26 @@
     "planned_date": "2026-12-19",
     "home_team": "Freiburg",
     "away_team": "Stuttgart",
-    "home_xg": 2.0679,
-    "away_xg": 1.5439,
-    "p_home": 0.4868,
-    "p_draw": 0.2363,
+    "home_xg": 2.0729,
+    "away_xg": 1.5471,
+    "p_home": 0.4872,
+    "p_draw": 0.2359,
     "p_away": 0.2769,
-    "p_over_2_5": 0.6993,
-    "p_under_2_5": 0.3007,
-    "p_btts": 0.6992,
+    "p_over_2_5": 0.7008,
+    "p_under_2_5": 0.2992,
+    "p_btts": 0.7002,
     "likely_scores": [
       [
         "1-1",
-        0.0984
+        0.098
       ],
       [
         "2-1",
-        0.0891
+        0.089
       ],
       [
         "2-2",
-        0.0688
+        0.0689
       ]
     ],
     "why": [
@@ -231,14 +231,14 @@
     "planned_date": "2026-12-19",
     "home_team": "Mainz",
     "away_team": "FC Koln",
-    "home_xg": 2.0379,
-    "away_xg": 1.7741,
-    "p_home": 0.4352,
+    "home_xg": 2.0374,
+    "away_xg": 1.7746,
+    "p_home": 0.435,
     "p_draw": 0.2334,
-    "p_away": 0.3314,
+    "p_away": 0.3316,
     "p_over_2_5": 0.733,
     "p_under_2_5": 0.267,
-    "p_btts": 0.7334,
+    "p_btts": 0.7335,
     "likely_scores": [
       [
         "1-1",
@@ -267,26 +267,26 @@
     "planned_date": "2026-12-19",
     "home_team": "Union Berlin",
     "away_team": "Hoffenheim",
-    "home_xg": 1.3482,
-    "away_xg": 2.2906,
-    "p_home": 0.2062,
-    "p_draw": 0.2192,
-    "p_away": 0.5746,
-    "p_over_2_5": 0.7041,
-    "p_under_2_5": 0.2959,
-    "p_btts": 0.6768,
+    "home_xg": 1.3198,
+    "away_xg": 2.2616,
+    "p_home": 0.204,
+    "p_draw": 0.2213,
+    "p_away": 0.5748,
+    "p_over_2_5": 0.6939,
+    "p_under_2_5": 0.3061,
+    "p_btts": 0.6682,
     "likely_scores": [
       [
-        "1-2",
-        0.093
-      ],
-      [
         "1-1",
-        0.0926
+        0.0948
       ],
       [
-        "1-3",
-        0.071
+        "1-2",
+        0.094
+      ],
+      [
+        "0-2",
+        0.0712
       ]
     ],
     "why": [
@@ -304,31 +304,31 @@
     "planned_date": "2026-12-19",
     "home_team": "Augsburg",
     "away_team": "Paderborn",
-    "home_xg": 2.9084,
-    "away_xg": 1.6681,
-    "p_home": 0.6252,
-    "p_draw": 0.1796,
-    "p_away": 0.1952,
-    "p_over_2_5": 0.8348,
-    "p_under_2_5": 0.1652,
-    "p_btts": 0.7742,
+    "home_xg": 2.8603,
+    "away_xg": 1.6147,
+    "p_home": 0.6271,
+    "p_draw": 0.1816,
+    "p_away": 0.1912,
+    "p_over_2_5": 0.8236,
+    "p_under_2_5": 0.1764,
+    "p_btts": 0.7626,
     "likely_scores": [
       [
         "2-1",
-        0.0726
+        0.0752
       ],
       [
         "3-1",
-        0.0704
+        0.0717
       ],
       [
         "2-2",
-        0.0606
+        0.0607
       ]
     ],
     "why": [
-      "Paderborn have the 2nd weakest defence in the league: they allow about 22% more xG than an average team.",
-      "Paderborn's attack has improved over the last 4 weeks (they create about 18% more xG than 4 weeks ago).",
+      "Paderborn have the 2nd weakest defence in the league: they allow about 20% more xG than an average team.",
+      "Paderborn's attack has improved over the last 4 weeks (they create about 19% more xG than 4 weeks ago).",
       "Augsburg's defence has improved over the last 4 weeks (they allow about 14% less xG than 4 weeks ago)."
     ],
     "data_until": "2026-12-13",

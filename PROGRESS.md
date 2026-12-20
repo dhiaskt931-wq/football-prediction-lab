@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 13 done. Next: milestone 14 (team insights)**
+Status: **milestone 14 done. Next: milestone 15 (accuracy tracker)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -36,6 +36,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   and 1.09 in 2026/27). The goals factor 1.035 is from 2018/19-2020/21. Watch it in
   milestone 15.
 - The schedule (openfootball) only has planned dates for unplayed matchdays.
+- Coach changes: Wikipedia season pages (CC BY-SA 4.0), cached in data/raw/wikipedia/.
 
 ## Open idea (needs API-Football)
 - Injuries, suspensions and confirmed lineups. Test them the same way as milestone 12 (`notebooks/12_sharper_model.ipynb`).
@@ -58,7 +59,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 11. Model evaluation: walk-forward on 2021/22-2025/26, bookmakers clearly better
 - [x] 12. Sharper model: 5 variants tested walk-forward, none kept (`reports/12_feature_tests.png`)
 - [x] 13. Matchday forecasts: `python -m src.pipeline.forecast` -> `reports/forecasts/`
-- [ ] 14. Team insights (ratings over time, goals vs xG, form, coach changes)
+- [x] 14. Team insights: luck table, ratings over time, form, coach changes (`notebooks/14_team_insights.ipynb`)
 - [ ] 15. Accuracy tracker (log loss, calibration, bookmakers as benchmark)
 - [ ] 16. Automatic pipeline (one command, Task Scheduler)
 - [ ] 17. Export for my Football Analytics Dashboard
@@ -136,3 +137,14 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   later matches. Ratings now cover 2026/27 (xG ratings for 2,869 of 2,871 matches).
   Forecasts for matchday 14 (data until 13.12.2026; football-data had no matchday 14
   results yet). Order of commands: build_matches, build_ratings, build_predictions, forecast.
+- 2026-12-20: Milestone 14 done. Paderborn - Hoffenheim (20.09.2026) was missing: the Understat
+  archive lacks it and it was on the last shared day. Now football-data (scaled) fills it.
+  Luck 2026/27 after 13 matches: Dortmund +9.0 points above expected points (1st in the
+  table, 5th on xG), Gladbach -7.4. First half -> second half (162 team-seasons): expected
+  points correlate 0.76, real points 0.70 (difference +0.06, range +0.002 to +0.128).
+  Coach changes (Wikipedia): 75 in-season changes 2017/18-2026/27, 62 with 5+ matches on both
+  sides. Window 10 (fixed before): new coach +0.46 points/match, similar teams that kept their
+  coach +0.39 -> coach effect +0.07 (range -0.04 to +0.18). xG difference: +0.33 vs +0.18 ->
+  +0.15 (range +0.01 to +0.30). Window 8 (check): +0.12 points, +0.25 xG difference.
+  Most of the "new coach bounce" in points is regression to the mean; a small real
+  improvement in chances is likely.

@@ -56,12 +56,16 @@ def summary(pairs: pd.DataFrame) -> dict:
 def add_scaled(team_xg: pd.DataFrame, old: str, new: str) -> tuple[pd.DataFrame, dict]:
     """Add the new source, scaled, as its own source f"{new}_scaled".
 
-    Only rows AFTER the last shared match are added: the factor is known then.
+    Only rows from the last shared day on, and only for matches the old source
+    does not have. The factor is known at the end of that day, and ratings only
+    use a match from the next day on, so nothing from the future leaks in.
     """
     pairs = pair(team_xg, old, new)
     info = summary(pairs)
     last = pairs["match_date_old"].max()
-    rows = team_xg[(team_xg["source"] == new) & (team_xg["match_date"] > last)].copy()
+    rows = team_xg[(team_xg["source"] == new) & (team_xg["match_date"] >= last)]
+    has_old = pd.MultiIndex.from_frame(team_xg.loc[team_xg["source"] == old, KEYS])
+    rows = rows[~pd.MultiIndex.from_frame(rows[KEYS]).isin(has_old)].copy()
     rows["xg"] *= info["factor"]
     rows["source"] = f"{new}_scaled"
     return pd.concat([team_xg, rows], ignore_index=True), info

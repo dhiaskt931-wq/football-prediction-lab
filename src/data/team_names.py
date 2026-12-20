@@ -48,3 +48,7 @@ OPENFOOTBALL = {
 
 def our_name(name: str, source: dict[str, str]) -> str:
     return source.get(name, name)
+
+# Wikipedia name -> our name ("Managerial changes" tables)
+WIKIPEDIA = OPENFOOTBALL | {"Mainz 05": "Mainz", "Bayern Munich": "Bayern Munich",
+                            "Schalke 04": "Schalke 04"}  # fmt: skip

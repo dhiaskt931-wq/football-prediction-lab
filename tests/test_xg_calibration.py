@@ -39,3 +39,11 @@ def test_pick_takes_the_first_source_and_keeps_its_name():
     chosen = pick(t, ["old", "new_scaled"])
     assert len(chosen) == 6
     assert chosen["source"].value_counts().to_dict() == {"old": 4, "new_scaled": 2}
+
+
+def test_a_match_on_the_last_shared_day_missing_in_the_old_source_is_added():
+    t = table()
+    extra = rows("new", ["2026-09-05"], [2.0]).assign(source_match_id="extra", team=["X", "Y"], opponent=["Y", "X"])
+    t, _ = add_scaled(pd.concat([t, extra], ignore_index=True), "old", "new")
+    scaled = t[t["source"] == "new_scaled"]
+    assert set(scaled["team"]) == {"X", "Y", "A2", "B2"}
