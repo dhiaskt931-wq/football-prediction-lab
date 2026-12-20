@@ -1,0 +1,118 @@
+matchday,match_date,home_team,away_team,home_goals,away_goals,kind,xg_part,p_home,p_draw,p_away,p_over,p_btts,book_home,book_draw,book_away,book_over,predicted_goals
+1,2026-08-28,Bayern Munich,Stuttgart,5,1,reconstructed,understat_archive,0.6933,0.1545,0.1523,0.8672,0.7780,0.7772,0.1276,0.0952,0.8139,4.9060
+1,2026-08-29,Elversberg,Leverkusen,3,2,reconstructed,understat_archive,0.2420,0.2270,0.5309,0.7096,0.6963,0.1876,0.2165,0.5960,0.6439,3.6706
+1,2026-08-29,FC Koln,Hoffenheim,3,2,reconstructed,understat_archive,0.4162,0.2476,0.3362,0.6798,0.6945,0.3050,0.2560,0.4390,0.6076,3.5036
+1,2026-08-29,Mainz,Paderborn,0,0,reconstructed,understat_archive,0.6814,0.1800,0.1386,0.7534,0.6677,0.6236,0.2097,0.1667,0.6472,3.9427
+1,2026-08-29,RB Leipzig,M'gladbach,3,0,reconstructed,understat_archive,0.6318,0.2022,0.1659,0.7150,0.6604,0.6072,0.2087,0.1841,0.6571,3.7028
+1,2026-08-29,Union Berlin,Ein Frankfurt,3,3,reconstructed,understat_archive,0.4337,0.2747,0.2915,0.5612,0.6014,0.3613,0.2584,0.3803,0.6101,2.9309
+1,2026-08-29,Dortmund,Hamburg,2,0,reconstructed,understat_archive,0.7458,0.1618,0.0924,0.7180,0.5824,0.7114,0.1711,0.1175,0.6603,3.7204
+1,2026-08-30,Freiburg,Werder Bremen,4,1,reconstructed,understat_archive,0.5267,0.2636,0.2097,0.5423,0.5608,0.5321,0.2478,0.2201,0.5729,2.8497
+1,2026-08-30,Augsburg,Schalke 04,3,0,reconstructed,understat_archive,0.5745,0.2250,0.2006,0.6760,0.6531,0.4144,0.2688,0.3168,0.5617,3.4829
+2,2026-09-04,Stuttgart,FC Koln,4,1,reconstructed,understat_archive,0.6059,0.1993,0.1948,0.7651,0.7172,0.6556,0.1855,0.1589,0.7183,4.0217
+2,2026-09-05,Hoffenheim,Dortmund,2,3,reconstructed,understat_archive,0.3850,0.2557,0.3592,0.6516,0.6750,0.3882,0.2476,0.3642,0.6643,3.3554
+2,2026-09-05,Leverkusen,Union Berlin,4,0,reconstructed,understat_archive,0.6617,0.1911,0.1472,0.7267,0.6543,0.7001,0.1728,0.1271,0.6828,3.7727
+2,2026-09-05,M'gladbach,Elversberg,3,4,reconstructed,understat_archive,0.5728,0.2302,0.1970,0.6519,0.6335,0.4974,0.2392,0.2633,0.6513,3.3569
+2,2026-09-05,Paderborn,Freiburg,0,1,reconstructed,understat_archive,0.3550,0.3048,0.3403,0.4614,0.5312,0.2627,0.2475,0.4898,0.6010,2.5204
+2,2026-09-05,Werder Bremen,RB Leipzig,3,1,reconstructed,understat_archive,0.2813,0.2380,0.4807,0.6954,0.6973,0.2513,0.2310,0.5178,0.6729,3.5894
+2,2026-09-05,Schalke 04,Bayern Munich,0,0,reconstructed,understat_archive,0.0401,0.0533,0.9066,0.9748,0.8030,0.0816,0.1277,0.7907,0.7588,7.2227
+2,2026-09-06,Hamburg,Mainz,0,5,reconstructed,understat_archive,0.3357,0.2488,0.4154,0.6750,0.6909,0.3326,0.2720,0.3954,0.5450,3.4779
+2,2026-09-06,Ein Frankfurt,Augsburg,1,4,reconstructed,understat_archive,0.4869,0.2348,0.2783,0.7059,0.7043,0.5146,0.2302,0.2552,0.6895,3.6494
+3,2026-09-11,Union Berlin,Schalke 04,1,3,reconstructed,understat_archive,0.6887,0.1835,0.1278,0.7185,0.6293,0.4074,0.2768,0.3158,0.5450,3.7235
+3,2026-09-12,Augsburg,Leverkusen,2,2,reconstructed,understat_archive,0.3216,0.2246,0.4538,0.7630,0.7548,0.2623,0.2342,0.5035,0.6909,4.0077
+3,2026-09-12,Dortmund,Paderborn,3,0,reconstructed,understat_archive,0.6657,0.2202,0.1141,0.5454,0.4850,0.7521,0.1485,0.0994,0.7130,2.8628
+3,2026-09-12,Freiburg,M'gladbach,5,0,reconstructed,understat_archive,0.5370,0.2500,0.2130,0.5959,0.6012,0.5606,0.2253,0.2141,0.6530,3.0865
+3,2026-09-12,Hoffenheim,Stuttgart,2,1,reconstructed,understat_archive,0.4674,0.2191,0.3134,0.7801,0.7665,0.4316,0.2370,0.3313,0.7143,4.1280
+3,2026-09-12,Mainz,Ein Frankfurt,1,3,reconstructed,understat_archive,0.5802,0.2147,0.2050,0.7196,0.6879,0.5382,0.2318,0.2301,0.6406,3.7300
+3,2026-09-12,FC Koln,Werder Bremen,1,1,reconstructed,understat_archive,0.5734,0.2292,0.1974,0.6564,0.6370,0.4578,0.2489,0.2933,0.6312,3.3803
+3,2026-09-13,RB Leipzig,Hamburg,5,0,reconstructed,understat_archive,0.7339,0.1599,0.1063,0.7628,0.6394,0.6836,0.1754,0.1410,0.7099,4.0062
+3,2026-09-13,Elversberg,Bayern Munich,1,2,reconstructed,understat_archive,0.1556,0.1418,0.7026,0.9105,0.8247,0.0803,0.1133,0.8064,0.8154,5.4824
+4,2026-09-18,Bayern Munich,Union Berlin,7,0,reconstructed,understat_archive,0.8391,0.1056,0.0553,0.8295,0.6067,0.9235,0.0528,0.0236,0.8723,4.5280
+4,2026-09-19,Ein Frankfurt,Freiburg,2,2,reconstructed,understat_archive,0.4506,0.2660,0.2834,0.5901,0.6210,0.3794,0.2516,0.3690,0.6388,3.0601
+4,2026-09-19,Hamburg,FC Koln,2,1,reconstructed,understat_archive,0.3382,0.2573,0.4045,0.6425,0.6672,0.3543,0.2611,0.3847,0.5949,3.3098
+4,2026-09-19,M'gladbach,Mainz,3,4,reconstructed,understat_archive,0.3163,0.2418,0.4419,0.6966,0.7046,0.2975,0.2556,0.4469,0.6111,3.5965
+4,2026-09-19,Werder Bremen,Augsburg,3,2,reconstructed,understat_archive,0.3822,0.2634,0.3544,0.6209,0.6520,0.4221,0.2510,0.3269,0.6388,3.2036
+4,2026-09-19,Stuttgart,Dortmund,0,1,reconstructed,understat_archive,0.4202,0.2263,0.3535,0.7644,0.7588,0.4043,0.2428,0.3528,0.7051,4.0169
+4,2026-09-20,Leverkusen,RB Leipzig,2,0,reconstructed,understat_archive,0.5516,0.2114,0.2370,0.7630,0.7346,0.5118,0.2160,0.2722,0.7544,4.0078
+4,2026-09-20,Schalke 04,Elversberg,0,0,reconstructed,understat_archive,0.4809,0.1878,0.3314,0.8895,0.8570,0.5051,0.2397,0.2553,0.6472,5.1771
+4,2026-09-20,Paderborn,Hoffenheim,3,1,reconstructed,football_data_scaled,0.2375,0.2689,0.4936,0.5492,0.5778,0.2455,0.2218,0.5326,0.6953,2.8790
+5,2026-10-09,Dortmund,Werder Bremen,2,2,reconstructed,football_data_scaled,0.6862,0.2004,0.1134,0.6191,0.5372,0.6977,0.1791,0.1233,0.6463,3.1952
+5,2026-10-10,Augsburg,Bayern Munich,2,2,reconstructed,football_data_scaled,0.1850,0.1828,0.6322,0.8123,0.7498,0.0708,0.1037,0.8256,0.8365,4.3789
+5,2026-10-10,Hoffenheim,Hamburg,2,3,reconstructed,football_data_scaled,0.6654,0.1943,0.1402,0.7013,0.6285,0.6725,0.1842,0.1433,0.6959,3.6231
+5,2026-10-10,Mainz,Leverkusen,3,4,reconstructed,football_data_scaled,0.3800,0.2244,0.3956,0.7742,0.7673,0.3128,0.2573,0.4299,0.6136,4.0856
+5,2026-10-10,Paderborn,Stuttgart,0,2,reconstructed,football_data_scaled,0.2132,0.2509,0.5359,0.5927,0.5990,0.2066,0.2117,0.5816,0.7064,3.0719
+5,2026-10-10,Union Berlin,Elversberg,1,0,reconstructed,football_data_scaled,0.4853,0.2411,0.2736,0.6792,0.6836,0.3858,0.2629,0.3513,0.5928,3.5003
+5,2026-10-10,RB Leipzig,Ein Frankfurt,6,0,reconstructed,football_data_scaled,0.6106,0.1998,0.1896,0.7570,0.7081,0.5942,0.1985,0.2073,0.7559,3.9667
+5,2026-10-11,FC Koln,M'gladbach,2,1,reconstructed,football_data_scaled,0.5671,0.2130,0.2199,0.7416,0.7115,0.4896,0.2410,0.2694,0.6312,3.8662
+5,2026-10-11,Freiburg,Schalke 04,2,1,reconstructed,football_data_scaled,0.6648,0.1910,0.1442,0.7216,0.6477,0.5840,0.2299,0.1862,0.6056,3.7418
+6,2026-10-16,Ein Frankfurt,FC Koln,1,0,reconstructed,football_data_scaled,0.4790,0.2275,0.2936,0.7413,0.7339,0.5401,0.2196,0.2403,0.7022,3.8642
+6,2026-10-17,Elversberg,Augsburg,4,3,reconstructed,football_data_scaled,0.3819,0.2377,0.3804,0.7231,0.7286,0.3893,0.2526,0.3582,0.6346,3.7513
+6,2026-10-17,Hamburg,Stuttgart,1,0,reconstructed,football_data_scaled,0.3034,0.2353,0.4613,0.7164,0.7172,0.2214,0.2204,0.5582,0.6783,3.7109
+6,2026-10-17,Schalke 04,Mainz,0,1,reconstructed,football_data_scaled,0.2576,0.2150,0.5274,0.7657,0.7435,0.3368,0.2685,0.3948,0.5755,4.0265
+6,2026-10-17,Union Berlin,Dortmund,0,0,reconstructed,football_data_scaled,0.2191,0.2485,0.5324,0.6080,0.6129,0.1613,0.2066,0.6322,0.6364,3.1427
+6,2026-10-17,Werder Bremen,Paderborn,2,2,reconstructed,football_data_scaled,0.5371,0.2695,0.1934,0.5030,0.5237,0.5607,0.2248,0.2146,0.6397,2.6863
+6,2026-10-17,Bayern Munich,RB Leipzig,6,1,reconstructed,football_data_scaled,0.7062,0.1480,0.1458,0.8795,0.7855,0.7658,0.1299,0.1043,0.8407,5.0504
+6,2026-10-18,Leverkusen,Freiburg,2,1,reconstructed,football_data_scaled,0.5896,0.2267,0.1836,0.6478,0.6225,0.5918,0.2110,0.1973,0.6698,3.3364
+6,2026-10-18,M'gladbach,Hoffenheim,1,2,reconstructed,football_data_scaled,0.3705,0.2503,0.3792,0.6734,0.6914,0.3324,0.2381,0.4295,0.7016,3.4693
+7,2026-10-23,Stuttgart,M'gladbach,2,3,reconstructed,football_data_scaled,0.6699,0.1763,0.1538,0.7931,0.7131,0.7088,0.1645,0.1267,0.7419,4.2255
+7,2026-10-24,Augsburg,Union Berlin,1,1,reconstructed,football_data_scaled,0.5511,0.2153,0.2335,0.7457,0.7202,0.5543,0.2271,0.2186,0.6538,3.8927
+7,2026-10-24,FC Koln,Schalke 04,0,0,reconstructed,football_data_scaled,0.6198,0.2146,0.1656,0.6672,0.6243,0.4351,0.2618,0.3032,0.5643,3.4364
+7,2026-10-24,Mainz,Werder Bremen,2,3,reconstructed,football_data_scaled,0.6317,0.1996,0.1687,0.7290,0.6731,0.5409,0.2301,0.2290,0.6355,3.7870
+7,2026-10-24,Paderborn,Hamburg,1,0,reconstructed,football_data_scaled,0.3576,0.2769,0.3655,0.5678,0.6126,0.4380,0.2552,0.3068,0.6136,2.9601
+7,2026-10-24,RB Leipzig,Elversberg,4,0,reconstructed,football_data_scaled,0.7689,0.1268,0.1043,0.8823,0.7504,0.6195,0.1930,0.1876,0.7344,5.0852
+7,2026-10-24,Dortmund,Ein Frankfurt,1,0,reconstructed,football_data_scaled,0.6540,0.1987,0.1473,0.6977,0.6322,0.6796,0.1773,0.1432,0.6973,3.6024
+7,2026-10-25,Hoffenheim,Leverkusen,3,0,reconstructed,football_data_scaled,0.3685,0.2433,0.3882,0.7011,0.7120,0.3039,0.2320,0.4641,0.7177,3.6218
+7,2026-10-25,Freiburg,Bayern Munich,1,3,reconstructed,football_data_scaled,0.2298,0.2198,0.5504,0.7257,0.7036,0.1563,0.1752,0.6685,0.7350,3.7669
+8,2026-10-30,Elversberg,Mainz,4,1,reconstructed,football_data_scaled,0.2778,0.1961,0.5261,0.8435,0.8098,0.2616,0.2427,0.4957,0.6346,4.6592
+8,2026-10-31,Augsburg,Freiburg,1,2,reconstructed,football_data_scaled,0.4168,0.2345,0.3487,0.7326,0.7346,0.3655,0.2542,0.3803,0.6241,3.8092
+8,2026-10-31,Leverkusen,Stuttgart,2,4,reconstructed,football_data_scaled,0.5813,0.1895,0.2292,0.8330,0.7871,0.5485,0.2144,0.2371,0.7339,4.5599
+8,2026-10-31,M'gladbach,Paderborn,0,0,reconstructed,football_data_scaled,0.5834,0.2323,0.1843,0.6277,0.6083,0.4463,0.2518,0.3019,0.6081,3.2368
+8,2026-10-31,Schalke 04,RB Leipzig,0,2,reconstructed,football_data_scaled,0.1976,0.2255,0.5769,0.6707,0.6476,0.2416,0.2492,0.5092,0.5985,3.4547
+8,2026-10-31,Werder Bremen,Hoffenheim,2,0,reconstructed,football_data_scaled,0.3571,0.2568,0.3861,0.6470,0.6715,0.4020,0.2454,0.3525,0.6698,3.3321
+8,2026-10-31,Bayern Munich,Dortmund,2,2,reconstructed,football_data_scaled,0.6388,0.1901,0.1711,0.7680,0.7052,0.7074,0.1619,0.1307,0.7510,4.0424
+8,2026-11-01,Union Berlin,FC Koln,1,1,reconstructed,football_data_scaled,0.3843,0.2676,0.3481,0.6037,0.6391,0.3580,0.2698,0.3722,0.5529,3.1226
+8,2026-11-01,Ein Frankfurt,Hamburg,3,1,reconstructed,football_data_scaled,0.5769,0.2314,0.1918,0.6411,0.6226,0.6324,0.1963,0.1713,0.6752,3.3025
+9,2026-11-06,Hamburg,M'gladbach,3,1,reconstructed,football_data_scaled,0.3848,0.2715,0.3437,0.5877,0.6270,0.4024,0.2706,0.3270,0.5591,3.0492
+9,2026-11-07,Dortmund,Elversberg,2,1,reconstructed,football_data_scaled,0.7374,0.1590,0.1036,0.7594,0.6330,0.7089,0.1681,0.1231,0.7031,3.9832
+9,2026-11-07,Mainz,Bayern Munich,1,2,reconstructed,football_data_scaled,0.2119,0.1762,0.6120,0.8622,0.8054,0.1077,0.1429,0.7495,0.7747,4.8506
+9,2026-11-07,Paderborn,Ein Frankfurt,2,2,reconstructed,football_data_scaled,0.2994,0.2636,0.4370,0.6069,0.6363,0.3154,0.2521,0.4325,0.6361,3.1374
+9,2026-11-07,RB Leipzig,Augsburg,5,2,reconstructed,football_data_scaled,0.7120,0.1477,0.1404,0.8728,0.7746,0.6686,0.1733,0.1582,0.7755,4.9701
+9,2026-11-07,Stuttgart,Werder Bremen,1,0,reconstructed,football_data_scaled,0.5676,0.2079,0.2245,0.7645,0.7309,0.5206,0.2233,0.2561,0.6996,4.0182
+9,2026-11-08,FC Koln,Leverkusen,1,2,reconstructed,football_data_scaled,0.3549,0.2378,0.4073,0.7210,0.7263,0.1977,0.2224,0.5799,0.6206,3.7384
+9,2026-11-08,Freiburg,Union Berlin,2,0,reconstructed,football_data_scaled,0.5520,0.2607,0.1874,0.5270,0.5375,0.6513,0.2067,0.1420,0.5755,2.7852
+9,2026-11-08,Hoffenheim,Schalke 04,2,1,reconstructed,football_data_scaled,0.7495,0.1632,0.0872,0.6965,0.5567,0.6212,0.2084,0.1704,0.6303,3.5959
+10,2026-11-20,Bayern Munich,FC Koln,1,1,reconstructed,football_data_scaled,0.8468,0.0973,0.0559,0.8671,0.6503,0.8679,0.0831,0.0490,0.8303,4.9049
+10,2026-11-21,Ein Frankfurt,Hoffenheim,1,0,reconstructed,football_data_scaled,0.3795,0.2383,0.3822,0.7209,0.7270,0.3814,0.2387,0.3799,0.7152,3.7379
+10,2026-11-21,Elversberg,Freiburg,0,1,reconstructed,football_data_scaled,0.2902,0.2579,0.4519,0.6242,0.6473,0.2753,0.2614,0.4633,0.5669,3.2198
+10,2026-11-21,Leverkusen,Paderborn,4,0,reconstructed,football_data_scaled,0.7019,0.1741,0.1240,0.7470,0.6477,0.7353,0.1518,0.1129,0.7322,3.9010
+10,2026-11-21,M'gladbach,Dortmund,0,1,reconstructed,football_data_scaled,0.2839,0.2481,0.4680,0.6587,0.6711,0.2205,0.2302,0.5493,0.6303,3.3920
+10,2026-11-21,Union Berlin,RB Leipzig,1,5,reconstructed,football_data_scaled,0.2161,0.2265,0.5574,0.6876,0.6695,0.1591,0.1948,0.6461,0.6635,3.5462
+10,2026-11-21,Schalke 04,Stuttgart,0,0,reconstructed,football_data_scaled,0.2605,0.2166,0.5229,0.7621,0.7415,0.2753,0.2432,0.4815,0.6587,4.0015
+10,2026-11-22,Augsburg,Mainz,3,1,reconstructed,football_data_scaled,0.3956,0.2102,0.3943,0.8261,0.8080,0.3253,0.2474,0.4273,0.6659,4.4970
+10,2026-11-22,Werder Bremen,Hamburg,4,0,reconstructed,football_data_scaled,0.5558,0.2466,0.1976,0.5913,0.5899,0.5907,0.2236,0.1856,0.5855,3.0655
+11,2026-11-27,Werder Bremen,M'gladbach,3,3,reconstructed,football_data_scaled,0.5037,0.2519,0.2445,0.6182,0.6305,0.5530,0.2299,0.2171,0.6187,3.1911
+11,2026-11-28,FC Koln,Elversberg,5,0,reconstructed,football_data_scaled,0.5633,0.2282,0.2085,0.6731,0.6551,0.4668,0.2556,0.2776,0.5870,3.4675
+11,2026-11-28,Hamburg,Bayern Munich,0,0,reconstructed,football_data_scaled,0.0952,0.1408,0.7640,0.8103,0.6659,0.1369,0.1805,0.6826,0.6522,4.3618
+11,2026-11-28,Mainz,Union Berlin,2,1,reconstructed,football_data_scaled,0.6493,0.1926,0.1581,0.7393,0.6732,0.6608,0.1947,0.1446,0.6216,3.8513
+11,2026-11-28,Paderborn,Schalke 04,8,1,reconstructed,football_data_scaled,0.3882,0.2583,0.3536,0.6409,0.6669,0.3475,0.2696,0.3829,0.5990,3.3017
+11,2026-11-28,Stuttgart,Ein Frankfurt,2,2,reconstructed,football_data_scaled,0.5453,0.2000,0.2548,0.8167,0.7823,0.5323,0.2231,0.2446,0.6946,4.4158
+11,2026-11-29,Freiburg,RB Leipzig,2,2,reconstructed,football_data_scaled,0.3262,0.2483,0.4256,0.6749,0.6899,0.3752,0.2556,0.3693,0.6303,3.4772
+11,2026-11-29,Hoffenheim,Augsburg,0,4,reconstructed,football_data_scaled,0.5401,0.2000,0.2599,0.8200,0.7864,0.5207,0.2160,0.2633,0.7500,4.4441
+11,2026-11-29,Dortmund,Leverkusen,1,2,reconstructed,football_data_scaled,0.4608,0.2406,0.2986,0.6943,0.7001,0.4619,0.2386,0.2996,0.6760,3.5832
+12,2026-12-04,Bayern Munich,Paderborn,1,0,reconstructed,football_data_scaled,0.8830,0.0756,0.0414,0.9015,0.6536,0.7969,0.1193,0.0838,0.7948,5.3454
+12,2026-12-05,Augsburg,FC Koln,2,0,reconstructed,football_data_scaled,0.4783,0.2168,0.3048,0.7850,0.7690,0.4811,0.2405,0.2784,0.6463,4.1647
+12,2026-12-05,Freiburg,Hoffenheim,1,1,reconstructed,football_data_scaled,0.4441,0.2646,0.2914,0.5995,0.6295,0.5125,0.2387,0.2488,0.6284,3.1032
+12,2026-12-05,Leverkusen,M'gladbach,3,1,reconstructed,football_data_scaled,0.6681,0.1786,0.1533,0.7839,0.7051,0.6859,0.1672,0.1468,0.7515,4.1560
+12,2026-12-05,RB Leipzig,Mainz,1,3,reconstructed,football_data_scaled,0.6494,0.1708,0.1798,0.8476,0.7771,0.5497,0.2276,0.2227,0.6379,4.6988
+12,2026-12-05,Union Berlin,Hamburg,1,2,reconstructed,football_data_scaled,0.3505,0.2858,0.3637,0.5330,0.5863,0.4005,0.2764,0.3231,0.5253,2.8104
+12,2026-12-05,Ein Frankfurt,Werder Bremen,2,1,reconstructed,football_data_scaled,0.4545,0.2472,0.2984,0.6692,0.6817,0.4668,0.2437,0.2896,0.6682,3.4469
+12,2026-12-06,Schalke 04,Dortmund,0,1,reconstructed,football_data_scaled,0.1818,0.2118,0.6064,0.7019,0.6613,0.1978,0.2326,0.5695,0.5781,3.6264
+12,2026-12-06,Elversberg,Stuttgart,5,2,reconstructed,football_data_scaled,0.3140,0.2126,0.4734,0.8034,0.7845,0.3127,0.2405,0.4467,0.6737,4.3058
+13,2026-12-11,Hamburg,Schalke 04,1,3,reconstructed,football_data_scaled,0.5814,0.2179,0.2007,0.7027,0.6729,0.4372,0.2663,0.2965,0.5669,3.6308
+13,2026-12-12,Dortmund,Augsburg,4,2,reconstructed,football_data_scaled,0.5264,0.2205,0.2531,0.7427,0.7247,0.6133,0.2009,0.1858,0.7022,3.8729
+13,2026-12-12,FC Koln,RB Leipzig,4,1,reconstructed,football_data_scaled,0.3288,0.2296,0.4417,0.7468,0.7435,0.2513,0.2221,0.5266,0.7124,3.8997
+13,2026-12-12,Paderborn,Elversberg,1,4,reconstructed,football_data_scaled,0.4579,0.2052,0.3369,0.8357,0.8128,0.3819,0.2525,0.3656,0.6413,4.5848
+13,2026-12-12,Stuttgart,Union Berlin,2,1,reconstructed,football_data_scaled,0.6934,0.1647,0.1419,0.8164,0.7233,0.6409,0.1927,0.1665,0.6959,4.4127
+13,2026-12-12,M'gladbach,Ein Frankfurt,2,2,reconstructed,football_data_scaled,0.3912,0.2363,0.3725,0.7285,0.7326,0.3307,0.2366,0.4328,0.7118,3.7840
+13,2026-12-13,Mainz,Freiburg,1,4,reconstructed,football_data_scaled,0.4270,0.2599,0.3131,0.6258,0.6522,0.3753,0.2860,0.3387,0.4775,3.2274
+13,2026-12-13,Hoffenheim,Bayern Munich,3,1,reconstructed,football_data_scaled,0.2167,0.1960,0.5874,0.8000,0.7554,0.2865,0.2292,0.4843,0.7267,4.2790
+13,2026-12-13,Werder Bremen,Leverkusen,0,3,reconstructed,football_data_scaled,0.2481,0.2247,0.5271,0.7231,0.7085,0.2472,0.2337,0.5191,0.6829,3.7513

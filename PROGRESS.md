@@ -182,3 +182,6 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   accuracy), rebuilt by the pipeline as its last step. Every file has schema_version,
   model_version and the "no betting advice" notice. xG calculator: exports/xg_model_a/.
   The JSON files are gitignored (they change every matchday); the README is the contract.
+- 2026-12-20: Web app, step 1: export schema 2 (team slug, Elo over time, score grid 0-5,
+  graded matches), xg() also returns the SHAP start value. The dashboard JSON files are now
+  committed (the web app's API reads only committed files).

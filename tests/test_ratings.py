@@ -105,3 +105,19 @@ def test_ratings_on_a_future_day_match_the_ratings_for_that_day():
     home, away = m.loc[last, "home_team"], m.loc[last, "away_team"]
     expected = np.exp(base + bonus + ratings.loc[home, "attack"] - ratings.loc[away, "defence"])
     assert expected == pytest.approx(per_match.loc[last, "pred_home_xg"])
+
+
+def test_elo_timeline_and_elo_on_a_day():
+    from src.models.elo import elo_on, elo_timeline
+
+    m = league(np.random.default_rng(3))
+    timeline = elo_timeline(m)
+    pre, _ = elo_ratings(m)
+    first = m.index[0]
+    assert timeline[(timeline.team == m.loc[first, "home_team"])]["elo_before"].iloc[0] == pre.loc[first, "home_elo"]
+    # before any match: the start rating; after the first match: its result
+    day0 = m.loc[first, "match_date"]
+    team = m.loc[first, "home_team"]
+    assert elo_on(timeline, team, 2017, day0) == 1500
+    after = timeline[(timeline.team == team)]["elo_after"].iloc[0]
+    assert elo_on(timeline, team, 2017, day0 + pd.Timedelta(days=1)) == after

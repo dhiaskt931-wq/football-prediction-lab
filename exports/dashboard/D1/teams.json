@@ -1,0 +1,2394 @@
+{
+  "schema_version": 2,
+  "model_version": 2,
+  "notice": "Forecasts and analysis only. This is a learning project and gives no betting advice. Bookmaker odds are used only as an accuracy benchmark.",
+  "league": "D1",
+  "season": "2026/27",
+  "data_until": "2026-12-13",
+  "generated_on": "2026-12-20",
+  "explain": {
+    "elo": "Elo from results only (start 1500); a win against a strong team gains more",
+    "attack_pct": "% more xG created than the league average (negative = less)",
+    "defence_pct": "% less xG allowed than the league average (negative = more)",
+    "xpoints": "expected points from both teams' xG in each match",
+    "points_minus_xpoints": "above 0 = more points than the chances were worth"
+  },
+  "teams": [
+    {
+      "team": "Augsburg",
+      "slug": "augsburg",
+      "rating": {
+        "elo": 1518.0796,
+        "elo_rank": 9,
+        "attack_pct": 12.3785,
+        "defence_pct": -4.7109,
+        "attack_rank": 5,
+        "defence_rank": 12
+      },
+      "season": {
+        "matches": 13,
+        "points": 18,
+        "xpoints": 18.8031,
+        "goals": 31,
+        "xg": 30.6879,
+        "conceded": 25,
+        "xg_against": 28.378,
+        "points_minus_xpoints": -0.8031,
+        "table_rank": 9,
+        "xg_table_rank": 9
+      },
+      "form": {
+        "season_xg_diff": 0.1777,
+        "last_5_xg_diff": 0.8483
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1478.486,
+          "attack_pct": -2.0095,
+          "defence_pct": -8.0767
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1487.6237,
+          "attack_pct": 2.3188,
+          "defence_pct": -5.565
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1511.5354,
+          "attack_pct": 6.6566,
+          "defence_pct": -10.3184
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1513.3374,
+          "attack_pct": 2.59,
+          "defence_pct": -6.8957
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1503.9021,
+          "attack_pct": 1.2362,
+          "defence_pct": -10.3991
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1503.9021,
+          "attack_pct": 1.2108,
+          "defence_pct": -10.3496
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1503.9021,
+          "attack_pct": 1.1894,
+          "defence_pct": -10.2995
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1510.5826,
+          "attack_pct": 5.4275,
+          "defence_pct": -19.8229
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1500.2709,
+          "attack_pct": 14.1144,
+          "defence_pct": -26.2204
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1495.9607,
+          "attack_pct": 13.9802,
+          "defence_pct": -26.2609
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1484.9559,
+          "attack_pct": 12.5928,
+          "defence_pct": -25.0261
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1477.8552,
+          "attack_pct": 13.6542,
+          "defence_pct": -21.4918
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1477.8552,
+          "attack_pct": 13.6,
+          "defence_pct": -21.4249
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1489.7703,
+          "attack_pct": 19.2988,
+          "defence_pct": -16.6718
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1515.1465,
+          "attack_pct": 18.3672,
+          "defence_pct": -12.3934
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1522.6496,
+          "attack_pct": 12.2557,
+          "defence_pct": -8.7926
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1518.0796,
+          "attack_pct": 12.3785,
+          "defence_pct": -4.7109
+        }
+      ]
+    },
+    {
+      "team": "Bayern Munich",
+      "slug": "bayern-munich",
+      "rating": {
+        "elo": 1835.7684,
+        "elo_rank": 1,
+        "attack_pct": 55.0206,
+        "defence_pct": 15.1351,
+        "attack_rank": 1,
+        "defence_rank": 3
+      },
+      "season": {
+        "matches": 13,
+        "points": 26,
+        "xpoints": 27.5512,
+        "goals": 32,
+        "xg": 39.6653,
+        "conceded": 13,
+        "xg_against": 19.0273,
+        "points_minus_xpoints": -1.5512,
+        "table_rank": 4,
+        "xg_table_rank": 1
+      },
+      "form": {
+        "season_xg_diff": 1.5875,
+        "last_5_xg_diff": -0.3047
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1873.343,
+          "attack_pct": 73.4627,
+          "defence_pct": 12.07
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1878.5405,
+          "attack_pct": 74.3212,
+          "defence_pct": 16.4298
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1870.2664,
+          "attack_pct": 64.3244,
+          "defence_pct": 20.3282
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1872.4666,
+          "attack_pct": 61.4611,
+          "defence_pct": 24.7749
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1874.3533,
+          "attack_pct": 67.4111,
+          "defence_pct": 24.2707
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1874.3533,
+          "attack_pct": 67.2285,
+          "defence_pct": 24.1847
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1874.3533,
+          "attack_pct": 67.051,
+          "defence_pct": 24.0995
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1867.6728,
+          "attack_pct": 78.7187,
+          "defence_pct": 19.0235
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1872.7429,
+          "attack_pct": 76.834,
+          "defence_pct": 23.1586
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1879.1813,
+          "attack_pct": 80.8026,
+          "defence_pct": 23.2172
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1873.2109,
+          "attack_pct": 91.0464,
+          "defence_pct": 24.3952
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1876.465,
+          "attack_pct": 88.6403,
+          "defence_pct": 28.2644
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1876.465,
+          "attack_pct": 88.4355,
+          "defence_pct": 28.1794
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1867.1596,
+          "attack_pct": 78.3694,
+          "defence_pct": 25.4742
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1859.4628,
+          "attack_pct": 66.0761,
+          "defence_pct": 27.6685
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1860.3644,
+          "attack_pct": 59.2722,
+          "defence_pct": 24.213
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1835.7684,
+          "attack_pct": 55.0206,
+          "defence_pct": 15.1351
+        }
+      ]
+    },
+    {
+      "team": "Dortmund",
+      "slug": "dortmund",
+      "rating": {
+        "elo": 1735.3932,
+        "elo_rank": 2,
+        "attack_pct": -2.4939,
+        "defence_pct": 18.7729,
+        "attack_rank": 11,
+        "defence_rank": 2
+      },
+      "season": {
+        "matches": 13,
+        "points": 30,
+        "xpoints": 21.0156,
+        "goals": 23,
+        "xg": 23.1209,
+        "conceded": 11,
+        "xg_against": 20.3783,
+        "points_minus_xpoints": 8.9844,
+        "table_rank": 1,
+        "xg_table_rank": 5
+      },
+      "form": {
+        "season_xg_diff": 0.211,
+        "last_5_xg_diff": 0.012
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1717.1815,
+          "attack_pct": 22.1337,
+          "defence_pct": 20.723
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1720.3077,
+          "attack_pct": 14.9441,
+          "defence_pct": 23.1624
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1727.9266,
+          "attack_pct": 15.8193,
+          "defence_pct": 20.2518
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1730.6018,
+          "attack_pct": 18.1728,
+          "defence_pct": 21.8115
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1740.437,
+          "attack_pct": 19.8788,
+          "defence_pct": 26.3502
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1740.437,
+          "attack_pct": 19.7846,
+          "defence_pct": 26.277
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1740.437,
+          "attack_pct": 19.6926,
+          "defence_pct": 26.1993
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1732.4754,
+          "attack_pct": 20.3138,
+          "defence_pct": 25.2373
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1726.9126,
+          "attack_pct": 15.8902,
+          "defence_pct": 27.4614
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1729.9618,
+          "attack_pct": 13.9689,
+          "defence_pct": 28.1263
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1735.9322,
+          "attack_pct": 13.928,
+          "defence_pct": 20.5155
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1737.8107,
+          "attack_pct": 8.3478,
+          "defence_pct": 19.3771
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1737.8107,
+          "attack_pct": 8.323,
+          "defence_pct": 19.3242
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1742.003,
+          "attack_pct": 6.2554,
+          "defence_pct": 22.4661
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1727.2889,
+          "attack_pct": 2.9044,
+          "defence_pct": 18.0197
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1730.8233,
+          "attack_pct": -0.3948,
+          "defence_pct": 19.185
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1735.3932,
+          "attack_pct": -2.4939,
+          "defence_pct": 18.7729
+        }
+      ]
+    },
+    {
+      "team": "Ein Frankfurt",
+      "slug": "ein-frankfurt",
+      "rating": {
+        "elo": 1540.9454,
+        "elo_rank": 7,
+        "attack_pct": -1.2671,
+        "defence_pct": -0.2953,
+        "attack_rank": 10,
+        "defence_rank": 9
+      },
+      "season": {
+        "matches": 13,
+        "points": 20,
+        "xpoints": 18.6026,
+        "goals": 22,
+        "xg": 26.0428,
+        "conceded": 25,
+        "xg_against": 26.4831,
+        "points_minus_xpoints": 1.3974,
+        "table_rank": 6,
+        "xg_table_rank": 10
+      },
+      "form": {
+        "season_xg_diff": -0.0339,
+        "last_5_xg_diff": 0.2078
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1530.9962,
+          "attack_pct": -8.7804,
+          "defence_pct": 4.5251
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1531.1237,
+          "attack_pct": -6.1994,
+          "defence_pct": 5.2757
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1507.2119,
+          "attack_pct": -5.0938,
+          "defence_pct": 4.556
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1527.3137,
+          "attack_pct": -2.685,
+          "defence_pct": 4.3669
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1525.5749,
+          "attack_pct": -0.77,
+          "defence_pct": -1.8089
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1525.5749,
+          "attack_pct": -0.7859,
+          "defence_pct": -1.7881
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1525.5749,
+          "attack_pct": -0.7971,
+          "defence_pct": -1.7701
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1514.2294,
+          "attack_pct": -0.0831,
+          "defence_pct": -7.7596
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1518.9083,
+          "attack_pct": -1.5165,
+          "defence_pct": -3.6953
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1515.8591,
+          "attack_pct": -2.1744,
+          "defence_pct": -2.1023
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1523.8997,
+          "attack_pct": -0.6069,
+          "defence_pct": -2.4912
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1523.1388,
+          "attack_pct": -1.6406,
+          "defence_pct": -6.4588
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1523.1388,
+          "attack_pct": -1.6353,
+          "defence_pct": -6.4209
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1530.9515,
+          "attack_pct": 0.0237,
+          "defence_pct": -6.5912
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1535.8114,
+          "attack_pct": -2.4594,
+          "defence_pct": -4.9874
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1542.0391,
+          "attack_pct": -2.6408,
+          "defence_pct": -2.5592
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1540.9454,
+          "attack_pct": -1.2671,
+          "defence_pct": -0.2953
+        }
+      ]
+    },
+    {
+      "team": "Elversberg",
+      "slug": "elversberg",
+      "rating": {
+        "elo": 1450.4217,
+        "elo_rank": 12,
+        "attack_pct": 5.5711,
+        "defence_pct": -16.633,
+        "attack_rank": 7,
+        "defence_rank": 16
+      },
+      "season": {
+        "matches": 13,
+        "points": 19,
+        "xpoints": 15.1105,
+        "goals": 26,
+        "xg": 24.9356,
+        "conceded": 27,
+        "xg_against": 29.9957,
+        "points_minus_xpoints": 3.8895,
+        "table_rank": 7,
+        "xg_table_rank": 13
+      },
+      "form": {
+        "season_xg_diff": -0.3892,
+        "last_5_xg_diff": 0.4343
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1387.752,
+          "attack_pct": -19.822,
+          "defence_pct": -14.7605
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1402.8763,
+          "attack_pct": -20.6245,
+          "defence_pct": -25.3503
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1417.0831,
+          "attack_pct": 15.4476,
+          "defence_pct": -40.4828
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1414.883,
+          "attack_pct": 3.7274,
+          "defence_pct": -36.26
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1417.2233,
+          "attack_pct": -11.3695,
+          "defence_pct": -21.7401
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1417.2233,
+          "attack_pct": -11.4856,
+          "defence_pct": -21.7117
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1417.2233,
+          "attack_pct": -11.6,
+          "defence_pct": -21.6766
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1409.7517,
+          "attack_pct": -22.9448,
+          "defence_pct": -14.9287
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1420.0634,
+          "attack_pct": -3.0844,
+          "defence_pct": -38.8559
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1414.0402,
+          "attack_pct": -6.7243,
+          "defence_pct": -36.343
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1432.1807,
+          "attack_pct": -12.9119,
+          "defence_pct": -27.2028
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1430.3022,
+          "attack_pct": -11.987,
+          "defence_pct": -19.5728
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1430.3022,
+          "attack_pct": -12.0434,
+          "defence_pct": -19.559
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1421.6805,
+          "attack_pct": -14.1984,
+          "defence_pct": -13.2
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1405.4622,
+          "attack_pct": -9.7032,
+          "defence_pct": -17.9814
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1429.002,
+          "attack_pct": 4.0525,
+          "defence_pct": -23.8782
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1450.4217,
+          "attack_pct": 5.5711,
+          "defence_pct": -16.633
+        }
+      ]
+    },
+    {
+      "team": "FC Koln",
+      "slug": "fc-koln",
+      "rating": {
+        "elo": 1430.7027,
+        "elo_rank": 13,
+        "attack_pct": 2.2651,
+        "defence_pct": 7.267,
+        "attack_rank": 9,
+        "defence_rank": 6
+      },
+      "season": {
+        "matches": 13,
+        "points": 16,
+        "xpoints": 20.2249,
+        "goals": 20,
+        "xg": 27.0645,
+        "conceded": 18,
+        "xg_against": 23.2142,
+        "points_minus_xpoints": -4.2249,
+        "table_rank": 11,
+        "xg_table_rank": 7
+      },
+      "form": {
+        "season_xg_diff": 0.2962,
+        "last_5_xg_diff": 0.6616
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1390.4781,
+          "attack_pct": -1.8711,
+          "defence_pct": -4.0278
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1402.6774,
+          "attack_pct": -0.812,
+          "defence_pct": -1.371
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1398.0784,
+          "attack_pct": 5.3199,
+          "defence_pct": -6.8961
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1396.7499,
+          "attack_pct": 2.1956,
+          "defence_pct": -6.1445
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1389.481,
+          "attack_pct": 5.4488,
+          "defence_pct": -8.8939
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1389.481,
+          "attack_pct": 5.4041,
+          "defence_pct": -8.8417
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1389.481,
+          "attack_pct": 5.3582,
+          "defence_pct": -8.7856
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1398.1705,
+          "attack_pct": 1.5736,
+          "defence_pct": -7.0873
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1393.4916,
+          "attack_pct": -1.8239,
+          "defence_pct": -5.2491
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1390.9256,
+          "attack_pct": -4.151,
+          "defence_pct": -3.5183
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1394.5879,
+          "attack_pct": -4.7916,
+          "defence_pct": -0.3141
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1388.8695,
+          "attack_pct": -6.8604,
+          "defence_pct": -0.5288
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1388.8695,
+          "attack_pct": -6.8376,
+          "defence_pct": -0.5017
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1398.175,
+          "attack_pct": -4.2145,
+          "defence_pct": 8.9542
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1414.3933,
+          "attack_pct": -2.3942,
+          "defence_pct": 5.0586
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1406.8902,
+          "attack_pct": -7.6324,
+          "defence_pct": 10.215
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1430.7027,
+          "attack_pct": 2.2651,
+          "defence_pct": 7.267
+        }
+      ]
+    },
+    {
+      "team": "Freiburg",
+      "slug": "freiburg",
+      "rating": {
+        "elo": 1591.3517,
+        "elo_rank": 6,
+        "attack_pct": -11.0691,
+        "defence_pct": 24.6291,
+        "attack_rank": 12,
+        "defence_rank": 1
+      },
+      "season": {
+        "matches": 13,
+        "points": 27,
+        "xpoints": 22.5775,
+        "goals": 28,
+        "xg": 23.7417,
+        "conceded": 14,
+        "xg_against": 16.6989,
+        "points_minus_xpoints": 4.4225,
+        "table_rank": 3,
+        "xg_table_rank": 4
+      },
+      "form": {
+        "season_xg_diff": 0.5418,
+        "last_5_xg_diff": 0.8151
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1528.5526,
+          "attack_pct": -11.7819,
+          "defence_pct": 7.3449
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1537.405,
+          "attack_pct": -10.1608,
+          "defence_pct": 11.0204
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1545.8663,
+          "attack_pct": -10.1595,
+          "defence_pct": 11.4479
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1556.2813,
+          "attack_pct": -10.3939,
+          "defence_pct": 14.5524
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1558.0201,
+          "attack_pct": -3.6153,
+          "defence_pct": 12.7379
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1558.0201,
+          "attack_pct": -3.6289,
+          "defence_pct": 12.7328
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1558.0201,
+          "attack_pct": -3.6445,
+          "defence_pct": 12.7323
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1561.987,
+          "attack_pct": -8.397,
+          "defence_pct": 17.1459
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1557.3706,
+          "attack_pct": -8.3936,
+          "defence_pct": 18.484
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1550.9322,
+          "attack_pct": -8.4987,
+          "defence_pct": 14.6216
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1561.937,
+          "attack_pct": -10.0119,
+          "defence_pct": 16.8661
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1568.4966,
+          "attack_pct": -7.6925,
+          "defence_pct": 19.4932
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1568.4966,
+          "attack_pct": -7.6704,
+          "defence_pct": 19.4428
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1577.1182,
+          "attack_pct": -11.7531,
+          "defence_pct": 20.7031
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1576.6841,
+          "attack_pct": -11.453,
+          "defence_pct": 21.4025
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1572.2862,
+          "attack_pct": -12.7156,
+          "defence_pct": 21.9951
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1591.3517,
+          "attack_pct": -11.0691,
+          "defence_pct": 24.6291
+        }
+      ]
+    },
+    {
+      "team": "Hamburg",
+      "slug": "hamburg",
+      "rating": {
+        "elo": 1420.8323,
+        "elo_rank": 14,
+        "attack_pct": -23.0476,
+        "defence_pct": -3.2598,
+        "attack_rank": 17,
+        "defence_rank": 11
+      },
+      "season": {
+        "matches": 13,
+        "points": 16,
+        "xpoints": 14.1272,
+        "goals": 13,
+        "xg": 18.383,
+        "conceded": 28,
+        "xg_against": 25.3352,
+        "points_minus_xpoints": 1.8728,
+        "table_rank": 11,
+        "xg_table_rank": 14
+      },
+      "form": {
+        "season_xg_diff": -0.5348,
+        "last_5_xg_diff": 0.1523
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1433.4517,
+          "attack_pct": -19.3032,
+          "defence_pct": -14.317
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1430.3256,
+          "attack_pct": -19.6463,
+          "defence_pct": -4.3438
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1410.3229,
+          "attack_pct": -25.559,
+          "defence_pct": -10.7593
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1404.1063,
+          "attack_pct": -28.4464,
+          "defence_pct": -8.8803
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1411.3752,
+          "attack_pct": -25.5843,
+          "defence_pct": -10.9492
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1411.3752,
+          "attack_pct": -25.4989,
+          "defence_pct": -10.9225
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1411.3752,
+          "attack_pct": -25.4061,
+          "defence_pct": -10.9006
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1426.761,
+          "attack_pct": -24.2892,
+          "defence_pct": -4.7682
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1440.0261,
+          "attack_pct": -23.9602,
+          "defence_pct": -5.9571
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1431.3259,
+          "attack_pct": -27.2908,
+          "defence_pct": -6.7113
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1423.2853,
+          "attack_pct": -26.0112,
+          "defence_pct": -6.9106
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1434.7024,
+          "attack_pct": -24.2525,
+          "defence_pct": -11.1949
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1434.7024,
+          "attack_pct": -24.1673,
+          "defence_pct": -11.1565
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1422.9386,
+          "attack_pct": -22.7245,
+          "defence_pct": -8.5599
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1430.6354,
+          "attack_pct": -25.6461,
+          "defence_pct": 1.0139
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1442.5012,
+          "attack_pct": -19.4664,
+          "defence_pct": -1.65
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1420.8323,
+          "attack_pct": -23.0476,
+          "defence_pct": -3.2598
+        }
+      ]
+    },
+    {
+      "team": "Hoffenheim",
+      "slug": "hoffenheim",
+      "rating": {
+        "elo": 1531.7026,
+        "elo_rank": 8,
+        "attack_pct": 11.3168,
+        "defence_pct": 8.6308,
+        "attack_rank": 6,
+        "defence_rank": 5
+      },
+      "season": {
+        "matches": 13,
+        "points": 16,
+        "xpoints": 20.6533,
+        "goals": 20,
+        "xg": 28.5717,
+        "conceded": 24,
+        "xg_against": 22.6389,
+        "points_minus_xpoints": -4.6533,
+        "table_rank": 11,
+        "xg_table_rank": 6
+      },
+      "form": {
+        "season_xg_diff": 0.4564,
+        "last_5_xg_diff": 0.2018
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1558.1601,
+          "attack_pct": 7.8007,
+          "defence_pct": 5.2214
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1545.9607,
+          "attack_pct": 7.7029,
+          "defence_pct": 6.7188
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1538.3418,
+          "attack_pct": 8.6992,
+          "defence_pct": 4.7178
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1548.8314,
+          "attack_pct": 10.9728,
+          "defence_pct": 1.549
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1530.583,
+          "attack_pct": 12.0317,
+          "defence_pct": 2.3726
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1530.583,
+          "attack_pct": 11.9553,
+          "defence_pct": 2.4009
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1530.583,
+          "attack_pct": 11.8798,
+          "defence_pct": 2.4265
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1515.1972,
+          "attack_pct": 5.6734,
+          "defence_pct": 2.8681
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1525.1915,
+          "attack_pct": 4.9034,
+          "defence_pct": 8.1913
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1546.1953,
+          "attack_pct": 12.6468,
+          "defence_pct": 11.659
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1531.813,
+          "attack_pct": 11.7059,
+          "defence_pct": 12.2698
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1535.8977,
+          "attack_pct": 7.9381,
+          "defence_pct": 5.7426
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1535.8977,
+          "attack_pct": 7.9162,
+          "defence_pct": 5.7471
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1528.085,
+          "attack_pct": 9.396,
+          "defence_pct": 4.2795
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1502.7088,
+          "attack_pct": 3.3521,
+          "defence_pct": 4.7102
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1507.1066,
+          "attack_pct": 1.8575,
+          "defence_pct": 4.6927
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1531.7026,
+          "attack_pct": 11.3168,
+          "defence_pct": 8.6308
+        }
+      ]
+    },
+    {
+      "team": "Leverkusen",
+      "slug": "leverkusen",
+      "rating": {
+        "elo": 1685.1208,
+        "elo_rank": 3,
+        "attack_pct": 34.081,
+        "defence_pct": 14.9615,
+        "attack_rank": 3,
+        "defence_rank": 4
+      },
+      "season": {
+        "matches": 13,
+        "points": 28,
+        "xpoints": 24.9151,
+        "goals": 32,
+        "xg": 34.1753,
+        "conceded": 19,
+        "xg_against": 20.1651,
+        "points_minus_xpoints": 3.0849,
+        "table_rank": 2,
+        "xg_table_rank": 2
+      },
+      "form": {
+        "season_xg_diff": 1.0777,
+        "last_5_xg_diff": 2.3762
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1674.4062,
+          "attack_pct": 29.8152,
+          "defence_pct": 7.8854
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1659.2819,
+          "attack_pct": 29.2206,
+          "defence_pct": 11.4809
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1664.8343,
+          "attack_pct": 30.3449,
+          "defence_pct": 16.5851
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1663.0323,
+          "attack_pct": 28.1958,
+          "defence_pct": 19.2424
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1672.5764,
+          "attack_pct": 30.4254,
+          "defence_pct": 19.9154
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1672.5764,
+          "attack_pct": 30.3148,
+          "defence_pct": 19.8526
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1672.5764,
+          "attack_pct": 30.2139,
+          "defence_pct": 19.7916
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1681.0909,
+          "attack_pct": 29.4507,
+          "defence_pct": 15.9408
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1685.7072,
+          "attack_pct": 25.6241,
+          "defence_pct": 17.4514
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1664.7034,
+          "attack_pct": 21.4608,
+          "defence_pct": 9.7865
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1643.5881,
+          "attack_pct": 21.5138,
+          "defence_pct": 5.354
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1649.3065,
+          "attack_pct": 20.2328,
+          "defence_pct": 4.5539
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1649.3065,
+          "attack_pct": 20.1788,
+          "defence_pct": 4.5474
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1654.1595,
+          "attack_pct": 25.5806,
+          "defence_pct": 7.8738
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1668.8735,
+          "attack_pct": 29.4357,
+          "defence_pct": 11.5631
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1672.5624,
+          "attack_pct": 33.0953,
+          "defence_pct": 13.1625
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1685.1208,
+          "attack_pct": 34.081,
+          "defence_pct": 14.9615
+        }
+      ]
+    },
+    {
+      "team": "M'gladbach",
+      "slug": "mgladbach",
+      "rating": {
+        "elo": 1414.9804,
+        "elo_rank": 15,
+        "attack_pct": -13.987,
+        "defence_pct": -11.1856,
+        "attack_rank": 14,
+        "defence_rank": 14
+      },
+      "season": {
+        "matches": 13,
+        "points": 6,
+        "xpoints": 13.3905,
+        "goals": 18,
+        "xg": 21.7574,
+        "conceded": 34,
+        "xg_against": 31.7732,
+        "points_minus_xpoints": -7.3905,
+        "table_rank": 18,
+        "xg_table_rank": 16
+      },
+      "form": {
+        "season_xg_diff": -0.7705,
+        "last_5_xg_diff": -0.994
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1475.6764,
+          "attack_pct": -17.0945,
+          "defence_pct": 2.8918
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1468.7089,
+          "attack_pct": -17.852,
+          "defence_pct": 1.6146
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1454.5021,
+          "attack_pct": -15.3723,
+          "defence_pct": -4.6064
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1444.087,
+          "attack_pct": -18.7923,
+          "defence_pct": -6.1452
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1433.687,
+          "attack_pct": -11.4966,
+          "defence_pct": -12.897
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1433.687,
+          "attack_pct": -11.4727,
+          "defence_pct": -12.8593
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1433.687,
+          "attack_pct": -11.4468,
+          "defence_pct": -12.8272
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1424.9974,
+          "attack_pct": -11.7888,
+          "defence_pct": -9.1176
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1415.0032,
+          "attack_pct": -17.5561,
+          "defence_pct": -7.9613
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1431.9277,
+          "attack_pct": -11.8524,
+          "defence_pct": -5.1824
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1428.6618,
+          "attack_pct": -11.7394,
+          "defence_pct": -5.413
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1417.2448,
+          "attack_pct": -9.9029,
+          "defence_pct": -9.2154
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1417.2448,
+          "attack_pct": -9.8713,
+          "defence_pct": -9.1778
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1413.0524,
+          "attack_pct": -13.8785,
+          "defence_pct": -7.1845
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1417.5756,
+          "attack_pct": -9.4036,
+          "defence_pct": -5.3058
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1413.8867,
+          "attack_pct": -11.6677,
+          "defence_pct": -10.183
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1414.9804,
+          "attack_pct": -13.987,
+          "defence_pct": -11.1856
+        }
+      ]
+    },
+    {
+      "team": "Mainz",
+      "slug": "mainz",
+      "rating": {
+        "elo": 1494.3838,
+        "elo_rank": 10,
+        "attack_pct": 3.3928,
+        "defence_pct": 1.4608,
+        "attack_rank": 8,
+        "defence_rank": 8
+      },
+      "season": {
+        "matches": 13,
+        "points": 16,
+        "xpoints": 20.0885,
+        "goals": 25,
+        "xg": 25.9743,
+        "conceded": 28,
+        "xg_against": 24.0252,
+        "points_minus_xpoints": -4.0885,
+        "table_rank": 11,
+        "xg_table_rank": 8
+      },
+      "form": {
+        "season_xg_diff": 0.1499,
+        "last_5_xg_diff": -0.904
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1526.0432,
+          "attack_pct": 19.2366,
+          "defence_pct": -3.0344
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1520.279,
+          "attack_pct": 14.8968,
+          "defence_pct": 2.5555
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1540.2817,
+          "attack_pct": 20.4571,
+          "defence_pct": 6.0611
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1520.18,
+          "attack_pct": 18.2439,
+          "defence_pct": 2.5246
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1530.58,
+          "attack_pct": 24.6296,
+          "defence_pct": -3.3506
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1530.58,
+          "attack_pct": 24.5171,
+          "defence_pct": -3.2845
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1530.58,
+          "attack_pct": 24.4086,
+          "defence_pct": -3.2163
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1522.0655,
+          "attack_pct": 27.8658,
+          "defence_pct": -1.4711
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1531.1859,
+          "attack_pct": 25.8568,
+          "defence_pct": 2.8266
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1516.762,
+          "attack_pct": 24.9629,
+          "defence_pct": -4.1026
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1498.6215,
+          "attack_pct": 20.9982,
+          "defence_pct": -1.3166
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1495.3674,
+          "attack_pct": 15.2604,
+          "defence_pct": -0.0231
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1495.3674,
+          "attack_pct": 15.2125,
+          "defence_pct": -0.0067
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1483.4523,
+          "attack_pct": 11.0486,
+          "defence_pct": -6.6041
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1489.1107,
+          "attack_pct": 6.9967,
+          "defence_pct": -3.6117
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1513.4492,
+          "attack_pct": 6.1096,
+          "defence_pct": 3.3861
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1494.3838,
+          "attack_pct": 3.3928,
+          "defence_pct": 1.4608
+        }
+      ]
+    },
+    {
+      "team": "Paderborn",
+      "slug": "paderborn",
+      "rating": {
+        "elo": 1396.7443,
+        "elo_rank": 16,
+        "attack_pct": -12.4319,
+        "defence_pct": -19.3459,
+        "attack_rank": 13,
+        "defence_rank": 17
+      },
+      "season": {
+        "matches": 13,
+        "points": 13,
+        "xpoints": 13.5322,
+        "goals": 17,
+        "xg": 20.2565,
+        "conceded": 21,
+        "xg_against": 29.4112,
+        "points_minus_xpoints": -0.5322,
+        "table_rank": 15,
+        "xg_table_rank": 15
+      },
+      "form": {
+        "season_xg_diff": -0.7042,
+        "last_5_xg_diff": -0.3859
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1387.752,
+          "attack_pct": -19.822,
+          "defence_pct": -14.7605
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1393.5162,
+          "attack_pct": -31.3737,
+          "defence_pct": 11.2403
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1385.0549,
+          "attack_pct": -38.1785,
+          "defence_pct": 12.255
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1382.3797,
+          "attack_pct": -43.5998,
+          "defence_pct": -1.5349
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1400.6281,
+          "attack_pct": -46.5519,
+          "defence_pct": 0.0612
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1400.6281,
+          "attack_pct": -46.1962,
+          "defence_pct": -0.0598
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1400.6281,
+          "attack_pct": -45.8658,
+          "defence_pct": -0.2069
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1391.158,
+          "attack_pct": -35.6862,
+          "defence_pct": -8.7813
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1395.4447,
+          "attack_pct": -32.3408,
+          "defence_pct": -23.2071
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1404.1448,
+          "attack_pct": -32.0657,
+          "defence_pct": -15.4093
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1407.4107,
+          "attack_pct": -31.2473,
+          "defence_pct": -12.0913
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1408.1717,
+          "attack_pct": -26.1856,
+          "defence_pct": -14.1414
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1408.1717,
+          "attack_pct": -26.1404,
+          "defence_pct": -14.1158
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1403.3187,
+          "attack_pct": -29.7525,
+          "defence_pct": -26.3632
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1419.0656,
+          "attack_pct": -11.2805,
+          "defence_pct": -24.3525
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1418.164,
+          "attack_pct": -6.016,
+          "defence_pct": -17.0532
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1396.7443,
+          "attack_pct": -12.4319,
+          "defence_pct": -19.3459
+        }
+      ]
+    },
+    {
+      "team": "RB Leipzig",
+      "slug": "rb-leipzig",
+      "rating": {
+        "elo": 1604.3067,
+        "elo_rank": 4,
+        "attack_pct": 37.4304,
+        "defence_pct": -1.6184,
+        "attack_rank": 2,
+        "defence_rank": 10
+      },
+      "season": {
+        "matches": 13,
+        "points": 22,
+        "xpoints": 22.9118,
+        "goals": 36,
+        "xg": 36.3907,
+        "conceded": 23,
+        "xg_against": 24.4851,
+        "points_minus_xpoints": -0.9118,
+        "table_rank": 5,
+        "xg_table_rank": 3
+      },
+      "form": {
+        "season_xg_diff": 0.9158,
+        "last_5_xg_diff": 0.5095
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1627.5109,
+          "attack_pct": 27.7712,
+          "defence_pct": -1.0282
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1634.4783,
+          "attack_pct": 31.3195,
+          "defence_pct": 2.6619
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1614.3821,
+          "attack_pct": 28.4783,
+          "defence_pct": 4.672
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1620.5987,
+          "attack_pct": 25.9989,
+          "defence_pct": 7.0004
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1611.0546,
+          "attack_pct": 24.0585,
+          "defence_pct": 6.9181
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1611.0546,
+          "attack_pct": 23.9545,
+          "defence_pct": 6.9206
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1611.0546,
+          "attack_pct": 23.8553,
+          "defence_pct": 6.9331
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1622.4001,
+          "attack_pct": 31.3132,
+          "defence_pct": 6.3184
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1617.33,
+          "attack_pct": 28.2379,
+          "defence_pct": 5.635
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1623.3532,
+          "attack_pct": 27.2518,
+          "defence_pct": 7.2428
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1632.6721,
+          "attack_pct": 35.1562,
+          "defence_pct": 9.2725
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1639.7728,
+          "attack_pct": 30.8018,
+          "defence_pct": 8.163
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1639.7728,
+          "attack_pct": 30.7286,
+          "defence_pct": 8.1493
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1652.0236,
+          "attack_pct": 44.8968,
+          "defence_pct": 10.031
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1652.4578,
+          "attack_pct": 43.1534,
+          "defence_pct": 8.4074
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1628.1192,
+          "attack_pct": 33.7799,
+          "defence_pct": 7.7193
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1604.3067,
+          "attack_pct": 37.4304,
+          "defence_pct": -1.6184
+        }
+      ]
+    },
+    {
+      "team": "Schalke 04",
+      "slug": "schalke-04",
+      "rating": {
+        "elo": 1388.1151,
+        "elo_rank": 18,
+        "attack_pct": -22.2748,
+        "defence_pct": -29.3532,
+        "attack_rank": 16,
+        "defence_rank": 18
+      },
+      "season": {
+        "matches": 13,
+        "points": 10,
+        "xpoints": 11.9574,
+        "goals": 9,
+        "xg": 18.2513,
+        "conceded": 21,
+        "xg_against": 32.6976,
+        "points_minus_xpoints": -1.9574,
+        "table_rank": 16,
+        "xg_table_rank": 17
+      },
+      "form": {
+        "season_xg_diff": -1.1112,
+        "last_5_xg_diff": -0.7969
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1387.752,
+          "attack_pct": -19.8197,
+          "defence_pct": -14.7699
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1378.6144,
+          "attack_pct": -5.2093,
+          "defence_pct": -109.1463
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1386.8885,
+          "attack_pct": -28.7156,
+          "defence_pct": -51.8848
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1407.7305,
+          "attack_pct": 2.2125,
+          "defence_pct": -45.1565
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1405.3902,
+          "attack_pct": -11.3469,
+          "defence_pct": -32.5904
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1405.3902,
+          "attack_pct": -11.4587,
+          "defence_pct": -32.4539
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1405.3902,
+          "attack_pct": -11.5671,
+          "defence_pct": -32.2942
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1401.4234,
+          "attack_pct": -19.6616,
+          "defence_pct": -19.9759
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1392.303,
+          "attack_pct": -31.8091,
+          "defence_pct": -13.6424
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1394.869,
+          "attack_pct": -35.0086,
+          "defence_pct": -8.4031
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1385.5501,
+          "attack_pct": -37.2438,
+          "defence_pct": -22.3121
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1381.4654,
+          "attack_pct": -24.6075,
+          "defence_pct": -18.8171
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1381.4654,
+          "attack_pct": -24.5803,
+          "defence_pct": -18.8046
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1385.7273,
+          "attack_pct": -22.8448,
+          "defence_pct": -19.2719
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1369.9805,
+          "attack_pct": -24.5015,
+          "defence_pct": -37.1295
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1366.4461,
+          "attack_pct": -24.7107,
+          "defence_pct": -34.8377
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1388.1151,
+          "attack_pct": -22.2748,
+          "defence_pct": -29.3532
+        }
+      ]
+    },
+    {
+      "team": "Stuttgart",
+      "slug": "stuttgart",
+      "rating": {
+        "elo": 1600.0981,
+        "elo_rank": 5,
+        "attack_pct": 16.8251,
+        "defence_pct": -9.5994,
+        "attack_rank": 4,
+        "defence_rank": 13
+      },
+      "season": {
+        "matches": 13,
+        "points": 17,
+        "xpoints": 18.0615,
+        "goals": 21,
+        "xg": 29.2062,
+        "conceded": 23,
+        "xg_against": 30.6874,
+        "points_minus_xpoints": -1.0615,
+        "table_rank": 10,
+        "xg_table_rank": 11
+      },
+      "form": {
+        "season_xg_diff": -0.1139,
+        "last_5_xg_diff": 0.2504
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1645.964,
+          "attack_pct": 24.3143,
+          "defence_pct": 4.5942
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1640.7666,
+          "attack_pct": 21.4812,
+          "defence_pct": 5.1468
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1645.3656,
+          "attack_pct": 25.9189,
+          "defence_pct": -1.8731
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1634.876,
+          "attack_pct": 29.1119,
+          "defence_pct": -4.6098
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1625.0408,
+          "attack_pct": 25.0074,
+          "defence_pct": -5.2271
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1625.0408,
+          "attack_pct": 24.8879,
+          "defence_pct": -5.2133
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1625.0408,
+          "attack_pct": 24.7734,
+          "defence_pct": -5.1992
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1634.5109,
+          "attack_pct": 26.6617,
+          "defence_pct": -7.329
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1621.2458,
+          "attack_pct": 27.3712,
+          "defence_pct": -6.2665
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1604.3213,
+          "attack_pct": 24.9349,
+          "defence_pct": -11.6012
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1625.4366,
+          "attack_pct": 30.0161,
+          "defence_pct": -9.036
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1629.6294,
+          "attack_pct": 21.028,
+          "defence_pct": -8.8125
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1629.6294,
+          "attack_pct": 20.9606,
+          "defence_pct": -8.7738
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1625.3674,
+          "attack_pct": 21.6749,
+          "defence_pct": -9.2049
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1620.5076,
+          "attack_pct": 18.6041,
+          "defence_pct": -6.0739
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1596.9677,
+          "attack_pct": 19.745,
+          "defence_pct": -12.9269
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1600.0981,
+          "attack_pct": 16.8251,
+          "defence_pct": -9.5994
+        }
+      ]
+    },
+    {
+      "team": "Union Berlin",
+      "slug": "union-berlin",
+      "rating": {
+        "elo": 1391.2343,
+        "elo_rank": 17,
+        "attack_pct": -32.1047,
+        "defence_pct": -15.4641,
+        "attack_rank": 18,
+        "defence_rank": 15
+      },
+      "season": {
+        "matches": 13,
+        "points": 7,
+        "xpoints": 9.7326,
+        "goals": 11,
+        "xg": 14.0922,
+        "conceded": 32,
+        "xg_against": 34.4873,
+        "points_minus_xpoints": -2.7326,
+        "table_rank": 17,
+        "xg_table_rank": 18
+      },
+      "form": {
+        "season_xg_diff": -1.5689,
+        "last_5_xg_diff": -2.3676
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1445.4256,
+          "attack_pct": -14.3655,
+          "defence_pct": 3.0636
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1445.2982,
+          "attack_pct": -12.4897,
+          "defence_pct": 3.5148
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1439.7458,
+          "attack_pct": -16.0289,
+          "defence_pct": -0.3927
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1418.9037,
+          "attack_pct": -18.1017,
+          "defence_pct": -6.7043
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1417.017,
+          "attack_pct": -18.6305,
+          "defence_pct": -9.7394
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1417.017,
+          "attack_pct": -18.5763,
+          "defence_pct": -9.7195
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1417.017,
+          "attack_pct": -18.5217,
+          "defence_pct": -9.6968
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1424.4886,
+          "attack_pct": -21.296,
+          "defence_pct": -4.4872
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1430.0513,
+          "attack_pct": -23.6862,
+          "defence_pct": -0.5815
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1434.3615,
+          "attack_pct": -23.4185,
+          "defence_pct": -0.9667
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1430.6992,
+          "attack_pct": -25.7105,
+          "defence_pct": -0.5835
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1424.1397,
+          "attack_pct": -27.9375,
+          "defence_pct": -3.4392
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1424.1397,
+          "attack_pct": -27.8477,
+          "defence_pct": -3.4304
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1411.8889,
+          "attack_pct": -28.2139,
+          "defence_pct": -15.818
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1406.2305,
+          "attack_pct": -31.5132,
+          "defence_pct": -12.8265
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1394.3647,
+          "attack_pct": -29.0338,
+          "defence_pct": -18.9773
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1391.2343,
+          "attack_pct": -32.1047,
+          "defence_pct": -15.4641
+        }
+      ]
+    },
+    {
+      "team": "Werder Bremen",
+      "slug": "werder-bremen",
+      "rating": {
+        "elo": 1469.1556,
+        "elo_rank": 11,
+        "attack_pct": -18.0522,
+        "defence_pct": 2.8992,
+        "attack_rank": 15,
+        "defence_rank": 7
+      },
+      "season": {
+        "matches": 13,
+        "points": 19,
+        "xpoints": 16.6914,
+        "goals": 25,
+        "xg": 21.3491,
+        "conceded": 23,
+        "xg_against": 23.7848,
+        "points_minus_xpoints": 2.3086,
+        "table_rank": 7,
+        "xg_table_rank": 12
+      },
+      "form": {
+        "season_xg_diff": -0.1874,
+        "last_5_xg_diff": -0.7164
+      },
+      "history": [
+        {
+          "date": "2026-08-28",
+          "elo": 1430.4052,
+          "attack_pct": -22.061,
+          "defence_pct": -2.2754
+        },
+        {
+          "date": "2026-08-31",
+          "elo": 1421.5528,
+          "attack_pct": -23.3051,
+          "defence_pct": -0.836
+        },
+        {
+          "date": "2026-09-07",
+          "elo": 1441.649,
+          "attack_pct": -26.1747,
+          "defence_pct": -0.0083
+        },
+        {
+          "date": "2026-09-14",
+          "elo": 1442.9774,
+          "attack_pct": -26.3834,
+          "defence_pct": 1.7971
+        },
+        {
+          "date": "2026-09-21",
+          "elo": 1452.4128,
+          "attack_pct": -23.2173,
+          "defence_pct": 4.3449
+        },
+        {
+          "date": "2026-09-28",
+          "elo": 1452.4128,
+          "attack_pct": -23.1452,
+          "defence_pct": 4.3394
+        },
+        {
+          "date": "2026-10-05",
+          "elo": 1452.4128,
+          "attack_pct": -23.0701,
+          "defence_pct": 4.3287
+        },
+        {
+          "date": "2026-10-12",
+          "elo": 1460.3744,
+          "attack_pct": -22.0626,
+          "defence_pct": 3.3986
+        },
+        {
+          "date": "2026-10-19",
+          "elo": 1456.0877,
+          "attack_pct": -16.6941,
+          "defence_pct": 3.2878
+        },
+        {
+          "date": "2026-10-26",
+          "elo": 1470.5115,
+          "attack_pct": -9.6786,
+          "defence_pct": 4.2062
+        },
+        {
+          "date": "2026-11-02",
+          "elo": 1484.8938,
+          "attack_pct": -8.9197,
+          "defence_pct": 5.35
+        },
+        {
+          "date": "2026-11-09",
+          "elo": 1480.7011,
+          "attack_pct": -10.7537,
+          "defence_pct": 9.8269
+        },
+        {
+          "date": "2026-11-16",
+          "elo": 1480.7011,
+          "attack_pct": -10.719,
+          "defence_pct": 9.8018
+        },
+        {
+          "date": "2026-11-23",
+          "elo": 1492.4649,
+          "attack_pct": -12.4596,
+          "defence_pct": 9.235
+        },
+        {
+          "date": "2026-11-30",
+          "elo": 1487.9417,
+          "attack_pct": -13.5237,
+          "defence_pct": 4.5828
+        },
+        {
+          "date": "2026-12-07",
+          "elo": 1481.714,
+          "attack_pct": -16.4802,
+          "defence_pct": 3.7596
+        },
+        {
+          "date": "2026-12-14",
+          "elo": 1469.1556,
+          "attack_pct": -18.0522,
+          "defence_pct": 2.8992
+        }
+      ]
+    }
+  ]
+}

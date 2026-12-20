@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "model_version": 2,
+  "notice": "Forecasts and analysis only. This is a learning project and gives no betting advice. Bookmaker odds are used only as an accuracy benchmark.",
+  "league": "D1",
+  "season": "2026/27",
+  "data_until": "2026-12-13",
+  "generated_on": "2026-12-20",
+  "files": {
+    "forecasts": "forecasts.json",
+    "teams": "teams.json",
+    "accuracy": "accuracy.json"
+  },
+  "xg_calculator": "../../xg_model_a/ (full.json, simple.json, info.json; see its README)",
+  "sources": [
+    "xG: archived Understat; football-data.co.uk xG (scaled to Understat's level) for 2026/27",
+    "Results and odds: football-data.co.uk",
+    "Schedule and cups: openfootball (CC0)",
+    "Coach changes: Wikipedia (CC BY-SA 4.0)"
+  ]
+}

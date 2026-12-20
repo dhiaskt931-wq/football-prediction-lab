@@ -39,3 +39,9 @@ def test_forecasts_file_reads_the_newest_matchday(tmp_path, monkeypatch):
     assert f["matchday"] == 15
     m = f["matches"][0]
     assert m["chances"]["home_win"] == 0.5 and m["likely_scores"] == [{"score": "1-0", "chance": 0.1}]
+
+
+def test_slugs_are_url_safe():
+    assert export.slug("M'gladbach") == "mgladbach"
+    assert export.slug("Bayern Munich") == "bayern-munich"
+    assert export.slug("1. FC Köln") == "1-fc-koln"

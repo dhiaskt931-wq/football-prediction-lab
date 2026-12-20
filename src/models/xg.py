@@ -78,11 +78,13 @@ def xg(shot: dict, folder: Path = EXPORT_DIR) -> dict:
     them the simple one.
 
     "push" is on the log-odds scale: above 0 raises the xG, below 0 lowers it.
+    "start" is the model's starting point on the same scale: start + all pushes
+    = log-odds of the xG, so xg = 1 / (1 + exp(-(start + sum of pushes))).
     """
     info, models = load_export(folder)
     _check(shot, info)
     if shot.get("penalty"):
-        return {"xg": info["penalty_xg"], "model": "penalty", "reasons": []}
+        return {"xg": info["penalty_xg"], "model": "penalty", "reasons": [], "start": None}
 
     features = {name: shot.get(name, default) for name, default in DEFAULTS.items()}
     features["distance"] = float(shot_distance(shot["x"], shot["y"]))
@@ -97,7 +99,8 @@ def xg(shot: dict, folder: Path = EXPORT_DIR) -> dict:
 
     columns = info["columns"][name]
     data = xgboost.DMatrix(to_row(features, columns), feature_names=columns)
-    pushes = models[name].predict(data, pred_contribs=True)[0][:-1]  # last = start
+    contributions = models[name].predict(data, pred_contribs=True)[0]
+    pushes, start = contributions[:-1], float(contributions[-1])  # last = start
     reasons = []
     for feature, value in features.items():
         owned = [c == feature or c.startswith(feature + "_") for c in columns]
@@ -109,4 +112,5 @@ def xg(shot: dict, folder: Path = EXPORT_DIR) -> dict:
         "xg": float(models[name].predict(data)[0]),
         "model": name,
         "reasons": reasons,
+        "start": start,
     }

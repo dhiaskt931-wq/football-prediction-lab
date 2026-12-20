@@ -44,6 +44,10 @@ def main() -> None:
         bias = biases["all"]
         name = f"{league}_{season}"
         days.to_csv(FOLDER / f"{name}_matchdays.csv")
+        keep = ["matchday", "match_date", "home_team", "away_team", "home_goals", "away_goals", "kind", "xg_part",
+                "p_home", "p_draw", "p_away", "p_over", "p_btts", "book_home", "book_draw", "book_away", "book_over",
+                "predicted_goals"]  # fmt: skip
+        g[keep].to_csv(FOLDER / f"{name}_matches.csv", index=False, float_format="%.4f")
         (FOLDER / f"{name}_summary.json").write_text(json.dumps({
             "matches": len(g), "kinds": g["kind"].value_counts().to_dict(),
             "benchmark": g["book_source"].value_counts().to_dict(),

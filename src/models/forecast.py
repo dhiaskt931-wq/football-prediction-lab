@@ -89,6 +89,8 @@ def forecast(fixtures, ratings, base, bonus, change=None, model="dixon_coles") -
             "p_home": m["p_home"], "p_draw": m["p_draw"], "p_away": m["p_away"],
             "p_over_2_5": m["p_over"], "p_under_2_5": 1 - m["p_over"], "p_btts": m["p_btts"],
             "likely_scores": likely_scores(table),
+            # chances of every score from 0-0 to 5-5: grid[home goals][away goals]
+            "score_grid": np.round(table[:6, :6], 4).tolist(),
             "why": why(f["home_team"], f["away_team"], ratings, change),
         })  # fmt: skip
     return pd.DataFrame(rows)

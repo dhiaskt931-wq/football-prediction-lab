@@ -50,7 +50,7 @@ def save(table: pd.DataFrame) -> str:
     first = table.iloc[0]
     name = f"{first['league']}_{first['season']}_md{first['matchday']:02d}"
     out = table.assign(planned_date=table["planned_date"].dt.date.astype(str))
-    out.drop(columns=["likely_scores", "why"]).assign(
+    out.drop(columns=["likely_scores", "why", "score_grid"]).assign(
         likely_scores=[" / ".join(f"{s} ({p:.0%})" for s, p in x) for x in table["likely_scores"]],
         why=[" ".join(w) for w in table["why"]],
     ).to_csv(FOLDER / f"{name}.csv", index=False)
