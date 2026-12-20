@@ -92,8 +92,3 @@ def load(league: str = "D1") -> tuple[pd.DataFrame, pd.DataFrame]:
         pd.read_parquet(PROCESSED_DIR / f"matches_{league}.parquet"),
         pd.read_parquet(PROCESSED_DIR / f"team_xg_{league}.parquet"),
     )
-
-
-def known_before(matches: pd.DataFrame, day) -> pd.DataFrame:
-    """The time rule: only matches played on EARLIER days than `day`."""
-    return matches[matches["match_date"] < pd.Timestamp(day)]
