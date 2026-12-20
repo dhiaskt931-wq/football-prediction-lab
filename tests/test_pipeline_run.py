@@ -69,3 +69,14 @@ def test_pipeline_skips_understat_when_off(monkeypatch, tmp_path):
     monkeypatch.setattr(config, "UNDERSTAT_DOWNLOAD", True)
     assert run.run() == 0
     assert called == ["understat"]
+
+
+def test_rounding_hides_optimiser_noise():
+    import numpy as np
+
+    from src.pipeline.rounding import rounded
+
+    a = {"loss": 1.0008888263695819, "parts": [np.float64(0.22625697882786), 3, "x"], "n": np.nan}
+    b = {"loss": 1.0008888263686782, "parts": [np.float64(0.22625697882912), 3, "x"], "n": np.nan}
+    assert str(rounded(a)) == str(rounded(b))
+    assert rounded(a)["parts"][1:] == [3, "x"] and isinstance(rounded(a)["parts"][0], float)

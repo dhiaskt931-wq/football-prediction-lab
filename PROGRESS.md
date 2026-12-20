@@ -12,7 +12,6 @@ later milestone 18 (top 5 leagues).**
   (so far only 35 shared matches, all from August/September). The two kinds of evidence
   for the calibration factor disagree (shared matches 1.10, goals-based 0.96).
 - Decision: build Model B from the archived shots?
-- The daily scheduled task (`scripts\register_task.ps1`) is not registered: my decision.
 
 ## Checklist
 Part A: my xG model
@@ -43,7 +42,8 @@ Web app
 - [x] API (api/, FastAPI, reads only exports/) and web app (web/, React + Vite + Recharts):
   matchday forecasts, team ratings, accuracy, xG calculator, dark mode
 - [x] Deploy-ready: Render + Vercel settings in DEPLOY.md
-- [ ] Deployed
+- [x] Deployed: https://football-prediction-lab-46sg.vercel.app (API on Render)
+- [x] Automatic updates: daily scheduled task runs the pipeline and publishes exports/ + reports/
 
 ## Key results
 xG model (StatsBomb, test = newest 20% of men's matches)

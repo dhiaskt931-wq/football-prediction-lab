@@ -7,6 +7,7 @@ import json
 
 import pandas as pd
 
+from src.pipeline.rounding import CSV_FLOAT, rounded
 from src.config import LEAGUES, PROCESSED_DIR, REPORTS_DIR, XG_CALIBRATION, XG_SOURCES
 from src.data import fixtures
 from src.data import matches as match_data
@@ -42,9 +43,9 @@ def main() -> None:
         matches, team_xg, info = team_xg_for_ratings(league)
         schedule = info.pop("schedule")
         path = REPORTS_DIR / f"13_xg_calibration_{league}.json"
-        path.write_text(json.dumps(info, indent=2), encoding="utf8")
+        path.write_text(json.dumps(rounded(info), indent=2), encoding="utf8")
         log = factor_log(matches, schedule, league)
-        log.to_csv(REPORTS_DIR / f"15b_calibration_factor_{league}.csv", index=False, float_format="%.4f")
+        log.to_csv(REPORTS_DIR / f"15b_calibration_factor_{league}.csv", index=False, float_format=CSV_FLOAT)
         last = log.iloc[-1]
         print(f"{league}: football-data xG factor: shared matches {info['factor']:.3f}, "
               f"now {last['factor']:.3f} (matchday {last['matchday']}, goals-based {last['goals_based']:.3f}, "

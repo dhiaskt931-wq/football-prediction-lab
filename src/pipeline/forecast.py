@@ -9,6 +9,7 @@ from datetime import date
 
 import pandas as pd
 
+from src.pipeline.rounding import CSV_FLOAT
 from src.config import LEAGUES, PROCESSED_DIR, REPORTS_DIR, XG_SOURCES
 from src.data import fixtures
 from src.data.football_data import current_season
@@ -53,7 +54,7 @@ def save(table: pd.DataFrame) -> str:
     out.drop(columns=["likely_scores", "why", "score_grid"]).assign(
         likely_scores=[" / ".join(f"{s} ({p:.0%})" for s, p in x) for x in table["likely_scores"]],
         why=[" ".join(w) for w in table["why"]],
-    ).to_csv(FOLDER / f"{name}.csv", index=False)
+    ).to_csv(FOLDER / f"{name}.csv", index=False, float_format=CSV_FLOAT)
     records = json.loads(out.to_json(orient="records", double_precision=4))
     path = FOLDER / f"{name}.json"
     if path.exists():

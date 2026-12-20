@@ -64,13 +64,10 @@ the browser blocks the calls ("The API is not reachable").
 Vercel preview deployments have other addresses; add one to `FPL_CORS_ORIGINS` if
 you want to test it against the API.
 
-## After each matchday
+## After each matchday (automatic)
 
-```powershell
-python -m src.pipeline.run          # updates exports/dashboard/D1/*.json
-git add exports reports
-git commit -m "Matchday update"
-git push                            # Render redeploys the API with the new files
-```
+The daily scheduled task runs the pipeline and `scripts/publish.ps1` pushes the new
+`exports/` and `reports/` to GitHub; Render then redeploys the API with the new files.
+See "Keeping the website up to date" in README.md. By hand: `.\scripts\run_pipeline.ps1`.
 
 The web app does not need a new deploy: it reads everything from the API.

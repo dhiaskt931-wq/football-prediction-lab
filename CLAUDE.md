@@ -122,8 +122,10 @@ Details and results per milestone: PROGRESS.md.
 - Activate the environment: `.venv\Scripts\Activate.ps1`
 - Run tests: `.venv\Scripts\python -m pytest`
 - Settings (league list, xG sources, flags): `src/config.py`
-- Everything after a matchday: `python -m src.pipeline.run` (or `.\scripts\run_pipeline.ps1`).
-  Schedule it daily: `.\scripts\register_task.ps1`. Logs in `logs/`.
+- Everything after a matchday: `.\scripts\run_pipeline.ps1` = pipeline (`python -m src.pipeline.run`)
+  + `scripts\publish.ps1` (commits ONLY exports/ and reports/, pushes to GitHub -> Render redeploys).
+  Runs daily as a scheduled task (`.\scripts\register_task.ps1`). Logs in `logs/`.
+- Report files are written rounded (`src/pipeline/rounding.py`), so they only change on real changes.
 - The single steps, in this order: `build_matches`, `build_ratings`, `build_predictions`,
   `forecast`, `accuracy`, `export` (each as `python -m src.pipeline.<name>`).
 - Web app: API `.venv\Scripts\python -m uvicorn main:app --reload --port 8001`, then

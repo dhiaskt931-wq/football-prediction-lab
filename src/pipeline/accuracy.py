@@ -8,6 +8,7 @@ import json
 
 import pandas as pd
 
+from src.pipeline.rounding import CSV_FLOAT, rounded
 from src.config import LEAGUES, PROCESSED_DIR, REPORTS_DIR, XG_SOURCES
 from src.data import fixtures
 from src.data.football_data import current_season
@@ -43,15 +44,15 @@ def main() -> None:
         biases = goals_bias_by_source(g)
         bias = biases["all"]
         name = f"{league}_{season}"
-        days.to_csv(FOLDER / f"{name}_matchdays.csv")
+        days.to_csv(FOLDER / f"{name}_matchdays.csv", float_format=CSV_FLOAT)
         keep = ["matchday", "match_date", "home_team", "away_team", "home_goals", "away_goals", "kind", "xg_part",
                 "p_home", "p_draw", "p_away", "p_over", "p_btts", "book_home", "book_draw", "book_away", "book_over",
                 "predicted_goals"]  # fmt: skip
-        g[keep].to_csv(FOLDER / f"{name}_matches.csv", index=False, float_format="%.4f")
-        (FOLDER / f"{name}_summary.json").write_text(json.dumps({
+        g[keep].to_csv(FOLDER / f"{name}_matches.csv", index=False, float_format=CSV_FLOAT)
+        (FOLDER / f"{name}_summary.json").write_text(json.dumps(rounded({
             "matches": len(g), "kinds": g["kind"].value_counts().to_dict(),
             "benchmark": g["book_source"].value_counts().to_dict(),
-            "markets": summary.to_dict("records"), "goals": biases}, indent=2, default=float), encoding="utf8")  # fmt: skip
+            "markets": summary.to_dict("records"), "goals": biases}), indent=2, default=float), encoding="utf8")  # fmt: skip
         accuracy_chart(days, bias, FOLDER / f"{name}.png", title=f"{league} {season}/{(season + 1) % 100:02d}",
                        fd_bias=biases.get("football_data_scaled"))  # fmt: skip
         print(f"{league}: {len(g)} matches graded {g['kind'].value_counts().to_dict()}")

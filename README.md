@@ -75,13 +75,22 @@ cd ..
 `requirements.txt` lists the packages I chose, `requirements.lock.txt` the exact
 versions that worked. Settings (league list, xG sources, flags) are in `src/config.py`.
 
-## After each matchday
+## Keeping the website up to date (automatic)
+
+A Windows scheduled task runs `scripts\run_pipeline.ps1` every day at 08:00 (or as soon
+as the PC is on): it downloads new results, updates ratings and forecasts, and then
+`scripts\publish.ps1` commits **only** `exports/` and `reports/` and pushes them to
+GitHub. Render redeploys the API by itself, so the website shows the new matchday.
+Nothing is published when nothing really changed. Logs: `logs/pipeline_<date>.log`
+and `logs/publish.log`.
 
 ```powershell
-python -m src.pipeline.run           # or .\scripts\run_pipeline.ps1; logs in logs/
+.\scripts\register_task.ps1                 # once: register the daily task
+.\scripts\run_pipeline.ps1                  # run it now by hand (-NoPublish: no push)
+Get-ScheduledTaskInfo football-prediction-lab   # last run and result (0 = OK)
 ```
 
-Schedule it daily with `.\scripts\register_task.ps1` (Windows Task Scheduler).
+The PC has to be on at some point each day: the pipeline needs the private data in `data/`.
 
 ## Run the web app (two PowerShell windows, both in the project folder)
 
