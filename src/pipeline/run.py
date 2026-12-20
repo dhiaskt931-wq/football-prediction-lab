@@ -24,7 +24,7 @@ from datetime import date
 
 import pandas as pd
 
-from src.config import LEAGUES, PROCESSED_DIR, ROOT, XG_SOURCES
+from src.config import LEAGUES, MODEL_VERSION, PROCESSED_DIR, ROOT, XG_SOURCES
 from src.data.football_data import current_season
 from src.data.matches import load
 from src.data.xg_calibration import pick
@@ -56,11 +56,11 @@ class LogStream:
 
 
 def fingerprint(league: str) -> str:
-    """Changes whenever a result or an xG value changes."""
+    """Changes whenever a result, an xG value or MODEL_VERSION changes."""
     matches, team_xg = load(league)
     keys = matches[["season", "match_date", "home_team", "away_team", "home_goals", "away_goals"]]
     xg = team_xg[["source", "season", "match_date", "team", "xg"]]
-    text = keys.to_csv(index=False) + xg.to_csv(index=False)
+    text = f"model {MODEL_VERSION}\n" + keys.to_csv(index=False) + xg.to_csv(index=False)
     return hashlib.sha256(text.encode("utf8")).hexdigest()
 
 

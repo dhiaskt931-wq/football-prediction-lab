@@ -9,6 +9,10 @@ Status: **milestone 16 done. Next: milestone 17 (dashboard export)**
   Check it again at the start of each session.
   Last check: 20.12.2026 14:54, still down.
 - Decision: build Model B from the archived shots?
+- **If Understat comes back online:** re-check the football-data vs Understat xG
+  relationship on many more 2026/27 matches (so far only 35 shared matches, all from
+  August/September). The two kinds of evidence for the factor disagree (shared matches
+  1.10, goals-based 0.96), see the log of 20.12.2026.
 
 ## Archived Understat data for the Bundesliga (downloaded and checked 17.12.2026)
 In `data/raw/understat_archive/` (gitignored, private use only, don't republish).
@@ -62,6 +66,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 14. Team insights: luck table, ratings over time, form, coach changes (`notebooks/14_team_insights.ipynb`)
 - [x] 15. Accuracy tracker: `python -m src.pipeline.accuracy` -> `reports/accuracy/`
 - [x] 16. Automatic pipeline: `python -m src.pipeline.run` or `scripts\run_pipeline.ps1`; scheduling: `scripts\register_task.ps1` (run it yourself)
+- [x] 15b. Cause of the goals bias + precision-weighted xG calibration
 - [ ] 17. Export for my Football Analytics Dashboard
 - [ ] 18. Later: top 5 leagues
 
@@ -161,3 +166,15 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   14 days, calibration factor). Log: logs/pipeline_<date>.log, lock against two runs.
   football-data dates now parsed with both formats explicitly (01/09/17 and 01/09/2017).
   The scheduled task is NOT registered yet: that is the user's decision.
+- 2026-12-20: Milestone 15b: cause of the goals bias. Real goals per match: 2026/27 3.50,
+  2025/26 3.24, 2021/22-2025/26 3.18. Predicted/real: Understat part of 2026/27 (35 matches)
+  1.00, football-data part (82) 1.13. football-data's xG is 9% LOWER than Understat on the
+  shared matches, so it is scaled UP; after scaling it gives 1.19 xG per goal (Understat:
+  0.95-1.05 per season). Fix (option A, user's decision): the factor combines the shared
+  matches (1.102, se 0.030) and a goals-based estimate (Understat's xG per goal 1.017 /
+  football-data's so far), weighted by precision, per match day from earlier matches only.
+  Factor moved from 1.102 (matchday 4) to 1.076 (matchday 13, goals-based 0.96, weight of
+  the shared matches 82%). Football-data part still x1.13 (range 1.00-1.26): each match
+  keeps the factor known before its day, so the change shows up only slowly. Goals factor
+  1.035 unchanged. Accuracy tracker now shows predicted/real per xG source part.
+  New: MODEL_VERSION in config, part of the pipeline's change detection.

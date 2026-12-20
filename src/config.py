@@ -30,3 +30,7 @@ FIRST_SEASON = 2017
 # archived Understat where it exists, then football-data's xG scaled to Understat's level
 XG_SOURCES = ["understat_archive", "football_data_scaled"]
 XG_CALIBRATION = {"old": "understat_archive", "new": "football_data"}
+
+# Raise this number whenever the model or calibration logic changes: the pipeline
+# then rebuilds the ratings even if no new results came in.
+MODEL_VERSION = 2  # 2: precision-weighted xG calibration (milestone 15b)

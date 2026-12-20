@@ -119,7 +119,7 @@ def forecast_cards(table, path) -> None:
     plt.close(fig)
 
 
-def accuracy_chart(days, bias, path, title="") -> None:
+def accuracy_chart(days, bias, path, title="", fd_bias=None) -> None:
     """Left: model minus bookmakers per matchday (1X2 log loss) and the running total.
     Right: predicted vs real goals per match, per matchday."""
     use_style()
@@ -135,7 +135,8 @@ def accuracy_chart(days, bias, path, title="") -> None:
     left.legend(loc="upper right")
     right.plot(x, days["predicted_goals"], color=BLUE, marker="o", ms=5, label="Predicted")
     right.plot(x, days["real_goals"], color=ORANGE, marker="o", ms=5, label="Real")
-    right.set(title=f"Goals per match (season: predicted x{bias['ratio']:.2f} of real)", xlabel="Matchday",
+    extra = f", football-data part x{fd_bias['ratio']:.2f}" if fd_bias else ""
+    right.set(title=f"Goals per match (predicted / real: all x{bias['ratio']:.2f}{extra})", xlabel="Matchday",
               ylabel="Goals per match")  # fmt: skip
     right.legend(loc="upper right")
     for ax in (left, right):

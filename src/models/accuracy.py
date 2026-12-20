@@ -124,6 +124,14 @@ def season_summary(g: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def goals_bias_by_source(g: pd.DataFrame) -> dict:
+    """goals_bias() for all matches and separately for each xG source part."""
+    out = {"all": goals_bias(g)}
+    for source, part in g.groupby("xg_part"):
+        out[source] = goals_bias(part)
+    return out
+
+
 def goals_bias(g: pd.DataFrame, repeats: int = 2000, seed: int = 0) -> dict:
     """Predicted / real goals per match, with a luck range (matchdays drawn again)."""
     per = g.groupby("matchday").agg(pred=("predicted_goals", "sum"), real=("real_goals", "sum"))
@@ -131,5 +139,5 @@ def goals_bias(g: pd.DataFrame, repeats: int = 2000, seed: int = 0) -> dict:
     picks = rng.integers(0, len(per), (repeats, len(per)))
     ratio = per["pred"].to_numpy()[picks].sum(1) / per["real"].to_numpy()[picks].sum(1)
     low, high = np.percentile(ratio, [2.5, 97.5])
-    return {"predicted_per_match": g["predicted_goals"].mean(), "real_per_match": g["real_goals"].mean(),
+    return {"matches": len(g), "predicted_per_match": g["predicted_goals"].mean(), "real_per_match": g["real_goals"].mean(),
             "ratio": per["pred"].sum() / per["real"].sum(), "ratio_low": low, "ratio_high": high}  # fmt: skip

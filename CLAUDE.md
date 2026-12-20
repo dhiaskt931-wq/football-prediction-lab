@@ -92,6 +92,12 @@ is_home, goals, xg`
   factor 1.10 (range 1.045-1.16), learned on the 35 shared matches of 2026/27 and
   used only for later matches. Config: `XG_SOURCES`, `XG_CALIBRATION` in
   `src/config.py`. The scaled rows are a separate source, `football_data_scaled`.
+- Since 20.12.2026 (milestone 15b) the factor combines two estimates, weighted by
+  precision: the shared matches, and Understat's usual xG per goal divided by
+  football-data's xG per goal so far. Recalculated for every match day from earlier
+  matches only. Logged per matchday in `reports/15b_calibration_factor_D1.csv`.
+  The goals factor (1.035) stays as it is.
+- Raise `MODEL_VERSION` in `src/config.py` after any model change, so the pipeline rebuilds.
 - Matches are paired across sources by season + home team + away team, never
   by date alone (dates can differ by a day).
 
