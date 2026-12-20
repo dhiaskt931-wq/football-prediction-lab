@@ -1,0 +1,90 @@
+:root {
+  --ink: #1d2430;
+  --ink-soft: #5b6472;
+  --line: #e3e6eb;
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --blue: #257de0;
+  --orange: #f47230;
+  --radius: 12px;
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1 { font-size: 1.7rem; margin: 0 0 0.3rem; letter-spacing: -0.01em; }
+h2 { font-size: 1.1rem; margin: 0 0 0.6rem; }
+.muted { color: var(--ink-soft); }
+.small { font-size: 0.85rem; }
+.lead { color: var(--ink-soft); max-width: 60rem; margin: 0 0 1.5rem; }
+
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+.topbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  padding: 0.8rem 2rem; background: var(--card); border-bottom: 1px solid var(--line);
+  position: sticky; top: 0; z-index: 10;
+}
+.brand { font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+.brand-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--blue); }
+.nav { display: flex; gap: 0.25rem; flex-wrap: wrap; }
+.nav a {
+  color: var(--ink-soft); text-decoration: none; padding: 0.4rem 0.8rem; border-radius: 8px; font-size: 0.95rem;
+}
+.nav a:hover { background: var(--bg); color: var(--ink); }
+.nav a.active { background: #e8f1fc; color: var(--blue); font-weight: 600; }
+
+.main { flex: 1; width: 100%; max-width: 1150px; margin: 0 auto; padding: 2rem; }
+.footer { text-align: center; padding: 1.5rem 2rem; border-top: 1px solid var(--line); font-size: 0.85rem; }
+.footer p { margin: 0.2rem 0; }
+
+.banner { padding: 0.7rem 2rem; font-size: 0.95rem; }
+.banner.error { background: #fdecea; color: #8a1f11; }
+.error-text { color: #8a1f11; margin-top: 0.5rem; }
+
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.stack { display: flex; flex-direction: column; }
+
+.tooltip {
+  background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.5rem 0.7rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08); font-size: 0.85rem;
+}
+
+/* xG calculator */
+.calc { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 1.25rem; }
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr; } .main { padding: 1rem; } }
+
+.pitch { width: 100%; display: block; cursor: crosshair; border-radius: 8px; outline: none; }
+.pitch:focus-visible { box-shadow: 0 0 0 3px #b9d6f7; }
+.pitch.disabled { cursor: default; opacity: 0.6; }
+.pitch .grass { fill: #3f8f5a; }
+.pitch .stripe { fill: #469a62; }
+.pitch .lines * { fill: none; stroke: rgba(255, 255, 255, 0.85); stroke-width: 0.35; }
+.pitch .lines .spot { fill: rgba(255, 255, 255, 0.85); }
+.pitch .lines .goal { stroke-width: 0.6; }
+.pitch .cone { fill: rgba(255, 236, 130, 0.35); stroke: rgba(255, 236, 130, 0.8); stroke-width: 0.2; }
+.pitch .ball { fill: #fff; stroke: var(--ink); stroke-width: 0.45; }
+
+.result { text-align: center; }
+.result .label { color: var(--ink-soft); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.result .hero { font-size: 3.4rem; font-weight: 700; color: var(--blue); line-height: 1.1; margin: 0.2rem 0; }
+
+.form { display: flex; flex-direction: column; gap: 0.8rem; }
+.field { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.9rem; }
+.field > span { color: var(--ink-soft); }
+select {
+  font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--line); border-radius: 8px; background: var(--card);
+}
+.segmented { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.segmented button {
+  flex: 1; font: inherit; padding: 0.45rem; border: 0; background: var(--card); cursor: pointer; color: var(--ink);
+}
+.segmented button + button { border-left: 1px solid var(--line); }
+.segmented button.on { background: var(--blue); color: #fff; }
+.checks { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 0.9rem; }
+.checks label { display: flex; align-items: center; gap: 0.35rem; cursor: pointer; }

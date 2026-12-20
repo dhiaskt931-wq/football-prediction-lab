@@ -188,3 +188,5 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - 2026-12-20: Web app, step 2: FastAPI in api/ (health, forecasts, teams, team ratings,
   luck, accuracy, xG options, POST xG with SHAP breakdown). Reads only exports/; tests prove
   it works with nothing but a copy of exports/ (116 tests).
+- 2026-12-20: Web app, step 3: web/ (React 19 + Vite + Recharts + React Router), app shell
+  with nav, schema check and notice footer; xG calculator page (clickable pitch, SHAP chart).

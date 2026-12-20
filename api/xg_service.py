@@ -17,7 +17,7 @@ LABELS = {
     "body": "Body part",
     "technique": "Technique",
     "situation": "Situation",
-    "assist": "Type of pass before the shot",
+    "assist": "Pass before the shot",
     "first_time": "First-time shot",
     "under_pressure": "Under pressure",
 }
