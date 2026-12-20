@@ -3,6 +3,7 @@ import { SCHEMA_VERSION } from "./api.js";
 import { date } from "./format.js";
 import { useApi } from "./useApi.js";
 import Placeholder from "./pages/Placeholder.jsx";
+import Accuracy from "./pages/Accuracy.jsx";
 import Forecasts from "./pages/Forecasts.jsx";
 import Teams from "./pages/Teams.jsx";
 import XgCalculator from "./pages/XgCalculator.jsx";
@@ -47,7 +48,7 @@ export default function App() {
           <Route path="/" element={<Navigate to="/forecasts" replace />} />
           <Route path="/forecasts" element={<Forecasts />} />
           <Route path="/teams" element={<Teams />} />
-          <Route path="/accuracy" element={<Placeholder title="Accuracy" />} />
+          <Route path="/accuracy" element={<Accuracy />} />
           <Route path="/xg" element={<XgCalculator />} />
           <Route path="*" element={<Placeholder title="Page not found" />} />
         </Routes>

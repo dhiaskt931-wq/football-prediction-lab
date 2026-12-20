@@ -194,3 +194,6 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   both-teams-score chances, likely scores, why).
 - 2026-12-20: Web app, step 5: team ratings page (Elo and attack/defence over time per team,
   all-teams table, points vs expected points table).
+- 2026-12-20: Web app, step 6: accuracy page (log loss vs bookmakers as benchmark and vs the
+  average with luck-range verdicts, per matchday, goals ratio per xG source, calibration factor,
+  match by match).
