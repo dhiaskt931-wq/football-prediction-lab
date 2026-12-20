@@ -25,3 +25,8 @@ UNDERSTAT_SEASONS = [f"{y}-{y + 1}" for y in range(2021, 2027)]  # 2021/22 - 202
 
 # Seasons are named by the year they start in: 2017 = 2017/18
 FIRST_SEASON = 2017
+
+# xG for the ratings, in priority order (milestone 13, see reports/13_xg_calibration.json):
+# archived Understat where it exists, then football-data's xG scaled to Understat's level
+XG_SOURCES = ["understat_archive", "football_data_scaled"]
+XG_CALIBRATION = {"old": "understat_archive", "new": "football_data"}

@@ -65,7 +65,8 @@ def team_rows(matches, xg_of):
     rows = []
     for _, m in matches.iterrows():
         for team, opp, home in [(m.home_team, m.away_team, True), (m.away_team, m.home_team, False)]:
-            rows.append({"source": "test", "match_date": m.match_date, "team": team,
+            rows.append({"source": "test", "league": "D1", "season": m.season,
+                         "match_date": m.match_date, "team": team,
                          "opponent": opp, "is_home": home, "xg": xg_of(team, opp)})  # fmt: skip
     return pd.DataFrame(rows)
 
@@ -90,3 +91,17 @@ def test_ratings_never_use_the_future():
     second, _ = xg_ratings(m, changed)
     known = ~later & m.index.isin(first.dropna().index)
     pd.testing.assert_frame_equal(first[known], second[known])
+
+
+def test_ratings_on_a_future_day_match_the_ratings_for_that_day():
+    from src.models.xg_ratings import ratings_on
+
+    m = league(np.random.default_rng(2))
+    rows = team_rows(m, lambda team, opp: 2.0 if team == "A" else 1.0)
+    rows["source"] = "understat_archive"
+    per_match, end = xg_ratings(m, rows)
+    last = m.index[-1]
+    ratings, base, bonus = ratings_on(m, rows, m.loc[last, "match_date"], end)
+    home, away = m.loc[last, "home_team"], m.loc[last, "away_team"]
+    expected = np.exp(base + bonus + ratings.loc[home, "attack"] - ratings.loc[away, "defence"])
+    assert expected == pytest.approx(per_match.loc[last, "pred_home_xg"])

@@ -87,9 +87,11 @@ is_home, goals, xg`
   Over/under closing odds only exist from 2019/20.
 - No odds for both teams to score: BTTS forecasts are never compared
   with bookmakers.
-- Ratings use `understat_archive` xG. football-data's own xG (2026/27) is in
-  the common table as `football_data` but NOT used until milestone 16, after
-  comparing it with the 35 archived Understat matches of 2026/27.
+- Ratings use `understat_archive` xG, then football-data's own xG (2026/27)
+  scaled to Understat's level (decided at milestone 13, pulled forward from 16):
+  factor 1.10 (range 1.045-1.16), learned on the 35 shared matches of 2026/27 and
+  used only for later matches. Config: `XG_SOURCES`, `XG_CALIBRATION` in
+  `src/config.py`. The scaled rows are a separate source, `football_data_scaled`.
 - Matches are paired across sources by season + home team + away team, never
   by date alone (dates can differ by a day).
 

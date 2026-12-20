@@ -10,6 +10,7 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import minimize
 
+from src.data.xg_calibration import pick
 from src.features.league import newcomer_level, newcomers, teams_per_season
 
 
@@ -55,22 +56,36 @@ def fit(rows: pd.DataFrame, day, half_life: float, prior: dict, strength: float)
 
 
 # half_life and strength: chosen on 2018/19-2020/21 in milestone 9
+def xg_rows(team_xg: pd.DataFrame, source) -> pd.DataFrame:
+    """The xG rows the ratings use: one source, or a list in priority order."""
+    return pick(team_xg, [source] if isinstance(source, str) else list(source))
+
+
+def season_prior(matches: pd.DataFrame, end_rows: list, season: int) -> dict:
+    """Promoted teams start at the newcomer level, everybody else at 0."""
+    new = newcomers(matches, season)
+    if not new:
+        return {}
+    end = pd.DataFrame(end_rows).set_index(["season", "team"])
+    level = newcomer_level(end, matches, season)
+    return {t: (level["attack"], level["defence"]) for t in new}
+
+
 def xg_ratings(matches, team_xg, half_life=120.0, strength=1.0, source="understat_archive"):
     """Pre-match ratings and predicted xG for every match with known xG.
 
+    source: one source name, or a list (first source that has a match wins).
     Returns (per match, ratings after each season).
     """
-    rows = team_xg[team_xg["source"] == source]
-    has_xg = matches[matches["home_xg"].notna()]
+    rows = xg_rows(team_xg, source)
+    home = rows[rows["is_home"]]
+    known = pd.MultiIndex.from_frame(home[["season", "team", "opponent"]])
+    has = pd.MultiIndex.from_frame(matches[["season", "home_team", "away_team"]]).isin(known)
+    has_xg = matches[has]
     out, end_rows = [], []
     for season in sorted(has_xg["season"].unique()):
         this = has_xg[has_xg["season"] == season]
-        prior = {}
-        new = newcomers(matches, season)
-        if new:
-            end = pd.DataFrame(end_rows).set_index(["season", "team"])
-            level = newcomer_level(end, matches, season)
-            prior = {t: (level["attack"], level["defence"]) for t in new}
+        prior = season_prior(matches, end_rows, season)
         for day, games in this.groupby("match_date", sort=True):
             if (rows["match_date"] < day).sum() == 0:
                 continue  # the very first day: nothing known yet
@@ -90,3 +105,17 @@ def xg_ratings(matches, team_xg, half_life=120.0, strength=1.0, source="understa
         end_rows += [{"season": season, "team": t, **ratings.loc[t]} for t in teams_per_season(matches)[season]]  # fmt: skip
     per_match = pd.DataFrame(out).set_index("index").reindex(matches.index)
     return per_match, pd.DataFrame(end_rows)
+
+
+def ratings_on(matches, team_xg, day, end_of_seasons, half_life=120.0, strength=1.0,
+               source="understat_archive"):
+    """Ratings for matches on `day`, from xG rows played before it.
+
+    end_of_seasons: the second result of xg_ratings() (for the newcomer level).
+    Returns (ratings per team, base, home_bonus).
+    """
+    day = pd.Timestamp(day)
+    season = day.year if day.month >= 7 else day.year - 1
+    end_rows = end_of_seasons[end_of_seasons["season"] < season].to_dict("records")
+    prior = season_prior(matches, end_rows, season)
+    return fit(xg_rows(team_xg, source), day, half_life, prior, strength)

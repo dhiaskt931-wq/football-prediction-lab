@@ -22,5 +22,29 @@ UNDERSTAT = {
 }
 
 
+# openfootball name -> our name (search longest names first, so that
+# "1. FC Union Berlin" is found before "Union Berlin")
+OPENFOOTBALL = {
+    "FC Bayern München": "Bayern Munich", "Bayern München": "Bayern Munich",
+    "Borussia Dortmund": "Dortmund", "RB Leipzig": "RB Leipzig",
+    "Bayer 04 Leverkusen": "Leverkusen", "Bayer Leverkusen": "Leverkusen",
+    "Eintracht Frankfurt": "Ein Frankfurt", "TSG 1899 Hoffenheim": "Hoffenheim",
+    "1899 Hoffenheim": "Hoffenheim", "SC Freiburg": "Freiburg",
+    "1. FC Union Berlin": "Union Berlin", "Union Berlin": "Union Berlin",
+    "VfL Wolfsburg": "Wolfsburg", "VfB Stuttgart": "Stuttgart", "1. FC Köln": "FC Koln",
+    "Borussia Mönchengladbach": "M'gladbach", "Bor. Mönchengladbach": "M'gladbach",
+    "FC Schalke 04": "Schalke 04", "1. FC Heidenheim 1846": "Heidenheim",
+    "1. FSV Mainz 05": "Mainz", "SV Werder Bremen": "Werder Bremen",
+    "Werder Bremen": "Werder Bremen", "FC Augsburg": "Augsburg", "Hertha BSC": "Hertha",
+    "Hamburger SV": "Hamburg", "Hannover 96": "Hannover", "VfL Bochum": "Bochum",
+    "SV Darmstadt 98": "Darmstadt", "Arminia Bielefeld": "Bielefeld",
+    "DSC Arminia Bielefeld": "Bielefeld", "Fortuna Düsseldorf": "Fortuna Dusseldorf",
+    "SpVgg Greuther Fürth": "Greuther Furth", "1. FC Nürnberg": "Nurnberg",
+    "SC Paderborn 07": "Paderborn", "Holstein Kiel": "Holstein Kiel",
+    "FC St. Pauli": "St Pauli", "SV 07 Elversberg": "Elversberg",
+    "SC Paderborn": "Paderborn", "TSG Hoffenheim": "Hoffenheim",
+}  # fmt: skip
+
+
 def our_name(name: str, source: dict[str, str]) -> str:
     return source.get(name, name)

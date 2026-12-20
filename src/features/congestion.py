@@ -5,59 +5,26 @@ Complete only for 2020/21-2024/25: the Europa League is missing before
 2020/21, the Europa and Conference League in 2025/26 (see PROGRESS.md).
 """
 
-import re
-from datetime import date
-
 import pandas as pd
 
 from src.config import RAW_DIR
+from src.data.openfootball import dated_lines, teams_and_score
 
 FOLDER = RAW_DIR / "openfootball"
 COMPLETE_SEASONS = [2020, 2021, 2022, 2023, 2024]
 EUROPE = ["cl", "el", "conf"]
 
-# openfootball name -> our name. Longest names first, so "1. FC Union Berlin"
-# is found before "Union Berlin".
-ALIASES = {
-    "FC Bayern München": "Bayern Munich", "Bayern München": "Bayern Munich",
-    "Borussia Dortmund": "Dortmund", "RB Leipzig": "RB Leipzig",
-    "Bayer 04 Leverkusen": "Leverkusen", "Bayer Leverkusen": "Leverkusen",
-    "Eintracht Frankfurt": "Ein Frankfurt", "TSG 1899 Hoffenheim": "Hoffenheim",
-    "1899 Hoffenheim": "Hoffenheim", "SC Freiburg": "Freiburg",
-    "1. FC Union Berlin": "Union Berlin", "Union Berlin": "Union Berlin",
-    "VfL Wolfsburg": "Wolfsburg", "VfB Stuttgart": "Stuttgart", "1. FC Köln": "FC Koln",
-    "Borussia Mönchengladbach": "M'gladbach", "Bor. Mönchengladbach": "M'gladbach",
-    "FC Schalke 04": "Schalke 04", "1. FC Heidenheim 1846": "Heidenheim",
-    "1. FSV Mainz 05": "Mainz", "SV Werder Bremen": "Werder Bremen",
-    "Werder Bremen": "Werder Bremen", "FC Augsburg": "Augsburg", "Hertha BSC": "Hertha",
-    "Hamburger SV": "Hamburg", "Hannover 96": "Hannover", "VfL Bochum": "Bochum",
-    "SV Darmstadt 98": "Darmstadt", "Arminia Bielefeld": "Bielefeld",
-    "DSC Arminia Bielefeld": "Bielefeld", "Fortuna Düsseldorf": "Fortuna Dusseldorf",
-    "SpVgg Greuther Fürth": "Greuther Furth", "1. FC Nürnberg": "Nurnberg",
-    "SC Paderborn 07": "Paderborn", "Holstein Kiel": "Holstein Kiel",
-    "FC St. Pauli": "St Pauli", "SV 07 Elversberg": "Elversberg",
-}  # fmt: skip
-MONTHS = {m: i for i, m in enumerate(
-    ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}  # fmt: skip
-DAY_LINE = re.compile(r"^\s*(Mon|Tue|Wed|Thu|Fri|Sat|Sun) ([A-Z][a-z]{2}) (\d{1,2})\b")
-TEAM = re.compile("|".join(re.escape(n) for n in sorted(ALIASES, key=len, reverse=True)))
-
 
 def parse(text: str, start_year: int, competition: str) -> list[dict]:
     """Every (date, team) of a German club in one openfootball file."""
-    rows, day = [], None
-    for line in text.splitlines():
-        found = DAY_LINE.match(line)
-        if found:
-            month, number = MONTHS[found.group(2)], int(found.group(3))
-            year = start_year if month >= 7 else start_year + 1
-            day = date(year, month, number)
-            line = line[found.end():]
-        if day is None or line.startswith(("=", "#", "▪")) or not re.search(r"\d-\d", line):
-            continue  # only lines with a result are matches that were played
-        for name in TEAM.findall(line):
-            rows.append({"date": pd.Timestamp(day), "team": ALIASES[name],
-                         "competition": competition})  # fmt: skip
+    rows = []
+    for day, line in dated_lines(text, start_year):
+        if day is None or line.startswith(("=", "#", "▪")):
+            continue
+        teams, score = teams_and_score(line)
+        if score is None:
+            continue  # only matches that were played
+        rows += [{"date": day, "team": team, "competition": competition} for team in teams]
     return rows
 
 

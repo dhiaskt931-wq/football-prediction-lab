@@ -77,3 +77,43 @@ def draw_shot(ax, shot) -> None:
             xs, ys = zip(*places)
             ax.scatter(ys, xs, s=70, c=color, marker=marker, ec="white", lw=1.5, label=name, zorder=3)  # fmt: skip
     ax.scatter(shot["y"], shot["x"], s=170, c=INK, marker="*", ec="white", lw=1, label="Shot", zorder=4)  # fmt: skip
+
+
+DRAW_GREY = "#a3a3a3"
+
+
+def forecast_cards(table, path) -> None:
+    """One card per match: expected goals, home/draw/away bar, scores, why."""
+    import textwrap
+
+    use_style()
+    n = len(table)
+    cols = 3
+    rows = -(-n // cols)
+    fig, axes = plt.subplots(rows, cols, figsize=(16.5, 4.1 * rows))
+    first = table.iloc[0]
+    fig.suptitle(f"Bundesliga matchday {first['matchday']}: forecasts (data until {first['data_until']}). "
+                 "Forecasts, not betting advice.", x=0.01, ha="left", fontsize=15, fontweight="bold")  # fmt: skip
+    for ax, (_, r) in zip(axes.flat, table.iterrows()):
+        ax.set_axis_off()
+        ax.set(xlim=(0, 1), ylim=(0, 1))
+        ax.text(0, 0.97, f"{r.home_team} - {r.away_team}", fontsize=13.5, fontweight="bold", va="top")
+        ax.text(0, 0.86, f"Expected goals  {r.home_xg:.1f} - {r.away_xg:.1f}", fontsize=11.5, va="top", color=INK)
+        left = 0.0
+        for p, color in [(r.p_home, BLUE), (r.p_draw, DRAW_GREY), (r.p_away, ORANGE)]:
+            ax.barh(0.72, p - 0.006, left=left + 0.003, height=0.07, color=color)
+            left += p
+        # labels in one line under the bar, in the bar's order (blue, grey, orange)
+        ax.text(0, 0.64, f"Home win {r.p_home:.0%}   \u00b7   Draw {r.p_draw:.0%}   \u00b7   Away win {r.p_away:.0%}",
+                fontsize=10.5, va="top", color=INK)  # fmt: skip
+        scores = "   ".join(f"{s} ({p:.0%})" for s, p in r.likely_scores)
+        ax.text(0, 0.535, f"Most likely scores:  {scores}", fontsize=10, va="top", color=INK)
+        ax.text(0, 0.455, f"Over 2.5 goals {r.p_over_2_5:.0%}   Both teams score {r.p_btts:.0%}",
+                fontsize=10, va="top", color=INK)  # fmt: skip
+        why = "\n".join(textwrap.fill("- " + w, 66, subsequent_indent="  ") for w in r.why)
+        ax.text(0, 0.355, why, fontsize=9, va="top", color=INK_SOFT, linespacing=1.35)
+    for ax in list(axes.flat)[n:]:
+        ax.set_axis_off()
+    fig.subplots_adjust(left=0.01, right=0.99, bottom=0.01, hspace=0.12, wspace=0.06, top=0.92)
+    fig.savefig(path)
+    plt.close(fig)

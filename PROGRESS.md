@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 12 done (nothing kept). Next: milestone 13 (matchday forecasts)**
+Status: **milestone 13 done. Next: milestone 14 (team insights)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -30,8 +30,12 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   benchmark uses market average closing odds.
 - Closing odds (market average, over/under) only from 2019/20. 2017/18 and
   2018/19 only have Pinnacle closing odds for 1X2.
-- football-data's xG (2026/27) has an unknown origin. Compare it with the 35
-  archived Understat matches of 2026/27 at milestone 16, then decide.
+- football-data's xG (2026/27) has an unknown origin. Checked at milestone 13: correlation
+  0.92 with Understat on 35 shared matches, but 9% lower. It is used scaled x 1.10.
+- The model expects too many goals since 2023/24 (predicted / real: 1.05, 1.08, 1.04,
+  and 1.09 in 2026/27). The goals factor 1.035 is from 2018/19-2020/21. Watch it in
+  milestone 15.
+- The schedule (openfootball) only has planned dates for unplayed matchdays.
 
 ## Open idea (needs API-Football)
 - Injuries, suspensions and confirmed lineups. Test them the same way as milestone 12 (`notebooks/12_sharper_model.ipynb`).
@@ -53,7 +57,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 10. Match model: Poisson + Dixon-Coles (factor 1.035, rho -0.141), `python -m src.pipeline.build_predictions`
 - [x] 11. Model evaluation: walk-forward on 2021/22-2025/26, bookmakers clearly better
 - [x] 12. Sharper model: 5 variants tested walk-forward, none kept (`reports/12_feature_tests.png`)
-- [ ] 13. Matchday forecasts (expected goals, 1X2, scorelines, O/U, BTTS, plain-language "why")
+- [x] 13. Matchday forecasts: `python -m src.pipeline.forecast` -> `reports/forecasts/`
 - [ ] 14. Team insights (ratings over time, goals vs xG, form, coach changes)
 - [ ] 15. Accuracy tracker (log loss, calibration, bookmakers as benchmark)
 - [ ] 16. Automatic pipeline (one command, Task Scheduler)
@@ -126,3 +130,9 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   -0.0016): 10 weights from few cases (about 30 Pokal games a season) learn noise.
   Best hint: "nothing left to play for" -> more goals (over/under +0.0018, BTTS +0.0014,
   both could be luck). The 11b notebook was merged into notebooks/12_sharper_model.ipynb.
+- 2026-12-20: Milestone 13 done. xG calibration pulled forward from milestone 16:
+  football-data vs archived Understat on 35 shared matches (28.08.-20.09.2026): same goals,
+  correlation 0.92, football-data 9% lower -> scaled by 1.102 (range 1.045-1.159), only for
+  later matches. Ratings now cover 2026/27 (xG ratings for 2,869 of 2,871 matches).
+  Forecasts for matchday 14 (data until 13.12.2026; football-data had no matchday 14
+  results yet). Order of commands: build_matches, build_ratings, build_predictions, forecast.
