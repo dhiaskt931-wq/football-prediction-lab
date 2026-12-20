@@ -69,6 +69,16 @@ def download_all() -> None:
             download(league, season)
 
 
+def parse_dates(text: pd.Series) -> pd.Series:
+    """Day first. Older files write 01/09/17, newer ones 01/09/2017."""
+    long = pd.to_datetime(text, format="%d/%m/%Y", errors="coerce")
+    short = pd.to_datetime(text, format="%d/%m/%y", errors="coerce")
+    dates = long.fillna(short)
+    if dates.isna().any():
+        raise ValueError(f"Unknown date format: {text[dates.isna()].iloc[0]!r}")
+    return dates
+
+
 def parse(raw: pd.DataFrame, season: int) -> pd.DataFrame:
     """One football-data CSV -> our column names."""
     raw = raw.dropna(how="all").rename(columns=OLD_NAMES)
@@ -77,7 +87,7 @@ def parse(raw: pd.DataFrame, season: int) -> pd.DataFrame:
         {
             "league": raw["Div"],
             "season": season,
-            "match_date": pd.to_datetime(raw["Date"], dayfirst=True),
+            "match_date": parse_dates(raw["Date"]),
             # UK time; missing before 2019/20
             "kickoff_uk": raw["Time"] if "Time" in raw else None,
             "home_team": raw["HomeTeam"],

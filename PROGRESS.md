@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 15 done. Next: milestone 16 (automatic pipeline)**
+Status: **milestone 16 done. Next: milestone 17 (dashboard export)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -61,7 +61,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 13. Matchday forecasts: `python -m src.pipeline.forecast` -> `reports/forecasts/`
 - [x] 14. Team insights: luck table, ratings over time, form, coach changes (`notebooks/14_team_insights.ipynb`)
 - [x] 15. Accuracy tracker: `python -m src.pipeline.accuracy` -> `reports/accuracy/`
-- [ ] 16. Automatic pipeline (one command, Task Scheduler)
+- [x] 16. Automatic pipeline: `python -m src.pipeline.run` or `scripts\run_pipeline.ps1`; scheduling: `scripts\register_task.ps1` (run it yourself)
 - [ ] 17. Export for my Football Analytics Dashboard
 - [ ] 18. Later: top 5 leagues
 
@@ -155,3 +155,9 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   0.6032, always-the-average 0.6204 (model not better than a constant this season).
   Goals: predicted 3.80 vs real 3.50 per match (x1.09, range 1.00-1.19).
   Saved forecasts are now kept when a matchday is only partly played.
+- 2026-12-20: Milestone 16 done. One command runs: download (at most every 12 h), ratings and
+  predictions (skipped without new results, about 30 s otherwise), forecast, accuracy.
+  Health warnings in the log (matches without xG, duplicate pairings, no new results for
+  14 days, calibration factor). Log: logs/pipeline_<date>.log, lock against two runs.
+  football-data dates now parsed with both formats explicitly (01/09/17 and 01/09/2017).
+  The scheduled task is NOT registered yet: that is the user's decision.

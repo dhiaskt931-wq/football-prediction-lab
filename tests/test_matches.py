@@ -114,3 +114,10 @@ def test_real_tables_are_complete_and_in_order():
     check(team_xg)
     teams = set(matches["home_team"])
     assert set(team_xg["team"]) <= teams  # every xG team has our name
+
+
+def test_both_date_formats_of_football_data():
+    from src.data.football_data import parse_dates
+
+    dates = parse_dates(pd.Series(["01/09/17", "28/08/2026"]))
+    assert list(dates) == [pd.Timestamp("2017-09-01"), pd.Timestamp("2026-08-28")]
