@@ -122,14 +122,6 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   play for" in the last 8 games): 1X2 -0.0004, O/U +0.0018 (range -0.0010 to 0.0048)
   -> dropped. It learned that such games have more goals (+10-12% per side), worth
   re-testing with more seasons. Note: 2021/22+ was used to judge these features.
-- 2026-12-17: Milestone 12 done. EV >= 5% at best pre-closing odds, 1 unit, 2021/22-2025/26.
-  1X2: 1,137 bets, ROI +0.6% (range -10.4% to +11.4%), CLV +1.3%, falling every season.
-  O/U: 892 bets, ROI -5.0% (range -12.1% to +2.0%), CLV -1.1%. Against Pinnacle pre-closing
-  odds CLV is -2%: "best odds" contain stale prices. Cheat-model check: +199% ROI (counting works).
-- 2026-12-20: Direction change: the project is a forecast tool and gives no betting advice.
-  The value/ROI backtest (old milestone 12, commit 328a64c) was removed. Its finding that
-  led here: no edge over the bookmakers. Odds stay only as an accuracy benchmark.
-  New milestones 12-18 in CLAUDE.md.
 - 2026-12-20: Milestone 12 done. 5 variants fixed before looking, each judged once
   (1X2, over/under, BTTS). None beats the luck range, so the model stays as it is.
   Europe and Pokal separately is clearly WORSE for over/under (-0.0058, range -0.0104 to

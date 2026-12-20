@@ -40,23 +40,12 @@ and statistics. I want to UNDERSTAND what I build, not just have it work.
   known BEFORE that match. Always use time-based / walk-forward
   evaluation, never random splits across time.
 - League-independent: the league list is a config value (start ["D1"]).
-- Forecasts only, NO betting advice: no value bets, stakes, profit or ROI.
+- Forecasts only, NO betting advice.
   Odds are only an accuracy benchmark ("how close are we to the bookmakers?").
 - Clean structure: data/ (gitignored), src/ (data, features, models,
   pipeline), notebooks/ for exploration, reports/ for charts and
   results, tests/ for the important logic.
 - Python, pandas, numpy, scikit-learn, xgboost, shap, scipy, matplotlib.
-
-## Direction change (20.12.2026): a forecast tool, no betting
-This section wins over anything older in this file.
-- Milestone 11 showed the bookmakers are clearly sharper, so the project is
-  now a Bundesliga xG + match forecast tool. It explains and forecasts
-  football and gives NO betting advice.
-- Dropped: value rules, the profit/ROI backtest and the paper-betting log
-  (the old milestone 12 is only in git history, commit 328a64c).
-- Kept: xG model (Part A), match data pipeline, team ratings, Dixon-Coles,
-  walk-forward evaluation. Odds stay only as an accuracy benchmark.
-- The new Part B milestones are below (12-18).
 
 ## Plan change (17.12.2026): Understat is offline
 This section wins over anything older in this file.
