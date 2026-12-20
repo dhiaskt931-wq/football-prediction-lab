@@ -13,7 +13,7 @@ pyarrow
 statsbombpy
 soccerdata
 
-# Config, notebooks, tests
+# Notebooks and tests
 jupyterlab
 pytest
 
