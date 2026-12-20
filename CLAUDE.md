@@ -191,3 +191,5 @@ Fit the adjustment only on matches before the ones it is used for (no leakage).
 - Activate the environment: `.venv\Scripts\Activate.ps1`
 - Run tests: `.venv\Scripts\python -m pytest`
 - Settings (league list, folders): `src/config.py`
+- Pipeline, in this order: `python -m src.pipeline.build_matches`, `build_ratings`,
+  `build_predictions`, `forecast`, `accuracy` (each as `python -m src.pipeline.<name>`)

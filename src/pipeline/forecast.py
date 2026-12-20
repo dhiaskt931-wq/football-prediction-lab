@@ -55,7 +55,14 @@ def save(table: pd.DataFrame) -> str:
         why=[" ".join(w) for w in table["why"]],
     ).to_csv(FOLDER / f"{name}.csv", index=False)
     records = json.loads(out.to_json(orient="records", double_precision=4))
-    (FOLDER / f"{name}.json").write_text(json.dumps(records, indent=2, ensure_ascii=False), encoding="utf8")
+    path = FOLDER / f"{name}.json"
+    if path.exists():
+        # Part of the matchday may already be played: keep the earlier forecasts
+        # of matches that are not in this run, so the tracker can grade them.
+        new = {(r["home_team"], r["away_team"]) for r in records}
+        old = json.loads(path.read_text(encoding="utf8"))
+        records = [r for r in old if (r["home_team"], r["away_team"]) not in new] + records
+    path.write_text(json.dumps(records, indent=2, ensure_ascii=False), encoding="utf8")
     forecast_cards(table, FOLDER / f"{name}.png")
     return name
 

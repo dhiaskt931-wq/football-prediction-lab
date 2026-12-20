@@ -1,0 +1,63 @@
+{
+  "matches": 117,
+  "kinds": {
+    "reconstructed": 117
+  },
+  "benchmark": {
+    "market average": 117
+  },
+  "markets": [
+    {
+      "market": "1x2",
+      "rival": "bookmakers",
+      "model": 1.0009110994549555,
+      "rival_loss": 0.9815488943229216,
+      "model_better_by": -0.019362205132033822,
+      "low": -0.06193145361599155,
+      "high": 0.02260666287292727
+    },
+    {
+      "market": "1x2",
+      "rival": "always the average",
+      "model": 1.0009110994549555,
+      "rival_loss": 1.0506228908998758,
+      "model_better_by": 0.04971179144492049,
+      "low": -0.011820292150152756,
+      "high": 0.11315428526811128
+    },
+    {
+      "market": "ou",
+      "rival": "bookmakers",
+      "model": 0.6290482299887723,
+      "rival_loss": 0.6031561627018553,
+      "model_better_by": -0.025892067286916936,
+      "low": -0.07667284826311446,
+      "high": 0.024704699967172127
+    },
+    {
+      "market": "ou",
+      "rival": "always the average",
+      "model": 0.6290482299887723,
+      "rival_loss": 0.62036387448914,
+      "model_better_by": -0.00868435549963211,
+      "low": -0.08115470327936843,
+      "high": 0.060300589478747516
+    },
+    {
+      "market": "btts",
+      "rival": "always the average",
+      "model": 0.6675736476917837,
+      "rival_loss": 0.6666934646802138,
+      "model_better_by": -0.0008801830115698156,
+      "low": -0.04769010182872975,
+      "high": 0.04644074195384653
+    }
+  ],
+  "goals": {
+    "predicted_per_match": 3.798084084188278,
+    "real_per_match": 3.4957264957264957,
+    "ratio": 1.0864934910758641,
+    "ratio_low": 1.0008702646057626,
+    "ratio_high": 1.186224929565615
+  }
+}

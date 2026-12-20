@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 14 done. Next: milestone 15 (accuracy tracker)**
+Status: **milestone 15 done. Next: milestone 16 (automatic pipeline)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -60,7 +60,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 12. Sharper model: 5 variants tested walk-forward, none kept (`reports/12_feature_tests.png`)
 - [x] 13. Matchday forecasts: `python -m src.pipeline.forecast` -> `reports/forecasts/`
 - [x] 14. Team insights: luck table, ratings over time, form, coach changes (`notebooks/14_team_insights.ipynb`)
-- [ ] 15. Accuracy tracker (log loss, calibration, bookmakers as benchmark)
+- [x] 15. Accuracy tracker: `python -m src.pipeline.accuracy` -> `reports/accuracy/`
 - [ ] 16. Automatic pipeline (one command, Task Scheduler)
 - [ ] 17. Export for my Football Analytics Dashboard
 - [ ] 18. Later: top 5 leagues
@@ -148,3 +148,10 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   +0.15 (range +0.01 to +0.30). Window 8 (check): +0.12 points, +0.25 xG difference.
   Most of the "new coach bounce" in points is regression to the mean; a small real
   improvement in chances is likely.
+- 2026-12-20: Milestone 15 done. 117 matches of 2026/27 graded (all reconstructed: no forecast
+  was saved before its match day yet; matchday 14 counts as "saved late" once graded).
+  1X2 log loss: model 1.0009, bookmakers (market average closing) 0.9815, gap 0.019
+  (range -0.023 to 0.062), always-the-average 1.0506. Over/under: model 0.6290, bookmakers
+  0.6032, always-the-average 0.6204 (model not better than a constant this season).
+  Goals: predicted 3.80 vs real 3.50 per match (x1.09, range 1.00-1.19).
+  Saved forecasts are now kept when a matchday is only partly played.

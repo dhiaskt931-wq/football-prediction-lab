@@ -117,3 +117,30 @@ def forecast_cards(table, path) -> None:
     fig.subplots_adjust(left=0.01, right=0.99, bottom=0.01, hspace=0.12, wspace=0.06, top=0.92)
     fig.savefig(path)
     plt.close(fig)
+
+
+def accuracy_chart(days, bias, path, title="") -> None:
+    """Left: model minus bookmakers per matchday (1X2 log loss) and the running total.
+    Right: predicted vs real goals per match, per matchday."""
+    use_style()
+    fig, (left, right) = plt.subplots(1, 2, figsize=(14, 4.6))
+    x = days.index.to_numpy()
+    gap = days["gap_1x2"].to_numpy()
+    left.bar(x, gap, color=[ORANGE if v > 0 else BLUE for v in gap], width=0.7)
+    running = (days["gap_1x2"] * days["matches"]).cumsum() / days["matches"].cumsum()
+    left.plot(x, running, color=INK, lw=2, marker="o", ms=4, label="Season so far")
+    left.axhline(0, color=AXIS, lw=1)
+    left.set(title="Home/draw/away: my log loss minus the bookmakers'", xlabel="Matchday",
+             ylabel="above 0 = bookmakers better")  # fmt: skip
+    left.legend(loc="upper right")
+    right.plot(x, days["predicted_goals"], color=BLUE, marker="o", ms=5, label="Predicted")
+    right.plot(x, days["real_goals"], color=ORANGE, marker="o", ms=5, label="Real")
+    right.set(title=f"Goals per match (season: predicted x{bias['ratio']:.2f} of real)", xlabel="Matchday",
+              ylabel="Goals per match")  # fmt: skip
+    right.legend(loc="upper right")
+    for ax in (left, right):
+        ax.set_xticks(x)
+    fig.suptitle(f"Accuracy tracker {title}", x=0.01, ha="left", fontweight="bold")
+    fig.tight_layout()
+    fig.savefig(path)
+    plt.close(fig)
