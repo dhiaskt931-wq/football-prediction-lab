@@ -211,3 +211,5 @@ button.link:hover { color: var(--blue); text-decoration: underline; }
 .theme-toggle:hover { color: var(--ink); background: var(--hover); }
 :root[data-theme="dark"] .pitch .grass { fill: #2f6e45; }
 :root[data-theme="dark"] .pitch .stripe { fill: #347a4c; }
+
+a { color: var(--blue); }

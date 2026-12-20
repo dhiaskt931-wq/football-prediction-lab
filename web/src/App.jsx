@@ -3,9 +3,9 @@ import { SCHEMA_VERSION } from "./api.js";
 import { date } from "./format.js";
 import { useTheme } from "./theme.jsx";
 import { useApi } from "./useApi.js";
-import Placeholder from "./pages/Placeholder.jsx";
 import Accuracy from "./pages/Accuracy.jsx";
 import Forecasts from "./pages/Forecasts.jsx";
+import NotFound from "./pages/NotFound.jsx";
 import Teams from "./pages/Teams.jsx";
 import XgCalculator from "./pages/XgCalculator.jsx";
 
@@ -57,7 +57,7 @@ export default function App() {
           <Route path="/teams" element={<Teams />} />
           <Route path="/accuracy" element={<Accuracy />} />
           <Route path="/xg" element={<XgCalculator />} />
-          <Route path="*" element={<Placeholder title="Page not found" />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
 
