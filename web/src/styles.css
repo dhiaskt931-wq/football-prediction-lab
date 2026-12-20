@@ -88,3 +88,35 @@ select {
 .segmented button.on { background: var(--blue); color: #fff; }
 .checks { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 0.9rem; }
 .checks label { display: flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+
+/* forecasts */
+:root { --draw: #a3a3a3; }
+.match-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(480px, 1fr)); gap: 1.25rem; }
+@media (max-width: 560px) { .match-list { grid-template-columns: 1fr; } }
+.match { margin: 0; display: flex; flex-direction: column; gap: 0.9rem; }
+.match-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 0.8rem; }
+.team { font-weight: 700; font-size: 1.05rem; }
+.team.away { text-align: right; }
+.xg-pair { display: flex; align-items: baseline; gap: 0.5rem; font-size: 1.5rem; font-weight: 700; }
+.xg-pair small { font-size: 0.7rem; font-weight: 400; color: var(--ink-soft); text-transform: uppercase; }
+.chance-bar { display: flex; height: 12px; gap: 2px; }
+.chance-bar .seg { border-radius: 4px; min-width: 2px; }
+.seg.home, .dot.home { background: var(--blue); }
+.seg.draw, .dot.draw { background: var(--draw); }
+.seg.away, .dot.away { background: var(--orange); }
+.chance-labels { display: flex; justify-content: space-between; font-size: 0.85rem; margin-top: 0.35rem; color: var(--ink-soft); }
+.chance-labels strong { color: var(--ink); }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
+.match-body { display: grid; grid-template-columns: auto 1fr; gap: 1.1rem; align-items: start; }
+@media (max-width: 560px) { .match-body { grid-template-columns: 1fr; } }
+.score-grid { border-collapse: separate; border-spacing: 2px; font-size: 0.75rem; }
+.score-grid caption { caption-side: bottom; text-align: left; padding-top: 0.3rem; max-width: 190px; }
+.score-grid th { color: var(--ink-soft); font-weight: 500; width: 24px; }
+.score-grid td { width: 26px; height: 24px; text-align: center; border-radius: 4px; }
+.match-side { display: flex; flex-direction: column; gap: 0.7rem; }
+.mini-stats { display: flex; gap: 1.5rem; }
+.mini-stats div { display: flex; flex-direction: column; }
+.mini-stats strong { font-size: 1.3rem; }
+.mini-stats span { color: var(--ink-soft); font-size: 0.8rem; }
+.why { margin: 0; padding-left: 1.1rem; font-size: 0.88rem; }
+.why li + li { margin-top: 0.25rem; }

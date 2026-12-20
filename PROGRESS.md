@@ -190,3 +190,5 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   it works with nothing but a copy of exports/ (116 tests).
 - 2026-12-20: Web app, step 3: web/ (React 19 + Vite + Recharts + React Router), app shell
   with nav, schema check and notice footer; xG calculator page (clickable pitch, SHAP chart).
+- 2026-12-20: Web app, step 4: matchday forecasts page (chance bar, score grid, 3+ goals and
+  both-teams-score chances, likely scores, why).
