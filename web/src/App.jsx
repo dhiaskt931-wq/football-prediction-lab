@@ -42,7 +42,7 @@ export default function App() {
       </header>
 
       {health.error && (
-        <div className="banner error">The API is not reachable ({health.error.message}). Is uvicorn running?</div>
+        <div className="banner error">The API is not reachable ({health.error.message}). Is the API running?</div>
       )}
       {info && info.schema_version !== SCHEMA_VERSION && (
         <div className="banner error">

@@ -21,3 +21,8 @@ Thumbs.db
 
 # Pipeline logs and lock
 /logs/
+
+# Never commit secrets (keep .env.example)
+.env.*
+!.env.example
+*.log

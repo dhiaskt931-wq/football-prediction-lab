@@ -201,3 +201,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   Web app done: forecasts, team ratings, accuracy and xG calculator pages.
 - 2026-12-20: Web app: dark mode (toggle in the top bar, follows the system until you choose,
   choice saved in the browser). Dark chart colours checked for colour-blind separation.
+- 2026-12-20: Deploy-ready. History checked (no data/, .env, keys; one notebook output with
+  a local Windows path removed from all commits). API: root main.py (uvicorn main:app),
+  api/requirements.txt without pandas (xgboost-cpu), CORS from FPL_CORS_ORIGINS, port 8001
+  locally. Web: VITE_API_URL (fallback http://localhost:8001). Settings in DEPLOY.md.

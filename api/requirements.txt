@@ -1,6 +1,7 @@
-# What the hosted API needs (no pandas notebooks, no scikit-learn)
-fastapi>=0.115
-uvicorn[standard]>=0.30
-numpy>=2
-pandas>=2
-xgboost>=2
+# Only what the hosted API needs (Render: pip install -r api/requirements.txt).
+# xgboost-cpu = XGBoost without the ~200 MB GPU libraries. No pandas, no scikit-learn.
+fastapi==0.168.3
+uvicorn==0.58.0
+numpy==2.5.5
+scipy==1.18.1
+xgboost-cpu==3.4.1

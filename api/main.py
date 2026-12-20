@@ -1,4 +1,4 @@
-r"""The web app's API. Start it:  .venv\Scripts\python -m uvicorn api.main:app --reload
+r"""The web app's API. Start it:  .venv\Scripts\python -m uvicorn main:app --reload --port 8001
 
 It only reads the exported files (exports/dashboard/<league>/*.json and
 exports/xg_model_a/), so it can be hosted without the private data/ folder.

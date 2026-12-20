@@ -1,7 +1,7 @@
 // All calls to the FastAPI backend go through here.
-// Development: empty base URL, Vite forwards /api to localhost:8000.
-// Hosted: set VITE_API_URL (e.g. https://my-api.onrender.com) when building.
-const BASE = import.meta.env.VITE_API_URL ?? "";
+// Hosted: VITE_API_URL (e.g. https://football-prediction-lab-api.onrender.com), set when building.
+// Development: the API on this PC, port 8001.
+const BASE = (import.meta.env.VITE_API_URL || "http://localhost:8001").replace(/\/+$/, "");
 export const SCHEMA_VERSION = 2; // the export schema this app understands
 
 async function request(path, options = {}) {

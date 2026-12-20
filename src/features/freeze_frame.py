@@ -1,9 +1,14 @@
 """Who was in the way? Features from the player positions at the shot."""
 
+from __future__ import annotations
+
 import json
+from typing import TYPE_CHECKING
 
 import numpy as np
-import pandas as pd
+
+if TYPE_CHECKING:  # pandas only for the training data, so the API does not need it
+    import pandas as pd
 
 from src.features.geometry import GOAL_X, GOAL_Y, HALF_GOAL
 
@@ -59,6 +64,8 @@ def describe_frame(x: float, y: float, players: list[dict]) -> dict:
 
 
 def add_freeze_frame_features(shots: pd.DataFrame) -> pd.DataFrame:
+    import pandas as pd
+
     rows = [
         describe_frame(x, y, json.loads(frame)) if isinstance(frame, str) else {}
         for x, y, frame in zip(shots["x"], shots["y"], shots["freeze_frame"])

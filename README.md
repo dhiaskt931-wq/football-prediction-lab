@@ -26,7 +26,7 @@ A separate web app shows the forecasts, team ratings, accuracy and an xG calcula
 pipeline (python -m src.pipeline.run)
   data/ (private)  ->  exports/dashboard/D1/*.json + exports/xg_model_a/   (committed)
                                          |
-                       api/  FastAPI, reads ONLY exports/   (port 8000)
+                       api/  FastAPI, reads ONLY exports/   (port 8001)
                                          |  JSON over HTTP
                        web/  React + Vite + Recharts        (port 5173)
 ```
@@ -44,17 +44,16 @@ cd ..
 ### Run it (two PowerShell windows, both in the project folder)
 
 ```powershell
-# window 1: the API on http://localhost:8000 (try http://localhost:8000/docs)
-.venv\Scripts\python -m uvicorn api.main:app --reload
+# window 1: the API on http://localhost:8001 (try http://localhost:8001/docs)
+.venv\Scripts\python -m uvicorn main:app --reload --port 8001
 
 # window 2: the web app on http://localhost:5173
 cd web
 npm run dev
 ```
 
-In development, Vite forwards `/api` and `/health` to port 8000, so the browser
-only talks to port 5173. After a matchday, run the pipeline: the API picks up the
-new JSON files without a restart.
+The web app calls the API at `VITE_API_URL` (default `http://localhost:8001`).
+After a matchday, run the pipeline: the API picks up the new JSON files without a restart.
 
 ### Endpoints
 
@@ -71,13 +70,6 @@ new JSON files without a restart.
 
 Tests: `.venv\Scripts\python -m pytest tests/test_api.py`
 
-### Hosting later (not done yet)
+### Hosting
 
-- **API (e.g. Render):** start command `uvicorn api.main:app --host 0.0.0.0 --port $PORT`,
-  packages from `api/requirements.txt`. It needs `api/`, `src/` and `exports/` from the
-  repo, never `data/` or `.env`. Set `FPL_CORS_ORIGINS` to the web app's address.
-- **Web (e.g. Vercel / Netlify):** root folder `web`, build `npm run build`, output `dist`,
-  and set `VITE_API_URL` to the API's address. `web/vercel.json` and
-  `web/public/_redirects` make page links like `/teams` work after a reload.
-- Settings for the API: `FPL_EXPORT_DIR` (default `exports/`), `FPL_LEAGUE` (default `D1`),
-  `FPL_CORS_ORIGINS` (default `http://localhost:5173`).
+API on Render, web app on Vercel: see [DEPLOY.md](DEPLOY.md).

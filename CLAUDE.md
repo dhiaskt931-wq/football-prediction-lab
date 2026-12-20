@@ -199,7 +199,7 @@ Fit the adjustment only on matches before the ones it is used for (no leakage).
 - Settings (league list, folders): `src/config.py`
 - Everything after a matchday: `python -m src.pipeline.run` (or `.\scripts\run_pipeline.ps1`).
   Schedule it daily: `.\scripts\register_task.ps1`. Logs in `logs/`.
-- Web app: API `.venv\Scripts\python -m uvicorn api.main:app --reload` (port 8000), then
+- Web app: API `.venv\Scripts\python -m uvicorn main:app --reload --port 8001` (port 8001), then
   `cd web; npm run dev` (port 5173). The API reads only `exports/`; details in README.md.
 - The single steps, in this order: `python -m src.pipeline.build_matches`, `build_ratings`,
   `build_predictions`, `forecast`, `accuracy` (each as `python -m src.pipeline.<name>`)
