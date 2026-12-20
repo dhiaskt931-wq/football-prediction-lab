@@ -1,7 +1,6 @@
+import { useTheme } from "../theme.jsx";
 import { Bar, BarChart, Cell, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 
-const UP = "#257de0"; // raises the xG
-const DOWN = "#f47230"; // lowers the xG
 
 function valueText(feature, value) {
   if (feature === "distance") return `${value.toFixed(1)} yd`;
@@ -27,6 +26,7 @@ function Tip({ active, payload }) {
 // One bar per feature: how far it pushes this shot's xG up or down
 // compared with the model's starting point (SHAP values).
 export default function ShapChart({ reasons }) {
+  const { colors: c } = useTheme(); // blue raises the xG, orange lowers it
   const rows = reasons.map((r) => ({ name: `${r.label}: ${valueText(r.feature, r.value)}`, push: r.push }));
   // symmetric axis, rounded up to 0.25, so 0 is always in the middle
   const edge = Math.ceil(Math.max(0.5, ...rows.map((r) => Math.abs(r.push))) * 4) / 4;
@@ -34,13 +34,13 @@ export default function ShapChart({ reasons }) {
   return (
     <ResponsiveContainer width="100%" height={rows.length * 34 + 36}>
       <BarChart data={rows} layout="vertical" margin={{ left: 8, right: 16, top: 4, bottom: 4 }}>
-        <XAxis type="number" domain={[-edge, edge]} ticks={ticks} tickFormatter={(v) => v.toFixed(2)} stroke="#8a8f98" fontSize={12} />
-        <YAxis type="category" dataKey="name" width={230} tickLine={false} axisLine={false} fontSize={13} />
-        <ReferenceLine x={0} stroke="#8a8f98" />
-        <Tooltip content={<Tip />} cursor={{ fill: "rgba(0,0,0,0.04)" }} />
+        <XAxis type="number" domain={[-edge, edge]} ticks={ticks} tickFormatter={(v) => v.toFixed(2)} stroke={c.grey} tick={{ fill: c.text }} fontSize={12} />
+        <YAxis type="category" dataKey="name" width={230} tickLine={false} axisLine={false} fontSize={13} tick={{ fill: c.text }} />
+        <ReferenceLine x={0} stroke={c.grey} />
+        <Tooltip content={<Tip />} cursor={{ fill: c.cursor }} />
         <Bar dataKey="push" barSize={14} radius={3} isAnimationActive={false}>
           {rows.map((r) => (
-            <Cell key={r.name} fill={r.push >= 0 ? UP : DOWN} />
+            <Cell key={r.name} fill={r.push >= 0 ? c.blue : c.orange} />
           ))}
         </Bar>
       </BarChart>

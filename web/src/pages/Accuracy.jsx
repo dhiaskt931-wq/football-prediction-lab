@@ -4,9 +4,6 @@ import { useApi } from "../useApi.js";
 import LineCard from "../components/LineCard.jsx";
 import Status from "../components/Status.jsx";
 
-const BLUE = "#257de0";
-const ORANGE = "#f47230";
-const GREY = "#8a8f98";
 const MARKETS = { "1x2": "Home / draw / away", ou: "3+ goals or not", btts: "Both teams score" };
 const PARTS = { all: "All matches", understat_archive: "xG from Understat", football_data_scaled: "xG from football-data (scaled)" };
 
@@ -134,7 +131,7 @@ export default function Accuracy() {
         <h2>Good weeks and bad weeks</h2>
         <p className="muted small">Home / draw / away log loss per matchday. Lower is better; single matchdays are noisy.</p>
         <LineCard data={a.matchdays} xKey="matchday" xFormat={(d) => `MD ${d}`} digits={3}
-          lines={[{ key: "model_1x2", name: "My model", color: BLUE }, { key: "book_1x2", name: "Bookmakers (benchmark)", color: GREY }]} />
+          lines={[{ key: "model_1x2", name: "My model", color: "blue" }, { key: "book_1x2", name: "Bookmakers (benchmark)", color: "grey" }]} />
       </div>
 
       <h2 className="section-title">Goals: predicted vs real</h2>
@@ -148,7 +145,7 @@ export default function Accuracy() {
         <div className="card">
           <h2>Goals per match, per matchday</h2>
           <LineCard data={a.matchdays} xKey="matchday" xFormat={(d) => `MD ${d}`} digits={2}
-            lines={[{ key: "predicted_goals", name: "Predicted", color: BLUE }, { key: "real_goals", name: "Real", color: ORANGE }]} />
+            lines={[{ key: "predicted_goals", name: "Predicted", color: "blue" }, { key: "real_goals", name: "Real", color: "orange" }]} />
         </div>
         <div className="card">
           <h2>football-data xG factor</h2>
@@ -157,8 +154,8 @@ export default function Accuracy() {
             matchday from earlier matches only.
           </p>
           <LineCard data={a.xg_calibration_factor} xKey="matchday" xFormat={(d) => `MD ${d}`} digits={3} reference={1} referenceLabel="no scaling" referencePosition="insideBottomLeft"
-            lines={[{ key: "factor", name: "Used factor", color: BLUE }, { key: "paired", name: "From shared matches", color: GREY },
-                    { key: "goals_based", name: "From goals", color: ORANGE }]} />
+            lines={[{ key: "factor", name: "Used factor", color: "blue" }, { key: "paired", name: "From shared matches", color: "grey" },
+                    { key: "goals_based", name: "From goals", color: "orange" }]} />
         </div>
       </div>
 

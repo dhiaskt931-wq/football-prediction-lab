@@ -4,8 +4,6 @@ import { useApi } from "../useApi.js";
 import LineCard from "../components/LineCard.jsx";
 import Status from "../components/Status.jsx";
 
-const BLUE = "#257de0";
-const ORANGE = "#f47230";
 
 function TeamCharts({ slug }) {
   const state = useApi(`/api/teams/${slug}/ratings`);
@@ -16,7 +14,7 @@ function TeamCharts({ slug }) {
       <div className="card">
         <h2>Elo rating</h2>
         <p className="muted small">From results only. A win against a strong team gains more points. Start: 1500.</p>
-        <LineCard data={t.history} lines={[{ key: "elo", name: "Elo", color: BLUE }]} />
+        <LineCard data={t.history} lines={[{ key: "elo", name: "Elo", color: "blue" }]} />
       </div>
       <div className="card">
         <h2>Attack and defence (xG)</h2>
@@ -24,7 +22,7 @@ function TeamCharts({ slug }) {
           % better than an average Bundesliga team. Attack: more xG created. Defence: less xG allowed. Up is good for both.
         </p>
         <LineCard data={t.history} unit="%" reference={0} referenceLabel="league average"
-          lines={[{ key: "attack_pct", name: "Attack", color: BLUE }, { key: "defence_pct", name: "Defence", color: ORANGE }]} />
+          lines={[{ key: "attack_pct", name: "Attack", color: "blue" }, { key: "defence_pct", name: "Defence", color: "orange" }]} />
       </div>
     </div>
   );

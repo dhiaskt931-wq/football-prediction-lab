@@ -1,6 +1,7 @@
 import { NavLink, Navigate, Route, Routes } from "react-router-dom";
 import { SCHEMA_VERSION } from "./api.js";
 import { date } from "./format.js";
+import { useTheme } from "./theme.jsx";
 import { useApi } from "./useApi.js";
 import Placeholder from "./pages/Placeholder.jsx";
 import Accuracy from "./pages/Accuracy.jsx";
@@ -17,6 +18,7 @@ const PAGES = [
 
 export default function App() {
   const health = useApi("/health");
+  const { theme, toggle } = useTheme();
   const info = health.data;
   return (
     <div className="app">
@@ -31,6 +33,11 @@ export default function App() {
               {p.label}
             </NavLink>
           ))}
+          <button type="button" className="theme-toggle" onClick={toggle} aria-pressed={theme === "dark"}
+            title={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}>
+            <span aria-hidden="true">{theme === "dark" ? "☀" : "☾"}</span>
+            {theme === "dark" ? "Light" : "Dark"}
+          </button>
         </nav>
       </header>
 

@@ -199,3 +199,5 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   match by match).
 - 2026-12-20: Web app, step 7: README (run both parts on Windows, endpoints, hosting notes).
   Web app done: forecasts, team ratings, accuracy and xG calculator pages.
+- 2026-12-20: Web app: dark mode (toggle in the top bar, follows the system until you choose,
+  choice saved in the browser). Dark chart colours checked for colour-blind separation.

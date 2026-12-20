@@ -1,3 +1,4 @@
+import { useTheme } from "../theme.jsx";
 import { CartesianGrid, Legend, Line, LineChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 
 // tidy axis ticks: the smallest step from 0.01, 0.02, 0.05, ... 500 that needs at most 6 ticks
@@ -19,22 +20,24 @@ export default function LineCard({ data, lines, unit = "", reference, referenceL
   const values = data.flatMap((d) => lines.map((l) => d[l.key])).filter((v) => v != null);
   if (reference != null) values.push(reference);
   const ticks = niceTicks(values);
+  const { colors: c } = useTheme();
   return (
     <ResponsiveContainer width="100%" height={height}>
       <LineChart data={data} margin={{ top: 10, right: 20, left: 0, bottom: 0 }}>
-        <CartesianGrid stroke="#eceef1" vertical={false} />
-        <XAxis dataKey={xKey} tickFormatter={xFormat} stroke="#8a8f98" fontSize={12} minTickGap={24} />
-        <YAxis stroke="#8a8f98" fontSize={12} width={52} unit={unit} ticks={ticks}
+        <CartesianGrid stroke={c.grid} vertical={false} />
+        <XAxis dataKey={xKey} tickFormatter={xFormat} stroke={c.grey} tick={{ fill: c.text }} fontSize={12} minTickGap={24} />
+        <YAxis stroke={c.grey} tick={{ fill: c.text }} fontSize={12} width={52} unit={unit} ticks={ticks}
           domain={ticks ? [ticks[0], ticks[ticks.length - 1]] : ["auto", "auto"]} />
         {reference != null && (
-          <ReferenceLine y={reference} stroke="#8a8f98" strokeDasharray="4 4"
-            label={{ value: referenceLabel, position: referencePosition, fill: "#5b6472", fontSize: 12 }} />
+          <ReferenceLine y={reference} stroke={c.grey} strokeDasharray="4 4"
+            label={{ value: referenceLabel, position: referencePosition, fill: c.text, fontSize: 12 }} />
         )}
         <Tooltip labelFormatter={xFormat} formatter={(v, name) => [`${Number(v).toFixed(digits)}${unit}`, name]}
-          contentStyle={{ borderRadius: 8, borderColor: "#e3e6eb", fontSize: 13 }} />
+          contentStyle={{ borderRadius: 8, borderColor: c.tipBorder, background: c.tipBg, fontSize: 13 }}
+          labelStyle={{ color: c.text }} />
         {lines.length > 1 && <Legend iconType="plainline" wrapperStyle={{ fontSize: 13 }} />}
         {lines.map((l) => (
-          <Line key={l.key} dataKey={l.key} name={l.name} stroke={l.color} strokeWidth={2} dot={false}
+          <Line key={l.key} dataKey={l.key} name={l.name} stroke={c[l.color] ?? l.color} strokeWidth={2} dot={false}
             activeDot={{ r: 4 }} isAnimationActive={false} connectNulls />
         ))}
       </LineChart>
