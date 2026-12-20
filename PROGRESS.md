@@ -197,3 +197,5 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - 2026-12-20: Web app, step 6: accuracy page (log loss vs bookmakers as benchmark and vs the
   average with luck-range verdicts, per matchday, goals ratio per xG source, calibration factor,
   match by match).
+- 2026-12-20: Web app, step 7: README (run both parts on Windows, endpoints, hosting notes).
+  Web app done: forecasts, team ratings, accuracy and xG calculator pages.

@@ -103,8 +103,8 @@ export default function XgCalculator() {
             </p>
             <ShapChart reasons={result.reasons} />
             <p className="muted small">
-              Pushes are on the log-odds scale (SHAP values). Hover a bar to see how much it multiplies the odds of a
-              goal. Without player positions this uses the simple model; the keeper and defenders are not known here.
+              Pushes are on the log-odds scale (SHAP values). Hover a bar to see how much it multiplies the ratio of goal to
+              no goal. Without player positions this uses the simple model; the keeper and defenders are not known here.
             </p>
           </>
         ) : null}

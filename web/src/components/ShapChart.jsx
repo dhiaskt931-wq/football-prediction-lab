@@ -17,7 +17,7 @@ function Tip({ active, payload }) {
     <div className="tooltip">
       <strong>{r.name}</strong>
       <div>
-        {r.push >= 0 ? "raises" : "lowers"} the goal odds: × {Math.exp(r.push).toFixed(2)}
+        {r.push >= 0 ? "raises" : "lowers"} the goal : no-goal ratio × {Math.exp(r.push).toFixed(2)}
       </div>
       <div className="muted">push {r.push >= 0 ? "+" : ""}{r.push.toFixed(2)} (log-odds)</div>
     </div>
