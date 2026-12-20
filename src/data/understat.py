@@ -1,5 +1,9 @@
 """Download Understat shots and cache them, one file per match.
 
+BACKUP SOURCE, OFF BY DEFAULT: Understat has been offline since 2 November 2026.
+This downloader is kept for when it comes back. It only runs when
+UNDERSTAT_DOWNLOAD = True in src/config.py; the pipeline checks the same flag.
+
 Run:  python -m src.data.understat      (at most once or twice a day!)
 Only matches that are not cached yet are downloaded.
 
@@ -16,6 +20,7 @@ from pathlib import Path
 import pandas as pd
 import soccerdata as sd
 
+from src import config
 from src.config import LEAGUES, RAW_DIR, UNDERSTAT_LEAGUES, UNDERSTAT_SEASONS
 
 CACHE_DIR = RAW_DIR / "understat"
@@ -80,7 +85,14 @@ def parse_shots(shots_data: dict, match: dict) -> list[dict]:
     return rows
 
 
+class UnderstatDisabled(RuntimeError):
+    """The downloader is switched off (UNDERSTAT_DOWNLOAD = False)."""
+
+
 def download_all() -> pd.DataFrame:
+    if not config.UNDERSTAT_DOWNLOAD:
+        raise UnderstatDisabled("The Understat downloader is off. Set UNDERSTAT_DOWNLOAD = True in "
+                                "src/config.py once Understat is back online.")  # fmt: skip
     reader = GentleUnderstat(
         leagues=[UNDERSTAT_LEAGUES[code] for code in LEAGUES],
         seasons=UNDERSTAT_SEASONS,
@@ -119,4 +131,7 @@ def load_shots() -> pd.DataFrame:
 
 
 if __name__ == "__main__":
-    print(f"Saved {len(download_all())} shots")
+    try:
+        print(f"Saved {len(download_all())} shots")
+    except UnderstatDisabled as error:
+        raise SystemExit(str(error)) from None

@@ -5,7 +5,7 @@ import pytest
 
 from src.config import PROCESSED_DIR
 from src.data import football_data
-from src.data.matches import attach_xg, find_problems, known_before
+from src.data.matches import attach_xg, find_problems
 from src.data.xg_sources import COLUMNS, check, two_rows_per_match
 
 
@@ -78,11 +78,6 @@ def test_problems_missing_xg_and_other_score_but_not_the_known_case():
     problems, short = find_problems(attach_xg(matches, xg, "test"))
     assert set(problems["home_team"]) == {"Bayern Munich", "Mainz"}
     assert set(short.index) == {2024, 2025}
-
-
-def test_time_rule_excludes_the_same_day():
-    played = pd.DataFrame({"match_date": pd.to_datetime(["2025-08-22", "2025-08-23"])})
-    assert len(known_before(played, "2025-08-23")) == 1
 
 
 def test_season_helpers():

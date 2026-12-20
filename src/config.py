@@ -33,4 +33,10 @@ XG_CALIBRATION = {"old": "understat_archive", "new": "football_data"}
 
 # Raise this number whenever the model or calibration logic changes: the pipeline
 # then rebuilds the ratings even if no new results came in.
+# Backup xG source: the live Understat downloader (src/data/understat.py).
+# Understat has been offline since 2 November 2026. Keep this False until it is back
+# online; only then does the pipeline (and `python -m src.data.understat`) download
+# new Understat shots. Even then: at most once or twice a day.
+UNDERSTAT_DOWNLOAD = False
+
 MODEL_VERSION = 2  # 2: precision-weighted xG calibration (milestone 15b)

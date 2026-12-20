@@ -6,17 +6,16 @@ scikit-learn
 xgboost
 shap
 matplotlib
+requests  # imported directly (schedule, coach changes, football-data, StatsBomb)
 pyarrow
 
 # Football data
 statsbombpy
 soccerdata
 
-# Config, notebooks, tests
-python-dotenv
+# Notebooks and tests
 jupyterlab
 pytest
-pyreadr  # reads the archived R file with Understat shots
 
 # Web app API (api/) and its tests
 fastapi>=0.115
