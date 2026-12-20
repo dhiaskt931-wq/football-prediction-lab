@@ -83,6 +83,7 @@ h2 { font-size: 1.1rem; margin: 0 0 0.6rem; }
 
 .banner { padding: 0.7rem 2rem; font-size: 0.95rem; }
 .banner.error { background: var(--error-bg); color: var(--error-ink); }
+.banner.info { background: var(--accent-bg); color: var(--ink); }
 .error-text { color: var(--error-ink); margin-top: 0.5rem; }
 
 .card {

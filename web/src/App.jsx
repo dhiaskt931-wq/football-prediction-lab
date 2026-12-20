@@ -41,8 +41,11 @@ export default function App() {
         </nav>
       </header>
 
+      {health.waking && (
+        <div className="banner info">Waking up the server… (free hosting sleeps when nobody visits; this takes up to a minute)</div>
+      )}
       {health.error && (
-        <div className="banner error">The API is not reachable ({health.error.message}). Is the API running?</div>
+        <div className="banner error">The API is not reachable ({health.error.message}). Please try again in a minute.</div>
       )}
       {info && info.schema_version !== SCHEMA_VERSION && (
         <div className="banner error">
