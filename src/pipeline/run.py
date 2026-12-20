@@ -25,6 +25,7 @@ from datetime import date
 
 import pandas as pd
 
+from src import config
 from src.config import LEAGUES, MODEL_VERSION, PROCESSED_DIR, ROOT, XG_SOURCES
 from src.data.football_data import current_season
 from src.data.matches import load
@@ -133,6 +134,10 @@ def run(force: bool = False) -> int:
         return 1
     try:
         log.info(f"Pipeline start, leagues {LEAGUES}, force={force}")
+        if config.UNDERSTAT_DOWNLOAD:  # backup source, off while Understat is offline
+            from src.data import understat  # imported only when used
+
+            step("understat", understat.download_all)
         step("matches", build_matches.main)
         prints = {league: fingerprint(league) for league in LEAGUES}
         state = read_state()

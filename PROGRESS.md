@@ -205,3 +205,5 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   a local Windows path removed from all commits). API: root main.py (uvicorn main:app),
   api/requirements.txt without pandas (xgboost-cpu), CORS from FPL_CORS_ORIGINS, port 8001
   locally. Web: VITE_API_URL (fallback http://localhost:8001). Settings in DEPLOY.md.
+- 2026-12-20: Cleanup branch: Understat downloader kept as backup source, off by default
+  (UNDERSTAT_DOWNLOAD = False); the pipeline calls it only when the flag is on.

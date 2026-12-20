@@ -68,6 +68,8 @@ This section wins over anything older in this file.
   Understat data. Otherwise Part B uses match xG directly.
 - Milestone 6 (drift check) needs Understat shots, so it waits for Model B.
 - Archive downloads: show me the findings first and wait for my OK.
+- The live Understat downloader (`src/data/understat.py`) is the backup source and is OFF:
+  `UNDERSTAT_DOWNLOAD = False` in `src/config.py`. Only when it is True does the pipeline call it.
 - Current season (needed at milestone 16): decide later. Understat if it is
   back, otherwise a paid API (e.g. Sportmonks).
 
