@@ -4,6 +4,7 @@ import { date } from "./format.js";
 import { useApi } from "./useApi.js";
 import Placeholder from "./pages/Placeholder.jsx";
 import Forecasts from "./pages/Forecasts.jsx";
+import Teams from "./pages/Teams.jsx";
 import XgCalculator from "./pages/XgCalculator.jsx";
 
 const PAGES = [
@@ -45,7 +46,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Navigate to="/forecasts" replace />} />
           <Route path="/forecasts" element={<Forecasts />} />
-          <Route path="/teams" element={<Placeholder title="Team ratings" />} />
+          <Route path="/teams" element={<Teams />} />
           <Route path="/accuracy" element={<Placeholder title="Accuracy" />} />
           <Route path="/xg" element={<XgCalculator />} />
           <Route path="*" element={<Placeholder title="Page not found" />} />

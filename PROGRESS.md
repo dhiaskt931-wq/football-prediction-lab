@@ -192,3 +192,5 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   with nav, schema check and notice footer; xG calculator page (clickable pitch, SHAP chart).
 - 2026-12-20: Web app, step 4: matchday forecasts page (chance bar, score grid, 3+ goals and
   both-teams-score chances, likely scores, why).
+- 2026-12-20: Web app, step 5: team ratings page (Elo and attack/defence over time per team,
+  all-teams table, points vs expected points table).
