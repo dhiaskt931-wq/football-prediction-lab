@@ -21,3 +21,6 @@ Thumbs.db
 
 # Pipeline logs and lock
 /logs/
+
+# Dashboard files: rebuilt after every matchday (the README stays)
+/exports/dashboard/*/

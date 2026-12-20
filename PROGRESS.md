@@ -1,6 +1,6 @@
 # Progress
 
-Status: **milestone 16 done. Next: milestone 17 (dashboard export)**
+Status: **milestone 17 done. Next: milestone 18 (top 5 leagues, later)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -67,7 +67,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 15. Accuracy tracker: `python -m src.pipeline.accuracy` -> `reports/accuracy/`
 - [x] 16. Automatic pipeline: `python -m src.pipeline.run` or `scripts\run_pipeline.ps1`; scheduling: `scripts\register_task.ps1` (run it yourself)
 - [x] 15b. Cause of the goals bias + precision-weighted xG calibration
-- [ ] 17. Export for my Football Analytics Dashboard
+- [x] 17. Dashboard export: `exports/dashboard/<league>/*.json`, contract in `exports/dashboard/README.md`
 - [ ] 18. Later: top 5 leagues
 
 ## Log
@@ -178,3 +178,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   keeps the factor known before its day, so the change shows up only slowly. Goals factor
   1.035 unchanged. Accuracy tracker now shows predicted/real per xG source part.
   New: MODEL_VERSION in config, part of the pipeline's change detection.
+- 2026-12-20: Milestone 17 done. JSON files for the dashboard (index, forecasts, teams,
+  accuracy), rebuilt by the pipeline as its last step. Every file has schema_version,
+  model_version and the "no betting advice" notice. xG calculator: exports/xg_model_a/.
+  The JSON files are gitignored (they change every matchday); the README is the contract.

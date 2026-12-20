@@ -4,7 +4,8 @@
     python -m src.pipeline.run --force    # rebuild everything, even without new results
 
 Steps: download new results (football-data, at most every 12 h) -> ratings ->
-pre-match predictions -> forecasts for the next matchday -> accuracy tracker.
+pre-match predictions -> forecasts for the next matchday -> accuracy tracker ->
+dashboard files.
 The slow steps (ratings, predictions) are skipped when no new results came in.
 Everything is written to logs/pipeline_<date>.log. Exit code 1 = something failed,
 so Windows Task Scheduler shows the run as failed.
@@ -28,7 +29,7 @@ from src.config import LEAGUES, MODEL_VERSION, PROCESSED_DIR, ROOT, XG_SOURCES
 from src.data.football_data import current_season
 from src.data.matches import load
 from src.data.xg_calibration import pick
-from src.pipeline import accuracy, build_matches, build_predictions, build_ratings, forecast
+from src.pipeline import accuracy, build_matches, build_predictions, build_ratings, export, forecast
 from src.pipeline.build_ratings import team_xg_for_ratings
 
 LOG_DIR = ROOT / "logs"
@@ -146,6 +147,7 @@ def run(force: bool = False) -> int:
                 log.warning(f"{league}: {warning}")
         step("forecast", forecast.main)
         step("accuracy", accuracy.main)
+        step("export", export.main)
         STATE.write_text(json.dumps({"fingerprints": prints, "last_success": date.today().isoformat()},
                                     indent=2), encoding="utf8")  # fmt: skip
         log.info("Pipeline finished")
