@@ -1,8 +1,8 @@
 # football-prediction-lab
 
-A learning project: train my own xG model, rate teams with it, predict
-Bundesliga matches, and test the predictions honestly against bookmaker odds.
-Paper betting only, no real money.
+A learning project: train my own xG model, rate teams with it, and forecast
+Bundesliga matches. It explains and forecasts football and gives NO betting
+advice. Bookmaker odds are used only as an accuracy benchmark.
 
 ## Setup (Windows PowerShell)
 

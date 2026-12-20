@@ -15,8 +15,8 @@ and statistics. I want to UNDERSTAND what I build, not just have it work.
    weighted more), so changes like a new coach show up quickly.
 4. Predict upcoming Bundesliga matches with a Poisson / Dixon-Coles model
    (home/draw/away, over/under 2.5, both teams to score).
-5. Compare with bookmaker odds, run an honest walk-forward backtest, and
-   log PAPER bets only. No real money, no real betting features.
+5. Check the forecasts honestly (walk-forward), with bookmaker odds as an
+   accuracy benchmark only. No betting advice, no betting features.
 6. Later: scale from the Bundesliga to the top 5 leagues.
 
 ## Data sources (cache everything locally, be gentle with requests)
@@ -31,19 +31,32 @@ and statistics. I want to UNDERSTAND what I build, not just have it work.
   (YYMM e.g. 2627 = 2026/27; E0, SP1, I1, F1 for the other top leagues).
   Results, match stats, odds from several bookmakers, closing odds ("C"
   columns) and Pinnacle closing odds. Use 2017/18 to now.
-- Later: API-Football (free, upcoming fixtures) and The Odds API (free,
-  current odds). Keys only in .env, never committed.
+- Later: API-Football (free: upcoming fixtures, injuries, lineups) and
+  maybe The Odds API (current odds, as a benchmark only). Keys only in .env,
+  never committed.
 
 ## Rules for the whole project
 - NO data leakage: every feature and prediction may only use information
   known BEFORE that match. Always use time-based / walk-forward
   evaluation, never random splits across time.
 - League-independent: the league list is a config value (start ["D1"]).
-- Paper betting only. No features for placing real bets.
+- Forecasts only, NO betting advice: no value bets, stakes, profit or ROI.
+  Odds are only an accuracy benchmark ("how close are we to the bookmakers?").
 - Clean structure: data/ (gitignored), src/ (data, features, models,
-  backtest, pipeline), notebooks/ for exploration, reports/ for charts and
+  pipeline), notebooks/ for exploration, reports/ for charts and
   results, tests/ for the important logic.
 - Python, pandas, numpy, scikit-learn, xgboost, shap, scipy, matplotlib.
+
+## Direction change (20.12.2026): a forecast tool, no betting
+This section wins over anything older in this file.
+- Milestone 11 showed the bookmakers are clearly sharper, so the project is
+  now a Bundesliga xG + match forecast tool. It explains and forecasts
+  football and gives NO betting advice.
+- Dropped: value rules, the profit/ROI backtest and the paper-betting log
+  (the old milestone 12 is only in git history, commit 328a64c).
+- Kept: xG model (Part A), match data pipeline, team ratings, Dixon-Coles,
+  walk-forward evaluation. Odds stay only as an accuracy benchmark.
+- The new Part B milestones are below (12-18).
 
 ## Plan change (17.12.2026): Understat is offline
 This section wins over anything older in this file.
@@ -55,7 +68,7 @@ This section wins over anything older in this file.
   Understat data. Otherwise Part B uses match xG directly.
 - Milestone 6 (drift check) needs Understat shots, so it waits for Model B.
 - Archive downloads: show me the findings first and wait for my OK.
-- Current season (needed at milestone 14): decide later. Understat if it is
+- Current season (needed at milestone 16): decide later. Understat if it is
   back, otherwise a paid API (e.g. Sportmonks).
 
 ### Part B must not depend on one xG source
@@ -69,13 +82,13 @@ is_home, goals, xg`
 - Adding a source = writing one loader. Nothing else changes.
 
 ### Odds and xG rules (decided at milestone 8)
-- CLV benchmark: Pinnacle closing odds where they exist, otherwise market
+- Bookmaker benchmark: Pinnacle closing odds where they exist, otherwise market
   average closing odds. Pinnacle stops on 14.01.2026 and is missing in 2026/27.
   Over/under closing odds only exist from 2019/20.
-- No odds for both teams to score: BTTS predictions are never backtested
-  against bookmakers.
+- No odds for both teams to score: BTTS forecasts are never compared
+  with bookmakers.
 - Ratings use `understat_archive` xG. football-data's own xG (2026/27) is in
-  the common table as `football_data` but NOT used until milestone 14, after
+  the common table as `football_data` but NOT used until milestone 16, after
   comparing it with the 35 archived Understat matches of 2026/27.
 - Matches are paired across sources by season + home team + away team, never
   by date alone (dates can differ by a day).
@@ -111,7 +124,7 @@ Fit the adjustment only on matches before the ones it is used for (no leakage).
 7. Explainability: SHAP charts + a reusable xg(shot) function. Export
    Model A for my dashboard's xG calculator (dashboard integration later).
 
-### PART B: Bundesliga prediction + paper-betting system
+### PART B: Bundesliga match forecasts
 8. Match data pipeline: football-data.co.uk results + odds (incl.
    closing and Pinnacle) + match xG from my Model B applied to Understat
    shots. Match team names across sources. Strict date ordering.
@@ -122,19 +135,25 @@ Fit the adjustment only on matches before the ones it is used for (no leakage).
 11. Model evaluation: walk-forward over past seasons. Compare my
     probabilities with bookmaker probabilities (margin removed): log
     loss, Brier, calibration.
-12. Value + backtest: expected value rule, flat stakes, best available
-    odds vs Pinnacle, ROI, closing line value (CLV), drawdown. Check for
-    leakage. Write an honest report in reports/.
-13. Experiment: coach changes. Collect Bundesliga coach-change dates and
-    test whether my ratings adapt faster than the odds (esp. over/under).
-14. Daily pipeline + paper betting: after every matchday, download new
-    data, update xG + ratings, predict the next round, compare with
-    current odds, and log virtual bets in a paper-bet log. Runnable with
-    one command and schedulable (Windows Task Scheduler).
-15. Dashboard export (later in my Football Analytics Dashboard): an API
-    or files with predictions, paper bets, ROI/CLV and model health.
-16. Scale to the top 5 leagues (E0, SP1, I1, F1) and compare results per
-    league.
+12. Sharper model (optional, keep only what beats the luck range):
+    fixture congestion / European midweek games, rest days, late-season
+    motivation (table position). Same walk-forward test as milestone 11.
+13. Matchday forecasts: for every upcoming Bundesliga match: expected
+    goals for both teams, home/draw/away %, most likely scorelines,
+    over/under 2.5 and both-teams-to-score %, plus a short plain-language
+    "why" (e.g. "Leverkusen's attack rating is 2nd in the league").
+14. Team insights: ratings over time, goals vs xG ("lucky / unlucky"
+    table), form trends, and the coach-change analysis.
+15. Accuracy tracker: after each matchday, compare my forecasts with the
+    results (log loss, calibration) and with the bookmakers as a
+    benchmark. Show it honestly, good weeks and bad weeks.
+16. Automatic pipeline: after each matchday, download new results and
+    xG (football-data xG for 2026/27 after the calibration check vs the
+    archived Understat matches), update ratings, create the next
+    forecasts. One command, schedulable with Windows Task Scheduler.
+17. Export for my Football Analytics Dashboard: an API or JSON files for
+    new pages (xG calculator, matchday forecasts, team ratings, accuracy).
+18. Later: scale to the top 5 leagues (E0, SP1, I1, F1).
 
 ## How to work with me
 - One milestone at a time. Each ends with something I can see (a chart,

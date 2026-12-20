@@ -1,13 +1,13 @@
 # Progress
 
-Status: **milestone 12 done. Next: milestone 13 (coach changes)**
+Status: **direction change 20.12.2026: forecast tool, no betting. Next: milestone 12 (sharper model)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
 ## Waiting for
 - **Understat: offline since 2 November 2026**, first noticed on 17.12.2026.
   Check it again at the start of each session.
-  Last check: 17.12.2026 21:41, still down.
+  Last check: 20.12.2026 14:54, still down.
 - Decision: build Model B from the archived shots?
 
 ## Archived Understat data for the Bundesliga (downloaded and checked 17.12.2026)
@@ -24,17 +24,17 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - Own goals are listed as shots of the player's own team (`OwnGoal`).
 
 ## Known limits for Part B
-- **No BTTS odds** at football-data.co.uk: BTTS predictions can't be
-  backtested against bookmakers.
-- Pinnacle closing odds end on 14.01.2026, none in 2026/27. Where missing, CLV
-  uses market average closing odds.
+- **No BTTS odds** at football-data.co.uk: BTTS forecasts can't be
+  compared with bookmakers.
+- Pinnacle closing odds end on 14.01.2026, none in 2026/27. Where missing, the
+  benchmark uses market average closing odds.
 - Closing odds (market average, over/under) only from 2019/20. 2017/18 and
   2018/19 only have Pinnacle closing odds for 1X2.
 - football-data's xG (2026/27) has an unknown origin. Compare it with the 35
-  archived Understat matches of 2026/27 at milestone 14, then decide.
+  archived Understat matches of 2026/27 at milestone 16, then decide.
 
 ## Open idea (needs API-Football)
-- Injuries, suspensions and confirmed lineups. Test them the same way as 11b.
+- Injuries, suspensions and confirmed lineups. Test them the same way as milestone 12.
 
 ## Part A: my xG model
 - [ ] 1. Setup + shot data
@@ -47,17 +47,18 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [ ] 4. Model B (Understat, simpler): OPTIONAL, archived shots are there
 - [ ] 6. Drift check: waits for Model B
 
-## Part B: Bundesliga prediction + paper betting
+## Part B: Bundesliga match forecasts (no betting advice)
 - [x] 8. Match data pipeline: 2,871 matches (2017/18 to 13.12.2026), `python -m src.pipeline.build_matches`
 - [x] 9. Team ratings: Elo (k 20, home bonus 90) + xG attack/defence (half-life 120 days, strength 1), `python -m src.pipeline.build_ratings`
 - [x] 10. Match model: Poisson + Dixon-Coles (factor 1.035, rho -0.141), `python -m src.pipeline.build_predictions`
 - [x] 11. Model evaluation: walk-forward on 2021/22-2025/26, bookmakers clearly better
-- [x] 11b. Extra features (congestion, motivation): tested walk-forward, neither kept
-- [x] 12. Value + backtest: no edge shown (see reports/12_backtest_report.md)
-- [ ] 13. Experiment: coach changes
-- [ ] 14. Daily pipeline + paper betting
-- [ ] 15. Dashboard export
-- [ ] 16. Top 5 leagues
+- [ ] 12. Sharper model (optional). First try done as "11b": congestion and motivation, neither kept
+- [ ] 13. Matchday forecasts (expected goals, 1X2, scorelines, O/U, BTTS, plain-language "why")
+- [ ] 14. Team insights (ratings over time, goals vs xG, form, coach changes)
+- [ ] 15. Accuracy tracker (log loss, calibration, bookmakers as benchmark)
+- [ ] 16. Automatic pipeline (one command, Task Scheduler)
+- [ ] 17. Export for my Football Analytics Dashboard
+- [ ] 18. Later: top 5 leagues
 
 ## Log
 - 2026-12-17: project set up.
@@ -115,3 +116,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   1X2: 1,137 bets, ROI +0.6% (range -10.4% to +11.4%), CLV +1.3%, falling every season.
   O/U: 892 bets, ROI -5.0% (range -12.1% to +2.0%), CLV -1.1%. Against Pinnacle pre-closing
   odds CLV is -2%: "best odds" contain stale prices. Cheat-model check: +199% ROI (counting works).
+- 2026-12-20: Direction change: the project is a forecast tool and gives no betting advice.
+  The value/ROI backtest (old milestone 12, commit 328a64c) was removed. Its finding that
+  led here: no edge over the bookmakers. Odds stay only as an accuracy benchmark.
+  New milestones 12-18 in CLAUDE.md.
