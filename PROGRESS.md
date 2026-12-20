@@ -185,3 +185,6 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - 2026-12-20: Web app, step 1: export schema 2 (team slug, Elo over time, score grid 0-5,
   graded matches), xg() also returns the SHAP start value. The dashboard JSON files are now
   committed (the web app's API reads only committed files).
+- 2026-12-20: Web app, step 2: FastAPI in api/ (health, forecasts, teams, team ratings,
+  luck, accuracy, xG options, POST xG with SHAP breakdown). Reads only exports/; tests prove
+  it works with nothing but a copy of exports/ (116 tests).
