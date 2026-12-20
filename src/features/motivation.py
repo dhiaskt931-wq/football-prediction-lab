@@ -46,9 +46,32 @@ def something_to_play_for(table: pd.DataFrame, team: str) -> bool:
     return False
 
 
+def distance_to_race(table: pd.DataFrame, team: str) -> float:
+    """Points to the nearest table line, per game left, from 0 to 1.
+
+    0 = level with a line (a close race), 1 = 3+ points per game left away
+    from every line (nothing is close). For a line above us the gap is the
+    points we are behind, for a line below us the points we are ahead.
+    """
+    me = table.loc[team]
+    left = max(GAMES_PER_SEASON - me["played"], 1)
+    gaps = []
+    for line in LINES:
+        if me["position"] > line:
+            gaps.append(table.loc[table["position"] == line, "points"].iloc[0] - me["points"])
+        else:
+            below = table.loc[table["position"] == line + 1, "points"]
+            if len(below):
+                gaps.append(me["points"] - below.iloc[0])
+    return float(min(min(gaps) / left / 3, 1.0))
+
+
 def add_motivation(matches: pd.DataFrame, last_games: int = 8) -> pd.DataFrame:
-    """Per side: 1 if in the last `last_games` games nothing is left to play for."""
-    out = {"home_nothing_left": [], "away_nothing_left": []}
+    """Per side, in the last `last_games` games (0 before that):
+    nothing_left = 1 if nothing is left to play for,
+    race_distance = distance_to_race(), a number from 0 to 1.
+    """
+    out = {f"{side}_{name}": [] for name in ["nothing_left", "race_distance"] for side in ["home", "away"]}
     for season, this in matches.groupby("season", sort=False):
         for day, games in this.groupby("match_date", sort=True):
             table = table_before(this, day)
@@ -57,5 +80,6 @@ def add_motivation(matches: pd.DataFrame, last_games: int = 8) -> pd.DataFrame:
                     team = m[f"{side}_team"]
                     late = GAMES_PER_SEASON - table.loc[team, "played"] <= last_games
                     out[f"{side}_nothing_left"].append(late and not something_to_play_for(table, team))
+                    out[f"{side}_race_distance"].append(distance_to_race(table, team) if late else 0.0)
     order = matches.sort_values(["season", "match_date"]).index
     return matches.assign(**{k: pd.Series(v, index=order) for k, v in out.items()})

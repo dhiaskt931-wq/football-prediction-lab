@@ -14,6 +14,7 @@ from src.config import RAW_DIR
 
 FOLDER = RAW_DIR / "openfootball"
 COMPLETE_SEASONS = [2020, 2021, 2022, 2023, 2024]
+EUROPE = ["cl", "el", "conf"]
 
 # openfootball name -> our name. Longest names first, so "1. FC Union Berlin"
 # is found before "Union Berlin".
@@ -72,7 +73,9 @@ def load_other_matches() -> pd.DataFrame:
 
 
 def add_congestion(matches: pd.DataFrame, other: pd.DataFrame) -> pd.DataFrame:
-    """Per side: rest days, and a cup/European match in the 4 days before/after.
+    """Per side: rest days, and a match in the 4 days before/after.
+
+    "cup" = European or DFB-Pokal match, "europe" and "pokal" = only those.
 
     Fixture dates are published weeks ahead, so they are known before kick-off.
     """
@@ -82,17 +85,20 @@ def add_congestion(matches: pd.DataFrame, other: pd.DataFrame) -> pd.DataFrame:
     ]).assign(competition="league")  # fmt: skip
     every = pd.concat([league, other]).sort_values("date")
     by_team = {t: g for t, g in every.groupby("team")}
+    window = pd.Timedelta(days=4)
+    groups = {"cup": EUROPE + ["pokal"], "europe": EUROPE, "pokal": ["pokal"]}
     out = {}
     for side in ["home", "away"]:
-        rest, before, after = [], [], []
+        columns = {f"{side}_rest_days": []}
+        for name in groups:
+            columns[f"{side}_{name}_before"], columns[f"{side}_{name}_after"] = [], []
         for day, team in zip(matches["match_date"], matches[f"{side}_team"]):
             games = by_team[team]
             earlier = games.loc[games["date"] < day, "date"]
-            rest.append(min((day - earlier.max()).days, 14) if len(earlier) else 14)
-            cups = games[games["competition"] != "league"]["date"]
-            before.append(((cups < day) & (cups >= day - pd.Timedelta(days=4))).any())
-            after.append(((cups > day) & (cups <= day + pd.Timedelta(days=4))).any())
-        out[f"{side}_rest_days"] = rest
-        out[f"{side}_cup_before"] = before
-        out[f"{side}_cup_after"] = after
+            columns[f"{side}_rest_days"].append(min((day - earlier.max()).days, 14) if len(earlier) else 14)
+            for name, competitions in groups.items():
+                dates = games.loc[games["competition"].isin(competitions), "date"]
+                columns[f"{side}_{name}_before"].append(((dates < day) & (dates >= day - window)).any())
+                columns[f"{side}_{name}_after"].append(((dates > day) & (dates <= day + window)).any())
+        out |= columns
     return matches.assign(**out)

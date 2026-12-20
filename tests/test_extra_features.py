@@ -3,7 +3,7 @@ import pandas as pd
 import pytest
 
 from src.features.congestion import add_congestion, parse
-from src.features.motivation import something_to_play_for, table_before
+from src.features.motivation import distance_to_race, something_to_play_for, table_before
 from src.models.adjustments import adjusted_rates, fit_weights, stack
 
 EUROPE = """= UEFA Champions League 2023/24
@@ -81,3 +81,21 @@ def test_weights_find_a_real_effect():
     assert np.exp(w[2]) == pytest.approx(1.0, abs=0.04)
     rates = adjusted_rates(s, ["own_tired", "opp_tired"], w)
     assert list(rates.columns) == ["away", "home"] and len(rates) == n
+
+
+def test_europe_and_pokal_flags_are_separate():
+    matches = pd.DataFrame({"match_date": pd.to_datetime(["2023-08-15", "2023-09-16"]),
+                            "home_team": ["Dortmund", "Dortmund"], "away_team": ["Mainz", "Mainz"]})  # fmt: skip
+    other = pd.concat([pd.DataFrame(parse(EUROPE, 2023, "cl")), pd.DataFrame(parse(POKAL, 2023, "pokal"))])
+    out = add_congestion(matches, other)
+    assert list(out["home_pokal_before"]) == [True, False]  # Pokal on 12 Aug
+    assert list(out["home_europe_after"]) == [False, True]  # PSG on 19 Sep
+    assert list(out["home_cup_before"]) == [True, False]
+
+
+def test_distance_to_race():
+    points = {f"T{i}": 80 - 4 * i for i in range(18)}  # 4 points between places
+    table = season(points, played=32)  # 2 games left
+    # T9 (10th, 44 points): 16 behind 6th place (60), 24 ahead of 16th (20)
+    assert distance_to_race(table, "T9") == 1.0  # 16 / 2 games / 3 > 1, capped
+    assert distance_to_race(table, "T5") == pytest.approx(4 / 2 / 3)  # 4 ahead of 7th

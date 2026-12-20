@@ -1,6 +1,6 @@
 # Progress
 
-Status: **direction change 20.12.2026: forecast tool, no betting. Next: milestone 12 (sharper model)**
+Status: **milestone 12 done (nothing kept). Next: milestone 13 (matchday forecasts)**
 
 - [x] Project setup (folders, venv, git, CLAUDE.md)
 
@@ -34,7 +34,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   archived Understat matches of 2026/27 at milestone 16, then decide.
 
 ## Open idea (needs API-Football)
-- Injuries, suspensions and confirmed lineups. Test them the same way as milestone 12.
+- Injuries, suspensions and confirmed lineups. Test them the same way as milestone 12 (`notebooks/12_sharper_model.ipynb`).
 
 ## Part A: my xG model
 - [ ] 1. Setup + shot data
@@ -52,7 +52,7 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
 - [x] 9. Team ratings: Elo (k 20, home bonus 90) + xG attack/defence (half-life 120 days, strength 1), `python -m src.pipeline.build_ratings`
 - [x] 10. Match model: Poisson + Dixon-Coles (factor 1.035, rho -0.141), `python -m src.pipeline.build_predictions`
 - [x] 11. Model evaluation: walk-forward on 2021/22-2025/26, bookmakers clearly better
-- [ ] 12. Sharper model (optional). First try done as "11b": congestion and motivation, neither kept
+- [x] 12. Sharper model: 5 variants tested walk-forward, none kept (`reports/12_feature_tests.png`)
 - [ ] 13. Matchday forecasts (expected goals, 1X2, scorelines, O/U, BTTS, plain-language "why")
 - [ ] 14. Team insights (ratings over time, goals vs xG, form, coach changes)
 - [ ] 15. Accuracy tracker (log loss, calibration, bookmakers as benchmark)
@@ -120,3 +120,9 @@ In `data/raw/understat_archive/` (gitignored, private use only, don't republish)
   The value/ROI backtest (old milestone 12, commit 328a64c) was removed. Its finding that
   led here: no edge over the bookmakers. Odds stay only as an accuracy benchmark.
   New milestones 12-18 in CLAUDE.md.
+- 2026-12-20: Milestone 12 done. 5 variants fixed before looking, each judged once
+  (1X2, over/under, BTTS). None beats the luck range, so the model stays as it is.
+  Europe and Pokal separately is clearly WORSE for over/under (-0.0058, range -0.0104 to
+  -0.0016): 10 weights from few cases (about 30 Pokal games a season) learn noise.
+  Best hint: "nothing left to play for" -> more goals (over/under +0.0018, BTTS +0.0014,
+  both could be luck). The 11b notebook was merged into notebooks/12_sharper_model.ipynb.
