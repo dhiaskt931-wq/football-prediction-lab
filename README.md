@@ -1,5 +1,11 @@
 # football-prediction-lab
 
+**Live app: [football-prediction-lab-46sg.vercel.app](https://football-prediction-lab-46sg.vercel.app)**
+· API docs: [football-prediction-lab-cych.onrender.com/docs](https://football-prediction-lab-cych.onrender.com/docs)
+
+*Free hosting: if nobody visited for a while, the first page load takes up to a minute
+while the server wakes up.*
+
 A Bundesliga xG and match forecast tool, built as a learning project in machine
 learning and statistics. It trains its own xG model, rates teams by the chances they
 create and allow, forecasts every match of the next matchday, and checks those
