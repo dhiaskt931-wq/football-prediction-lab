@@ -1,6 +1,6 @@
 """Use a new xG source next to an old one, without making the ratings jump.
 
-The plan from CLAUDE.md: compare both sources on matches they both have,
+The plan: compare both sources on matches they both have,
 then scale the new source so its average level matches the old one.
 The factor is learned only on the shared matches and only used for LATER
 matches, so nothing from the future leaks in.

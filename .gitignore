@@ -26,3 +26,6 @@ Thumbs.db
 .env.*
 !.env.example
 *.log
+
+# Private working notes for Claude Code (kept locally, not published)
+CLAUDE.md

@@ -135,5 +135,4 @@ Hosting: API on Render, web app on Vercel, see [DEPLOY.md](DEPLOY.md).
 - [openfootball](https://github.com/openfootball) (CC0): the Bundesliga schedule.
 - Wikipedia (CC BY-SA 4.0): coach changes.
 
-The working rules and plan are in [CLAUDE.md](CLAUDE.md), progress and results in
-[PROGRESS.md](PROGRESS.md).
+Progress and results per milestone are in [PROGRESS.md](PROGRESS.md).

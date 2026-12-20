@@ -80,7 +80,7 @@ This season (2026/27, 117 matches graded, all reconstructed walk-forward)
 - Pinnacle closing odds end on 14.01.2026; 2026/27 uses market average closing odds.
   Closing odds (market average, over/under) only from 2019/20.
 - football-data's xG (2026/27) has an unknown origin: correlation 0.92 with Understat on
-  35 shared matches, 9% lower, used scaled (see "xG sources" in CLAUDE.md).
+  35 shared matches, 9% lower, used scaled (see `src/data/xg_calibration.py`).
 - The model expected too many goals since 2023/24 (1.05, 1.08, 1.04, 1.09 in 2026/27).
 - The schedule (openfootball) only has planned dates for unplayed matchdays.
 - Archived Understat data (`data/raw/understat_archive/`, gitignored, private use only):
