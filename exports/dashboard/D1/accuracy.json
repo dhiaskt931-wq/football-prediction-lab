@@ -86,7 +86,7 @@
     }
   },
   "data_until": "2026-12-13",
-  "generated_on": "2026-12-20",
+  "generated_on": "2026-12-21",
   "explain": {
     "log_loss": "lower is better",
     "model_better_by": "rival's log loss minus mine: above 0 = my model was better; only clear if low and high are on the same side of 0",
