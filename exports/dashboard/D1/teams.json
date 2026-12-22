@@ -4,8 +4,8 @@
   "notice": "Forecasts and analysis only. This is a learning project and gives no betting advice. Bookmaker odds are used only as an accuracy benchmark.",
   "league": "D1",
   "season": "2026/27",
-  "data_until": "2026-12-13",
-  "generated_on": "2026-12-21",
+  "data_until": "2026-12-20",
+  "generated_on": "2026-12-22",
   "explain": {
     "elo": "Elo from results only (start 1500); a win against a strong team gains more",
     "attack_pct": "% more xG created than the league average (negative = less)",
@@ -18,28 +18,28 @@
       "team": "Augsburg",
       "slug": "augsburg",
       "rating": {
-        "elo": 1518.0796,
+        "elo": 1522.6505,
         "elo_rank": 9,
-        "attack_pct": 12.3785,
-        "defence_pct": -4.7109,
-        "attack_rank": 5,
-        "defence_rank": 12
+        "attack_pct": 12.042,
+        "defence_pct": -3.7726,
+        "attack_rank": 6,
+        "defence_rank": 11
       },
       "season": {
-        "matches": 13,
-        "points": 18,
-        "xpoints": 18.8031,
-        "goals": 31,
-        "xg": 30.6879,
-        "conceded": 25,
-        "xg_against": 28.378,
-        "points_minus_xpoints": -0.8031,
-        "table_rank": 9,
+        "matches": 14,
+        "points": 21,
+        "xpoints": 20.9562,
+        "goals": 34,
+        "xg": 33.2665,
+        "conceded": 27,
+        "xg_against": 29.6295,
+        "points_minus_xpoints": 0.0438,
+        "table_rank": 6,
         "xg_table_rank": 9
       },
       "form": {
-        "season_xg_diff": 0.1777,
-        "last_5_xg_diff": 0.8483
+        "season_xg_diff": 0.2598,
+        "last_5_xg_diff": 1.1573
       },
       "history": [
         {
@@ -143,6 +143,12 @@
           "elo": 1518.0796,
           "attack_pct": 12.3785,
           "defence_pct": -4.7109
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1522.6505,
+          "attack_pct": 12.042,
+          "defence_pct": -3.7726
         }
       ]
     },
@@ -150,28 +156,28 @@
       "team": "Bayern Munich",
       "slug": "bayern-munich",
       "rating": {
-        "elo": 1835.7684,
+        "elo": 1837.7883,
         "elo_rank": 1,
-        "attack_pct": 55.0206,
-        "defence_pct": 15.1351,
+        "attack_pct": 52.9214,
+        "defence_pct": 15.429,
         "attack_rank": 1,
-        "defence_rank": 3
+        "defence_rank": 2
       },
       "season": {
-        "matches": 13,
-        "points": 26,
-        "xpoints": 27.5512,
-        "goals": 32,
-        "xg": 39.6653,
+        "matches": 14,
+        "points": 29,
+        "xpoints": 29.7329,
+        "goals": 34,
+        "xg": 42.0619,
         "conceded": 13,
-        "xg_against": 19.0273,
-        "points_minus_xpoints": -1.5512,
+        "xg_against": 20.096,
+        "points_minus_xpoints": -0.7329,
         "table_rank": 4,
         "xg_table_rank": 1
       },
       "form": {
-        "season_xg_diff": 1.5875,
-        "last_5_xg_diff": -0.3047
+        "season_xg_diff": 1.569,
+        "last_5_xg_diff": -0.5239
       },
       "history": [
         {
@@ -275,6 +281,12 @@
           "elo": 1835.7684,
           "attack_pct": 55.0206,
           "defence_pct": 15.1351
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1837.7883,
+          "attack_pct": 52.9214,
+          "defence_pct": 15.429
         }
       ]
     },
@@ -282,28 +294,28 @@
       "team": "Dortmund",
       "slug": "dortmund",
       "rating": {
-        "elo": 1735.3932,
+        "elo": 1718.6276,
         "elo_rank": 2,
-        "attack_pct": -2.4939,
-        "defence_pct": 18.7729,
+        "attack_pct": -4.8837,
+        "defence_pct": 11.2898,
         "attack_rank": 11,
-        "defence_rank": 2
+        "defence_rank": 4
       },
       "season": {
-        "matches": 13,
+        "matches": 14,
         "points": 30,
-        "xpoints": 21.0156,
+        "xpoints": 21.0818,
         "goals": 23,
-        "xg": 23.1209,
-        "conceded": 11,
-        "xg_against": 20.3783,
-        "points_minus_xpoints": 8.9844,
-        "table_rank": 1,
-        "xg_table_rank": 5
+        "xg": 23.779,
+        "conceded": 13,
+        "xg_against": 25.2982,
+        "points_minus_xpoints": 8.9182,
+        "table_rank": 2,
+        "xg_table_rank": 7
       },
       "form": {
-        "season_xg_diff": 0.211,
-        "last_5_xg_diff": 0.012
+        "season_xg_diff": -0.1085,
+        "last_5_xg_diff": -0.9167
       },
       "history": [
         {
@@ -407,6 +419,12 @@
           "elo": 1735.3932,
           "attack_pct": -2.4939,
           "defence_pct": 18.7729
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1718.6276,
+          "attack_pct": -4.8837,
+          "defence_pct": 11.2898
         }
       ]
     },
@@ -414,28 +432,28 @@
       "team": "Ein Frankfurt",
       "slug": "ein-frankfurt",
       "rating": {
-        "elo": 1540.9454,
-        "elo_rank": 7,
-        "attack_pct": -1.2671,
-        "defence_pct": -0.2953,
+        "elo": 1533.7286,
+        "elo_rank": 8,
+        "attack_pct": -0.9805,
+        "defence_pct": 2.2979,
         "attack_rank": 10,
         "defence_rank": 9
       },
       "season": {
-        "matches": 13,
+        "matches": 14,
         "points": 20,
-        "xpoints": 18.6026,
-        "goals": 22,
-        "xg": 26.0428,
-        "conceded": 25,
-        "xg_against": 26.4831,
-        "points_minus_xpoints": 1.3974,
-        "table_rank": 6,
+        "xpoints": 19.731,
+        "goals": 23,
+        "xg": 27.5317,
+        "conceded": 29,
+        "xg_against": 28.3928,
+        "points_minus_xpoints": 0.269,
+        "table_rank": 7,
         "xg_table_rank": 10
       },
       "form": {
-        "season_xg_diff": -0.0339,
-        "last_5_xg_diff": 0.2078
+        "season_xg_diff": -0.0615,
+        "last_5_xg_diff": 0.2285
       },
       "history": [
         {
@@ -539,6 +557,12 @@
           "elo": 1540.9454,
           "attack_pct": -1.2671,
           "defence_pct": -0.2953
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1533.7286,
+          "attack_pct": -0.9805,
+          "defence_pct": 2.2979
         }
       ]
     },
@@ -546,28 +570,28 @@
       "team": "Elversberg",
       "slug": "elversberg",
       "rating": {
-        "elo": 1450.4217,
+        "elo": 1447.1095,
         "elo_rank": 12,
-        "attack_pct": 5.5711,
-        "defence_pct": -16.633,
+        "attack_pct": 8.197,
+        "defence_pct": -12.5854,
         "attack_rank": 7,
-        "defence_rank": 16
+        "defence_rank": 15
       },
       "season": {
-        "matches": 13,
-        "points": 19,
-        "xpoints": 15.1105,
-        "goals": 26,
-        "xg": 24.9356,
-        "conceded": 27,
-        "xg_against": 29.9957,
-        "points_minus_xpoints": 3.8895,
+        "matches": 14,
+        "points": 20,
+        "xpoints": 17.7496,
+        "goals": 27,
+        "xg": 27.8271,
+        "conceded": 28,
+        "xg_against": 30.5675,
+        "points_minus_xpoints": 2.2504,
         "table_rank": 7,
-        "xg_table_rank": 13
+        "xg_table_rank": 12
       },
       "form": {
-        "season_xg_diff": -0.3892,
-        "last_5_xg_diff": 0.4343
+        "season_xg_diff": -0.1957,
+        "last_5_xg_diff": 0.9747
       },
       "history": [
         {
@@ -671,6 +695,12 @@
           "elo": 1450.4217,
           "attack_pct": 5.5711,
           "defence_pct": -16.633
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1447.1095,
+          "attack_pct": 8.197,
+          "defence_pct": -12.5854
         }
       ]
     },
@@ -678,28 +708,28 @@
       "team": "FC Koln",
       "slug": "fc-koln",
       "rating": {
-        "elo": 1430.7027,
+        "elo": 1434.8585,
         "elo_rank": 13,
-        "attack_pct": 2.2651,
-        "defence_pct": 7.267,
+        "attack_pct": 0.5103,
+        "defence_pct": 7.8317,
         "attack_rank": 9,
         "defence_rank": 6
       },
       "season": {
-        "matches": 13,
-        "points": 16,
-        "xpoints": 20.2249,
-        "goals": 20,
-        "xg": 27.0645,
-        "conceded": 18,
-        "xg_against": 23.2142,
-        "points_minus_xpoints": -4.2249,
+        "matches": 14,
+        "points": 17,
+        "xpoints": 21.0352,
+        "goals": 22,
+        "xg": 28.0031,
+        "conceded": 20,
+        "xg_against": 25.016,
+        "points_minus_xpoints": -4.0352,
         "table_rank": 11,
-        "xg_table_rank": 7
+        "xg_table_rank": 8
       },
       "form": {
-        "season_xg_diff": 0.2962,
-        "last_5_xg_diff": 0.6616
+        "season_xg_diff": 0.2134,
+        "last_5_xg_diff": 0.5458
       },
       "history": [
         {
@@ -803,6 +833,12 @@
           "elo": 1430.7027,
           "attack_pct": 2.2651,
           "defence_pct": 7.267
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1434.8585,
+          "attack_pct": 0.5103,
+          "defence_pct": 7.8317
         }
       ]
     },
@@ -810,28 +846,28 @@
       "team": "Freiburg",
       "slug": "freiburg",
       "rating": {
-        "elo": 1591.3517,
-        "elo_rank": 6,
-        "attack_pct": -11.0691,
-        "defence_pct": 24.6291,
+        "elo": 1599.0548,
+        "elo_rank": 5,
+        "attack_pct": -9.1898,
+        "defence_pct": 24.4351,
         "attack_rank": 12,
         "defence_rank": 1
       },
       "season": {
-        "matches": 13,
-        "points": 27,
-        "xpoints": 22.5775,
-        "goals": 28,
-        "xg": 23.7417,
-        "conceded": 14,
-        "xg_against": 16.6989,
-        "points_minus_xpoints": 4.4225,
-        "table_rank": 3,
+        "matches": 14,
+        "points": 30,
+        "xpoints": 24.4857,
+        "goals": 30,
+        "xg": 26.2125,
+        "conceded": 15,
+        "xg_against": 18.2742,
+        "points_minus_xpoints": 5.5143,
+        "table_rank": 2,
         "xg_table_rank": 4
       },
       "form": {
-        "season_xg_diff": 0.5418,
-        "last_5_xg_diff": 0.8151
+        "season_xg_diff": 0.567,
+        "last_5_xg_diff": 0.5072
       },
       "history": [
         {
@@ -935,6 +971,12 @@
           "elo": 1591.3517,
           "attack_pct": -11.0691,
           "defence_pct": 24.6291
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1599.0548,
+          "attack_pct": -9.1898,
+          "defence_pct": 24.4351
         }
       ]
     },
@@ -942,28 +984,28 @@
       "team": "Hamburg",
       "slug": "hamburg",
       "rating": {
-        "elo": 1420.8323,
+        "elo": 1424.1446,
         "elo_rank": 14,
-        "attack_pct": -23.0476,
-        "defence_pct": -3.2598,
+        "attack_pct": -25.6245,
+        "defence_pct": -5.1436,
         "attack_rank": 17,
-        "defence_rank": 11
+        "defence_rank": 12
       },
       "season": {
-        "matches": 13,
-        "points": 16,
-        "xpoints": 14.1272,
-        "goals": 13,
-        "xg": 18.383,
-        "conceded": 28,
-        "xg_against": 25.3352,
-        "points_minus_xpoints": 1.8728,
+        "matches": 14,
+        "points": 17,
+        "xpoints": 14.3792,
+        "goals": 14,
+        "xg": 18.9548,
+        "conceded": 29,
+        "xg_against": 28.2266,
+        "points_minus_xpoints": 2.6208,
         "table_rank": 11,
-        "xg_table_rank": 14
+        "xg_table_rank": 15
       },
       "form": {
-        "season_xg_diff": -0.5348,
-        "last_5_xg_diff": 0.1523
+        "season_xg_diff": -0.6623,
+        "last_5_xg_diff": -0.3225
       },
       "history": [
         {
@@ -1067,6 +1109,12 @@
           "elo": 1420.8323,
           "attack_pct": -23.0476,
           "defence_pct": -3.2598
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1424.1446,
+          "attack_pct": -25.6245,
+          "defence_pct": -5.1436
         }
       ]
     },
@@ -1074,28 +1122,28 @@
       "team": "Hoffenheim",
       "slug": "hoffenheim",
       "rating": {
-        "elo": 1531.7026,
-        "elo_rank": 8,
-        "attack_pct": 11.3168,
-        "defence_pct": 8.6308,
-        "attack_rank": 6,
+        "elo": 1547.7479,
+        "elo_rank": 7,
+        "attack_pct": 12.4921,
+        "defence_pct": 9.0207,
+        "attack_rank": 5,
         "defence_rank": 5
       },
       "season": {
-        "matches": 13,
-        "points": 16,
-        "xpoints": 20.6533,
-        "goals": 20,
-        "xg": 28.5717,
-        "conceded": 24,
-        "xg_against": 22.6389,
-        "points_minus_xpoints": -4.6533,
-        "table_rank": 11,
-        "xg_table_rank": 6
+        "matches": 14,
+        "points": 19,
+        "xpoints": 22.971,
+        "goals": 25,
+        "xg": 31.1936,
+        "conceded": 25,
+        "xg_against": 23.6423,
+        "points_minus_xpoints": -3.971,
+        "table_rank": 9,
+        "xg_table_rank": 5
       },
       "form": {
-        "season_xg_diff": 0.4564,
-        "last_5_xg_diff": 0.2018
+        "season_xg_diff": 0.5394,
+        "last_5_xg_diff": 0.6784
       },
       "history": [
         {
@@ -1199,6 +1247,12 @@
           "elo": 1531.7026,
           "attack_pct": 11.3168,
           "defence_pct": 8.6308
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1547.7479,
+          "attack_pct": 12.4921,
+          "defence_pct": 9.0207
         }
       ]
     },
@@ -1206,28 +1260,28 @@
       "team": "Leverkusen",
       "slug": "leverkusen",
       "rating": {
-        "elo": 1685.1208,
+        "elo": 1692.3375,
         "elo_rank": 3,
-        "attack_pct": 34.081,
-        "defence_pct": 14.9615,
+        "attack_pct": 31.8287,
+        "defence_pct": 14.8781,
         "attack_rank": 3,
-        "defence_rank": 4
+        "defence_rank": 3
       },
       "season": {
-        "matches": 13,
-        "points": 28,
-        "xpoints": 24.9151,
-        "goals": 32,
-        "xg": 34.1753,
-        "conceded": 19,
-        "xg_against": 20.1651,
-        "points_minus_xpoints": 3.0849,
-        "table_rank": 2,
+        "matches": 14,
+        "points": 31,
+        "xpoints": 26.565,
+        "goals": 36,
+        "xg": 36.085,
+        "conceded": 20,
+        "xg_against": 21.654,
+        "points_minus_xpoints": 4.435,
+        "table_rank": 1,
         "xg_table_rank": 2
       },
       "form": {
-        "season_xg_diff": 1.0777,
-        "last_5_xg_diff": 2.3762
+        "season_xg_diff": 1.0308,
+        "last_5_xg_diff": 2.4035
       },
       "history": [
         {
@@ -1331,6 +1385,12 @@
           "elo": 1685.1208,
           "attack_pct": 34.081,
           "defence_pct": 14.9615
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1692.3375,
+          "attack_pct": 31.8287,
+          "defence_pct": 14.8781
         }
       ]
     },
@@ -1338,28 +1398,28 @@
       "team": "M'gladbach",
       "slug": "mgladbach",
       "rating": {
-        "elo": 1414.9804,
+        "elo": 1406.7779,
         "elo_rank": 15,
-        "attack_pct": -13.987,
-        "defence_pct": -11.1856,
-        "attack_rank": 14,
-        "defence_rank": 14
+        "attack_pct": -11.4538,
+        "defence_pct": -10.5041,
+        "attack_rank": 13,
+        "defence_rank": 13
       },
       "season": {
-        "matches": 13,
+        "matches": 14,
         "points": 6,
-        "xpoints": 13.3905,
-        "goals": 18,
-        "xg": 21.7574,
-        "conceded": 34,
-        "xg_against": 31.7732,
-        "points_minus_xpoints": -7.3905,
+        "xpoints": 15.4325,
+        "goals": 19,
+        "xg": 24.4116,
+        "conceded": 36,
+        "xg_against": 33.273,
+        "points_minus_xpoints": -9.4325,
         "table_rank": 18,
-        "xg_table_rank": 16
+        "xg_table_rank": 14
       },
       "form": {
-        "season_xg_diff": -0.7705,
-        "last_5_xg_diff": -0.994
+        "season_xg_diff": -0.633,
+        "last_5_xg_diff": -0.7522
       },
       "history": [
         {
@@ -1463,6 +1523,12 @@
           "elo": 1414.9804,
           "attack_pct": -13.987,
           "defence_pct": -11.1856
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1406.7779,
+          "attack_pct": -11.4538,
+          "defence_pct": -10.5041
         }
       ]
     },
@@ -1470,28 +1536,28 @@
       "team": "Mainz",
       "slug": "mainz",
       "rating": {
-        "elo": 1494.3838,
+        "elo": 1490.228,
         "elo_rank": 10,
-        "attack_pct": 3.3928,
-        "defence_pct": 1.4608,
+        "attack_pct": 3.3656,
+        "defence_pct": 3.9506,
         "attack_rank": 8,
         "defence_rank": 8
       },
       "season": {
-        "matches": 13,
-        "points": 16,
-        "xpoints": 20.0885,
-        "goals": 25,
-        "xg": 25.9743,
-        "conceded": 28,
-        "xg_against": 24.0252,
-        "points_minus_xpoints": -4.0885,
+        "matches": 14,
+        "points": 17,
+        "xpoints": 22.0487,
+        "goals": 27,
+        "xg": 27.7761,
+        "conceded": 30,
+        "xg_against": 24.9638,
+        "points_minus_xpoints": -5.0487,
         "table_rank": 11,
-        "xg_table_rank": 8
+        "xg_table_rank": 6
       },
       "form": {
-        "season_xg_diff": 0.1499,
-        "last_5_xg_diff": -0.904
+        "season_xg_diff": 0.2009,
+        "last_5_xg_diff": -0.2466
       },
       "history": [
         {
@@ -1595,6 +1661,12 @@
           "elo": 1494.3838,
           "attack_pct": 3.3928,
           "defence_pct": 1.4608
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1490.228,
+          "attack_pct": 3.3656,
+          "defence_pct": 3.9506
         }
       ]
     },
@@ -1602,28 +1674,28 @@
       "team": "Paderborn",
       "slug": "paderborn",
       "rating": {
-        "elo": 1396.7443,
-        "elo_rank": 16,
-        "attack_pct": -12.4319,
-        "defence_pct": -19.3459,
-        "attack_rank": 13,
+        "elo": 1392.1734,
+        "elo_rank": 17,
+        "attack_pct": -13.631,
+        "defence_pct": -19.0165,
+        "attack_rank": 14,
         "defence_rank": 17
       },
       "season": {
-        "matches": 13,
+        "matches": 14,
         "points": 13,
-        "xpoints": 13.5322,
-        "goals": 17,
-        "xg": 20.2565,
-        "conceded": 21,
-        "xg_against": 29.4112,
-        "points_minus_xpoints": -0.5322,
+        "xpoints": 14.2059,
+        "goals": 19,
+        "xg": 21.508,
+        "conceded": 24,
+        "xg_against": 31.9897,
+        "points_minus_xpoints": -1.2059,
         "table_rank": 15,
-        "xg_table_rank": 15
+        "xg_table_rank": 16
       },
       "form": {
-        "season_xg_diff": -0.7042,
-        "last_5_xg_diff": -0.3859
+        "season_xg_diff": -0.7487,
+        "last_5_xg_diff": -0.7561
       },
       "history": [
         {
@@ -1727,6 +1799,12 @@
           "elo": 1396.7443,
           "attack_pct": -12.4319,
           "defence_pct": -19.3459
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1392.1734,
+          "attack_pct": -13.631,
+          "defence_pct": -19.0165
         }
       ]
     },
@@ -1734,28 +1812,28 @@
       "team": "RB Leipzig",
       "slug": "rb-leipzig",
       "rating": {
-        "elo": 1604.3067,
+        "elo": 1621.0723,
         "elo_rank": 4,
-        "attack_pct": 37.4304,
-        "defence_pct": -1.6184,
+        "attack_pct": 45.7388,
+        "defence_pct": 1.0072,
         "attack_rank": 2,
         "defence_rank": 10
       },
       "season": {
-        "matches": 13,
-        "points": 22,
-        "xpoints": 22.9118,
-        "goals": 36,
-        "xg": 36.3907,
+        "matches": 14,
+        "points": 25,
+        "xpoints": 25.8099,
+        "goals": 38,
+        "xg": 41.3105,
         "conceded": 23,
-        "xg_against": 24.4851,
-        "points_minus_xpoints": -0.9118,
+        "xg_against": 25.1432,
+        "points_minus_xpoints": -0.8099,
         "table_rank": 5,
         "xg_table_rank": 3
       },
       "form": {
-        "season_xg_diff": 0.9158,
-        "last_5_xg_diff": 0.5095
+        "season_xg_diff": 1.1548,
+        "last_5_xg_diff": 1.3181
       },
       "history": [
         {
@@ -1859,6 +1937,12 @@
           "elo": 1604.3067,
           "attack_pct": 37.4304,
           "defence_pct": -1.6184
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1621.0723,
+          "attack_pct": 45.7388,
+          "defence_pct": 1.0072
         }
       ]
     },
@@ -1866,28 +1950,28 @@
       "team": "Schalke 04",
       "slug": "schalke-04",
       "rating": {
-        "elo": 1388.1151,
-        "elo_rank": 18,
-        "attack_pct": -22.2748,
-        "defence_pct": -29.3532,
+        "elo": 1396.3177,
+        "elo_rank": 16,
+        "attack_pct": -23.4884,
+        "defence_pct": -32.9428,
         "attack_rank": 16,
         "defence_rank": 18
       },
       "season": {
-        "matches": 13,
-        "points": 10,
-        "xpoints": 11.9574,
-        "goals": 9,
-        "xg": 18.2513,
-        "conceded": 21,
-        "xg_against": 32.6976,
-        "points_minus_xpoints": -1.9574,
-        "table_rank": 16,
+        "matches": 14,
+        "points": 13,
+        "xpoints": 12.7395,
+        "goals": 11,
+        "xg": 19.7511,
+        "conceded": 22,
+        "xg_against": 35.3518,
+        "points_minus_xpoints": 0.2605,
+        "table_rank": 15,
         "xg_table_rank": 17
       },
       "form": {
-        "season_xg_diff": -1.1112,
-        "last_5_xg_diff": -0.7969
+        "season_xg_diff": -1.1143,
+        "last_5_xg_diff": -1.1807
       },
       "history": [
         {
@@ -1991,6 +2075,12 @@
           "elo": 1388.1151,
           "attack_pct": -22.2748,
           "defence_pct": -29.3532
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1396.3177,
+          "attack_pct": -23.4884,
+          "defence_pct": -32.9428
         }
       ]
     },
@@ -1998,28 +2088,28 @@
       "team": "Stuttgart",
       "slug": "stuttgart",
       "rating": {
-        "elo": 1600.0981,
-        "elo_rank": 5,
-        "attack_pct": 16.8251,
-        "defence_pct": -9.5994,
+        "elo": 1592.3951,
+        "elo_rank": 6,
+        "attack_pct": 17.3121,
+        "defence_pct": -11.3374,
         "attack_rank": 4,
-        "defence_rank": 13
+        "defence_rank": 14
       },
       "season": {
-        "matches": 13,
+        "matches": 14,
         "points": 17,
-        "xpoints": 18.0615,
-        "goals": 21,
-        "xg": 29.2062,
-        "conceded": 23,
-        "xg_against": 30.6874,
-        "points_minus_xpoints": -1.0615,
-        "table_rank": 10,
+        "xpoints": 18.9646,
+        "goals": 22,
+        "xg": 30.7815,
+        "conceded": 25,
+        "xg_against": 33.1583,
+        "points_minus_xpoints": -1.9646,
+        "table_rank": 11,
         "xg_table_rank": 11
       },
       "form": {
-        "season_xg_diff": -0.1139,
-        "last_5_xg_diff": 0.2504
+        "season_xg_diff": -0.1698,
+        "last_5_xg_diff": 0.222
       },
       "history": [
         {
@@ -2123,6 +2213,12 @@
           "elo": 1600.0981,
           "attack_pct": 16.8251,
           "defence_pct": -9.5994
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1592.3951,
+          "attack_pct": 17.3121,
+          "defence_pct": -11.3374
         }
       ]
     },
@@ -2130,28 +2226,28 @@
       "team": "Union Berlin",
       "slug": "union-berlin",
       "rating": {
-        "elo": 1391.2343,
-        "elo_rank": 17,
-        "attack_pct": -32.1047,
-        "defence_pct": -15.4641,
+        "elo": 1375.1889,
+        "elo_rank": 18,
+        "attack_pct": -32.6934,
+        "defence_pct": -16.6991,
         "attack_rank": 18,
-        "defence_rank": 15
+        "defence_rank": 16
       },
       "season": {
-        "matches": 13,
+        "matches": 14,
         "points": 7,
-        "xpoints": 9.7326,
-        "goals": 11,
-        "xg": 14.0922,
-        "conceded": 32,
-        "xg_against": 34.4873,
-        "points_minus_xpoints": -2.7326,
+        "xpoints": 10.2561,
+        "goals": 12,
+        "xg": 15.0956,
+        "conceded": 37,
+        "xg_against": 37.1092,
+        "points_minus_xpoints": -3.2561,
         "table_rank": 17,
         "xg_table_rank": 18
       },
       "form": {
-        "season_xg_diff": -1.5689,
-        "last_5_xg_diff": -2.3676
+        "season_xg_diff": -1.5724,
+        "last_5_xg_diff": -2.2042
       },
       "history": [
         {
@@ -2255,6 +2351,12 @@
           "elo": 1391.2343,
           "attack_pct": -32.1047,
           "defence_pct": -15.4641
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1375.1889,
+          "attack_pct": -32.6934,
+          "defence_pct": -16.6991
         }
       ]
     },
@@ -2262,28 +2364,28 @@
       "team": "Werder Bremen",
       "slug": "werder-bremen",
       "rating": {
-        "elo": 1469.1556,
+        "elo": 1467.1357,
         "elo_rank": 11,
-        "attack_pct": -18.0522,
-        "defence_pct": 2.8992,
+        "attack_pct": -18.2577,
+        "defence_pct": 4.674,
         "attack_rank": 15,
         "defence_rank": 7
       },
       "season": {
-        "matches": 13,
+        "matches": 14,
         "points": 19,
-        "xpoints": 16.6914,
+        "xpoints": 17.3299,
         "goals": 25,
-        "xg": 21.3491,
-        "conceded": 23,
-        "xg_against": 23.7848,
-        "points_minus_xpoints": 2.3086,
-        "table_rank": 7,
-        "xg_table_rank": 12
+        "xg": 22.4178,
+        "conceded": 25,
+        "xg_against": 26.1813,
+        "points_minus_xpoints": 1.6701,
+        "table_rank": 9,
+        "xg_table_rank": 13
       },
       "form": {
-        "season_xg_diff": -0.1874,
-        "last_5_xg_diff": -0.7164
+        "season_xg_diff": -0.2688,
+        "last_5_xg_diff": -1.1326
       },
       "history": [
         {
@@ -2387,6 +2489,12 @@
           "elo": 1469.1556,
           "attack_pct": -18.0522,
           "defence_pct": 2.8992
+        },
+        {
+          "date": "2026-12-21",
+          "elo": 1467.1357,
+          "attack_pct": -18.2577,
+          "defence_pct": 4.674
         }
       ]
     }

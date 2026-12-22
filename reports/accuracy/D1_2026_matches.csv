@@ -116,3 +116,12 @@ matchday,match_date,home_team,away_team,home_goals,away_goals,kind,xg_part,p_hom
 13,2026-12-13,Mainz,Freiburg,1,4,reconstructed,football_data_scaled,0.4270,0.2599,0.3131,0.6258,0.6522,0.3753,0.2860,0.3387,0.4775,3.2274
 13,2026-12-13,Hoffenheim,Bayern Munich,3,1,reconstructed,football_data_scaled,0.2167,0.1960,0.5874,0.8000,0.7554,0.2865,0.2292,0.4843,0.7267,4.2790
 13,2026-12-13,Werder Bremen,Leverkusen,0,3,reconstructed,football_data_scaled,0.2481,0.2247,0.5271,0.7231,0.7085,0.2472,0.2337,0.5191,0.6829,3.7513
+14,2026-12-18,Bayern Munich,Werder Bremen,2,0,saved late,football_data_scaled,0.7521,0.1447,0.1032,0.8147,0.6810,0.7602,0.1357,0.1041,0.7941,4.3987
+14,2026-12-19,Augsburg,Paderborn,3,2,saved late,football_data_scaled,0.6257,0.1829,0.1914,0.8193,0.7591,0.6271,0.1993,0.1736,0.6791,4.4378
+14,2026-12-19,Elversberg,Hamburg,1,1,saved late,football_data_scaled,0.5317,0.2195,0.2487,0.7427,0.7233,0.5679,0.2252,0.2069,0.6266,3.8731
+14,2026-12-19,Leverkusen,Ein Frankfurt,4,1,saved late,football_data_scaled,0.6528,0.1791,0.1681,0.8040,0.7325,0.6710,0.1696,0.1595,0.7941,4.3108
+14,2026-12-19,Mainz,FC Koln,2,2,saved late,football_data_scaled,0.4359,0.2343,0.3298,0.7293,0.7305,0.4265,0.2543,0.3192,0.6177,3.7889
+14,2026-12-19,RB Leipzig,Dortmund,2,0,saved late,football_data_scaled,0.5114,0.2152,0.2734,0.7751,0.7549,0.5089,0.2173,0.2738,0.7588,4.0925
+14,2026-12-20,Freiburg,Stuttgart,2,1,saved late,football_data_scaled,0.4866,0.2368,0.2766,0.6974,0.6977,0.4534,0.2578,0.2888,0.5928,3.6010
+14,2026-12-20,Union Berlin,Hoffenheim,1,5,saved late,football_data_scaled,0.2049,0.2227,0.5724,0.6898,0.6656,0.2204,0.2173,0.5622,0.6888,3.5582
+14,2026-12-20,Schalke 04,M'gladbach,2,1,saved late,football_data_scaled,0.3589,0.2365,0.4046,0.7265,0.7306,0.3968,0.2649,0.3383,0.5855,3.7717

@@ -1,74 +1,75 @@
 {
-  "matches": 117,
+  "matches": 126,
   "kinds": {
-    "reconstructed": 117
+    "reconstructed": 117,
+    "saved late": 9
   },
   "benchmark": {
-    "market average": 117
+    "market average": 126
   },
   "markets": [
     {
       "market": "1x2",
       "rival": "bookmakers",
-      "model": 1.000889,
-      "rival_loss": 0.981549,
-      "model_better_by": -0.01934,
-      "low": -0.061955,
-      "high": 0.022626
+      "model": 0.985915,
+      "rival_loss": 0.966726,
+      "model_better_by": -0.01919,
+      "low": -0.058224,
+      "high": 0.019754
     },
     {
       "market": "1x2",
       "rival": "always the average",
-      "model": 1.000889,
-      "rival_loss": 1.050623,
-      "model_better_by": 0.049734,
-      "low": -0.011788,
-      "high": 0.113149
+      "model": 0.985915,
+      "rival_loss": 1.047501,
+      "model_better_by": 0.061585,
+      "low": -0.00022,
+      "high": 0.126608
     },
     {
       "market": "ou",
       "rival": "bookmakers",
-      "model": 0.629069,
-      "rival_loss": 0.603156,
-      "model_better_by": -0.025912,
-      "low": -0.076671,
-      "high": 0.024406
+      "model": 0.634292,
+      "rival_loss": 0.6118,
+      "model_better_by": -0.022492,
+      "low": -0.070562,
+      "high": 0.022068
     },
     {
       "market": "ou",
       "rival": "always the average",
-      "model": 0.629069,
-      "rival_loss": 0.620364,
-      "model_better_by": -0.008705,
-      "low": -0.080848,
-      "high": 0.060063
+      "model": 0.634292,
+      "rival_loss": 0.621856,
+      "model_better_by": -0.012436,
+      "low": -0.077065,
+      "high": 0.050749
     },
     {
       "market": "btts",
       "rival": "always the average",
-      "model": 0.667497,
-      "rival_loss": 0.666693,
-      "model_better_by": -0.000804,
-      "low": -0.04736,
-      "high": 0.046165
+      "model": 0.658346,
+      "rival_loss": 0.661927,
+      "model_better_by": 0.003581,
+      "low": -0.040422,
+      "high": 0.045975
     }
   ],
   "goals": {
     "all": {
-      "matches": 117,
-      "predicted_per_match": 3.793293,
-      "real_per_match": 3.495726,
-      "ratio": 1.085123,
-      "ratio_low": 0.999207,
-      "ratio_high": 1.18496
+      "matches": 126,
+      "predicted_per_match": 3.80673,
+      "real_per_match": 3.5,
+      "ratio": 1.087637,
+      "ratio_low": 1.011118,
+      "ratio_high": 1.185811
     },
     "football_data_scaled": {
-      "matches": 82,
-      "predicted_per_match": 3.790632,
-      "real_per_match": 3.365854,
-      "ratio": 1.126202,
-      "ratio_low": 1.00284,
-      "ratio_high": 1.2644
+      "matches": 91,
+      "predicted_per_match": 3.8095,
+      "real_per_match": 3.384615,
+      "ratio": 1.125534,
+      "ratio_low": 1.016525,
+      "ratio_high": 1.246822
     },
     "understat_archive": {
       "matches": 35,

@@ -4,8 +4,8 @@
   "notice": "Forecasts and analysis only. This is a learning project and gives no betting advice. Bookmaker odds are used only as an accuracy benchmark.",
   "league": "D1",
   "season": "2026/27",
-  "data_until": "2026-12-13",
-  "generated_on": "2026-12-21",
+  "data_until": "2026-12-20",
+  "generated_on": "2026-12-22",
   "files": {
     "forecasts": "forecasts.json",
     "teams": "teams.json",

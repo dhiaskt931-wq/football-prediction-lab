@@ -1,0 +1,787 @@
+[
+  {
+    "league": "D1",
+    "season": 2026,
+    "matchday": 15,
+    "planned_date": "2027-01-09",
+    "home_team": "Stuttgart",
+    "away_team": "Augsburg",
+    "home_xg": 2.5801,
+    "away_xg": 2.1574,
+    "p_home": 0.4752,
+    "p_draw": 0.1995,
+    "p_away": 0.3253,
+    "p_over_2_5": 0.8514,
+    "p_under_2_5": 0.1486,
+    "p_btts": 0.8242,
+    "likely_scores": [
+      [
+        "2-2",
+        0.0679
+      ],
+      [
+        "2-1",
+        0.0629
+      ],
+      [
+        "3-2",
+        0.0584
+      ]
+    ],
+    "score_grid": [
+      [
+        0.0156,
+        0.012,
+        0.0204,
+        0.0147,
+        0.0079,
+        0.0034
+      ],
+      [
+        0.0157,
+        0.0556,
+        0.0526,
+        0.0378,
+        0.0204,
+        0.0088
+      ],
+      [
+        0.0292,
+        0.0629,
+        0.0679,
+        0.0488,
+        0.0263,
+        0.0114
+      ],
+      [
+        0.0251,
+        0.0541,
+        0.0584,
+        0.042,
+        0.0226,
+        0.0098
+      ],
+      [
+        0.0162,
+        0.0349,
+        0.0376,
+        0.0271,
+        0.0146,
+        0.0063
+      ],
+      [
+        0.0083,
+        0.018,
+        0.0194,
+        0.014,
+        0.0075,
+        0.0033
+      ]
+    ],
+    "why": [
+      "Augsburg's defence has improved over the last 4 weeks (they allow about 11% less xG than 4 weeks ago)."
+    ],
+    "data_until": "2026-12-20",
+    "made_on": "2026-12-22",
+    "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
+  },
+  {
+    "league": "D1",
+    "season": 2026,
+    "matchday": 15,
+    "planned_date": "2027-01-09",
+    "home_team": "Hamburg",
+    "away_team": "Leverkusen",
+    "home_xg": 1.3491,
+    "away_xg": 2.3968,
+    "p_home": 0.1939,
+    "p_draw": 0.2105,
+    "p_away": 0.5956,
+    "p_over_2_5": 0.7222,
+    "p_under_2_5": 0.2778,
+    "p_btts": 0.6839,
+    "likely_scores": [
+      [
+        "1-2",
+        0.0915
+      ],
+      [
+        "1-1",
+        0.0871
+      ],
+      [
+        "1-3",
+        0.0731
+      ]
+    ],
+    "score_grid": [
+      [
+        0.0344,
+        0.0458,
+        0.0678,
+        0.0542,
+        0.0325,
+        0.0156
+      ],
+      [
+        0.0211,
+        0.0871,
+        0.0915,
+        0.0731,
+        0.0438,
+        0.021
+      ],
+      [
+        0.0215,
+        0.0515,
+        0.0617,
+        0.0493,
+        0.0295,
+        0.0142
+      ],
+      [
+        0.0097,
+        0.0232,
+        0.0278,
+        0.0222,
+        0.0133,
+        0.0064
+      ],
+      [
+        0.0033,
+        0.0078,
+        0.0094,
+        0.0075,
+        0.0045,
+        0.0021
+      ],
+      [
+        0.0009,
+        0.0021,
+        0.0025,
+        0.002,
+        0.0012,
+        0.0006
+      ]
+    ],
+    "why": [
+      "Hamburg have the 2nd weakest attack in the league: they create about 25% less xG than an average team.",
+      "Leverkusen have the 3rd best attack in the league: they create about 32% more xG than an average team.",
+      "Leverkusen have the 3rd best defence in the league: they allow about 15% less xG than an average team."
+    ],
+    "data_until": "2026-12-20",
+    "made_on": "2026-12-22",
+    "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
+  },
+  {
+    "league": "D1",
+    "season": 2026,
+    "matchday": 15,
+    "planned_date": "2027-01-09",
+    "home_team": "FC Koln",
+    "away_team": "Freiburg",
+    "home_xg": 1.6162,
+    "away_xg": 1.4523,
+    "p_home": 0.4007,
+    "p_draw": 0.2698,
+    "p_away": 0.3294,
+    "p_over_2_5": 0.592,
+    "p_under_2_5": 0.408,
+    "p_btts": 0.6292,
+    "likely_scores": [
+      [
+        "1-1",
+        0.1245
+      ],
+      [
+        "2-1",
+        0.0882
+      ],
+      [
+        "1-2",
+        0.0792
+      ]
+    ],
+    "score_grid": [
+      [
+        0.0619,
+        0.0521,
+        0.049,
+        0.0237,
+        0.0086,
+        0.0025
+      ],
+      [
+        0.0597,
+        0.1245,
+        0.0792,
+        0.0384,
+        0.0139,
+        0.004
+      ],
+      [
+        0.0607,
+        0.0882,
+        0.064,
+        0.031,
+        0.0113,
+        0.0033
+      ],
+      [
+        0.0327,
+        0.0475,
+        0.0345,
+        0.0167,
+        0.0061,
+        0.0018
+      ],
+      [
+        0.0132,
+        0.0192,
+        0.0139,
+        0.0067,
+        0.0025,
+        0.0007
+      ],
+      [
+        0.0043,
+        0.0062,
+        0.0045,
+        0.0022,
+        0.0008,
+        0.0002
+      ]
+    ],
+    "why": [
+      "Freiburg have the best defence in the league: they allow about 24% less xG than an average team."
+    ],
+    "data_until": "2026-12-20",
+    "made_on": "2026-12-22",
+    "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
+  },
+  {
+    "league": "D1",
+    "season": 2026,
+    "matchday": 15,
+    "planned_date": "2027-01-09",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Schalke 04",
+    "home_xg": 2.7904,
+    "away_xg": 1.2956,
+    "p_home": 0.6776,
+    "p_draw": 0.1775,
+    "p_away": 0.1449,
+    "p_over_2_5": 0.7742,
+    "p_under_2_5": 0.2258,
+    "p_btts": 0.6902,
+    "likely_scores": [
+      [
+        "2-1",
+        0.0848
+      ],
+      [
+        "3-1",
+        0.0788
+      ],
+      [
+        "1-1",
+        0.0693
+      ]
+    ],
+    "score_grid": [
+      [
+        0.0254,
+        0.0132,
+        0.0141,
+        0.0061,
+        0.002,
+        0.0005
+      ],
+      [
+        0.0383,
+        0.0693,
+        0.0394,
+        0.017,
+        0.0055,
+        0.0014
+      ],
+      [
+        0.0654,
+        0.0848,
+        0.0549,
+        0.0237,
+        0.0077,
+        0.002
+      ],
+      [
+        0.0609,
+        0.0788,
+        0.0511,
+        0.0221,
+        0.0071,
+        0.0019
+      ],
+      [
+        0.0425,
+        0.055,
+        0.0356,
+        0.0154,
+        0.005,
+        0.0013
+      ],
+      [
+        0.0237,
+        0.0307,
+        0.0199,
+        0.0086,
+        0.0028,
+        0.0007
+      ]
+    ],
+    "why": [
+      "Schalke 04 have the weakest defence in the league: they allow about 33% more xG than an average team.",
+      "Schalke 04 have the 3rd weakest attack in the league: they create about 23% less xG than an average team.",
+      "Schalke 04's defence has got worse over the last 4 weeks (they allow about 11% more xG than 4 weeks ago)."
+    ],
+    "data_until": "2026-12-20",
+    "made_on": "2026-12-22",
+    "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
+  },
+  {
+    "league": "D1",
+    "season": 2026,
+    "matchday": 15,
+    "planned_date": "2027-01-09",
+    "home_team": "Hoffenheim",
+    "away_team": "Elversberg",
+    "home_xg": 2.6859,
+    "away_xg": 1.7006,
+    "p_home": 0.5796,
+    "p_draw": 0.1945,
+    "p_away": 0.2258,
+    "p_over_2_5": 0.8132,
+    "p_under_2_5": 0.1868,
+    "p_btts": 0.7697,
+    "likely_scores": [
+      [
+        "2-1",
+        0.0763
+      ],
+      [
+        "3-1",
+        0.0683
+      ],
+      [
+        "2-2",
+        0.0649
+      ]
+    ],
+    "score_grid": [
+      [
+        0.0205,
+        0.0131,
+        0.018,
+        0.0102,
+        0.0043,
+        0.0015
+      ],
+      [
+        0.0254,
+        0.0649,
+        0.0483,
+        0.0274,
+        0.0116,
+        0.004
+      ],
+      [
+        0.0449,
+        0.0763,
+        0.0649,
+        0.0368,
+        0.0156,
+        0.0053
+      ],
+      [
+        0.0402,
+        0.0683,
+        0.0581,
+        0.0329,
+        0.014,
+        0.0048
+      ],
+      [
+        0.027,
+        0.0459,
+        0.039,
+        0.0221,
+        0.0094,
+        0.0032
+      ],
+      [
+        0.0145,
+        0.0247,
+        0.021,
+        0.0119,
+        0.0051,
+        0.0017
+      ]
+    ],
+    "why": [
+      "Elversberg's attack has improved over the last 4 weeks (they create about 26% more xG than 4 weeks ago)."
+    ],
+    "data_until": "2026-12-20",
+    "made_on": "2026-12-22",
+    "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
+  },
+  {
+    "league": "D1",
+    "season": 2026,
+    "matchday": 15,
+    "planned_date": "2027-01-09",
+    "home_team": "M'gladbach",
+    "away_team": "Bayern Munich",
+    "home_xg": 1.5923,
+    "away_xg": 2.9193,
+    "p_home": 0.1814,
+    "p_draw": 0.1772,
+    "p_away": 0.6414,
+    "p_over_2_5": 0.8277,
+    "p_under_2_5": 0.1723,
+    "p_btts": 0.7608,
+    "likely_scores": [
+      [
+        "1-2",
+        0.0745
+      ],
+      [
+        "1-3",
+        0.0725
+      ],
+      [
+        "2-2",
+        0.0593
+      ]
+    ],
+    "score_grid": [
+      [
+        0.0182,
+        0.0249,
+        0.0468,
+        0.0455,
+        0.0332,
+        0.0194
+      ],
+      [
+        0.0103,
+        0.0582,
+        0.0745,
+        0.0725,
+        0.0529,
+        0.0309
+      ],
+      [
+        0.0139,
+        0.0406,
+        0.0593,
+        0.0577,
+        0.0421,
+        0.0246
+      ],
+      [
+        0.0074,
+        0.0216,
+        0.0315,
+        0.0306,
+        0.0224,
+        0.0131
+      ],
+      [
+        0.0029,
+        0.0086,
+        0.0125,
+        0.0122,
+        0.0089,
+        0.0052
+      ],
+      [
+        0.0009,
+        0.0027,
+        0.004,
+        0.0039,
+        0.0028,
+        0.0017
+      ]
+    ],
+    "why": [
+      "Bayern Munich have the best attack in the league: they create about 53% more xG than an average team.",
+      "Bayern Munich have the 2nd best defence in the league: they allow about 15% less xG than an average team.",
+      "Bayern Munich's attack has got worse over the last 4 weeks (they create about 14% less xG than 4 weeks ago)."
+    ],
+    "data_until": "2026-12-20",
+    "made_on": "2026-12-22",
+    "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
+  },
+  {
+    "league": "D1",
+    "season": 2026,
+    "matchday": 15,
+    "planned_date": "2027-01-09",
+    "home_team": "Dortmund",
+    "away_team": "Mainz",
+    "home_xg": 1.9399,
+    "away_xg": 1.5899,
+    "p_home": 0.4492,
+    "p_draw": 0.244,
+    "p_away": 0.3068,
+    "p_over_2_5": 0.6846,
+    "p_under_2_5": 0.3154,
+    "p_btts": 0.6944,
+    "likely_scores": [
+      [
+        "1-1",
+        0.1032
+      ],
+      [
+        "2-1",
+        0.0877
+      ],
+      [
+        "1-2",
+        0.0719
+      ]
+    ],
+    "score_grid": [
+      [
+        0.0421,
+        0.0338,
+        0.037,
+        0.0196,
+        0.0078,
+        0.0025
+      ],
+      [
+        0.0441,
+        0.1032,
+        0.0719,
+        0.0381,
+        0.0151,
+        0.0048
+      ],
+      [
+        0.0551,
+        0.0877,
+        0.0697,
+        0.0369,
+        0.0147,
+        0.0047
+      ],
+      [
+        0.0357,
+        0.0567,
+        0.0451,
+        0.0239,
+        0.0095,
+        0.003
+      ],
+      [
+        0.0173,
+        0.0275,
+        0.0219,
+        0.0116,
+        0.0046,
+        0.0015
+      ],
+      [
+        0.0067,
+        0.0107,
+        0.0085,
+        0.0045,
+        0.0018,
+        0.0006
+      ]
+    ],
+    "why": [
+      "Dortmund's defence has got worse over the last 4 weeks (they allow about 14% more xG than 4 weeks ago).",
+      "Dortmund's attack has got worse over the last 4 weeks (they create about 10% less xG than 4 weeks ago).",
+      "Mainz's defence has improved over the last 4 weeks (they allow about 10% less xG than 4 weeks ago)."
+    ],
+    "data_until": "2026-12-20",
+    "made_on": "2026-12-22",
+    "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
+  },
+  {
+    "league": "D1",
+    "season": 2026,
+    "matchday": 15,
+    "planned_date": "2027-01-09",
+    "home_team": "Werder Bremen",
+    "away_team": "Union Berlin",
+    "home_xg": 2.0264,
+    "away_xg": 1.1163,
+    "p_home": 0.5702,
+    "p_draw": 0.2396,
+    "p_away": 0.1902,
+    "p_over_2_5": 0.608,
+    "p_under_2_5": 0.392,
+    "p_btts": 0.5977,
+    "likely_scores": [
+      [
+        "1-1",
+        0.1114
+      ],
+      [
+        "2-1",
+        0.0989
+      ],
+      [
+        "2-0",
+        0.0886
+      ]
+    ],
+    "score_grid": [
+      [
+        0.0569,
+        0.0344,
+        0.0269,
+        0.01,
+        0.0028,
+        0.0006
+      ],
+      [
+        0.0737,
+        0.1114,
+        0.0545,
+        0.0203,
+        0.0057,
+        0.0013
+      ],
+      [
+        0.0886,
+        0.0989,
+        0.0552,
+        0.0205,
+        0.0057,
+        0.0013
+      ],
+      [
+        0.0599,
+        0.0668,
+        0.0373,
+        0.0139,
+        0.0039,
+        0.0009
+      ],
+      [
+        0.0303,
+        0.0339,
+        0.0189,
+        0.007,
+        0.002,
+        0.0004
+      ],
+      [
+        0.0123,
+        0.0137,
+        0.0077,
+        0.0028,
+        0.0008,
+        0.0002
+      ]
+    ],
+    "why": [
+      "Union Berlin have the weakest attack in the league: they create about 32% less xG than an average team.",
+      "Union Berlin have the 3rd weakest defence in the league: they allow about 17% more xG than an average team."
+    ],
+    "data_until": "2026-12-20",
+    "made_on": "2026-12-22",
+    "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
+  },
+  {
+    "league": "D1",
+    "season": 2026,
+    "matchday": 15,
+    "planned_date": "2027-01-09",
+    "home_team": "Paderborn",
+    "away_team": "RB Leipzig",
+    "home_xg": 1.8122,
+    "away_xg": 2.9988,
+    "p_home": 0.2097,
+    "p_draw": 0.1767,
+    "p_away": 0.6136,
+    "p_over_2_5": 0.8585,
+    "p_under_2_5": 0.1415,
+    "p_btts": 0.8012,
+    "likely_scores": [
+      [
+        "1-2",
+        0.0663
+      ],
+      [
+        "1-3",
+        0.0663
+      ],
+      [
+        "2-2",
+        0.0601
+      ]
+    ],
+    "score_grid": [
+      [
+        0.0144,
+        0.0182,
+        0.0366,
+        0.0366,
+        0.0274,
+        0.0165
+      ],
+      [
+        0.0085,
+        0.0505,
+        0.0663,
+        0.0663,
+        0.0497,
+        0.0298
+      ],
+      [
+        0.0134,
+        0.0401,
+        0.0601,
+        0.0601,
+        0.045,
+        0.027
+      ],
+      [
+        0.0081,
+        0.0242,
+        0.0363,
+        0.0363,
+        0.0272,
+        0.0163
+      ],
+      [
+        0.0037,
+        0.011,
+        0.0164,
+        0.0164,
+        0.0123,
+        0.0074
+      ],
+      [
+        0.0013,
+        0.004,
+        0.006,
+        0.006,
+        0.0045,
+        0.0027
+      ]
+    ],
+    "why": [
+      "RB Leipzig have the 2nd best attack in the league: they create about 45% more xG than an average team.",
+      "Paderborn's attack has improved over the last 4 weeks (they create about 23% more xG than 4 weeks ago).",
+      "Paderborn have the 2nd weakest defence in the league: they allow about 19% more xG than an average team."
+    ],
+    "data_until": "2026-12-20",
+    "made_on": "2026-12-22",
+    "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
+  }
+]
