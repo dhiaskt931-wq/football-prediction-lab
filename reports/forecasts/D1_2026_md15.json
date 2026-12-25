@@ -82,7 +82,7 @@
       "Augsburg's defence has improved over the last 4 weeks (they allow about 11% less xG than 4 weeks ago)."
     ],
     "data_until": "2026-12-20",
-    "made_on": "2026-12-24",
+    "made_on": "2026-12-25",
     "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
   },
   {
@@ -170,7 +170,7 @@
       "Leverkusen have the 3rd best defence in the league: they allow about 15% less xG than an average team."
     ],
     "data_until": "2026-12-20",
-    "made_on": "2026-12-24",
+    "made_on": "2026-12-25",
     "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
   },
   {
@@ -256,7 +256,7 @@
       "Freiburg have the best defence in the league: they allow about 24% less xG than an average team."
     ],
     "data_until": "2026-12-20",
-    "made_on": "2026-12-24",
+    "made_on": "2026-12-25",
     "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
   },
   {
@@ -344,7 +344,7 @@
       "Schalke 04's defence has got worse over the last 4 weeks (they allow about 11% more xG than 4 weeks ago)."
     ],
     "data_until": "2026-12-20",
-    "made_on": "2026-12-24",
+    "made_on": "2026-12-25",
     "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
   },
   {
@@ -430,7 +430,7 @@
       "Elversberg's attack has improved over the last 4 weeks (they create about 26% more xG than 4 weeks ago)."
     ],
     "data_until": "2026-12-20",
-    "made_on": "2026-12-24",
+    "made_on": "2026-12-25",
     "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
   },
   {
@@ -518,7 +518,7 @@
       "Bayern Munich's attack has got worse over the last 4 weeks (they create about 14% less xG than 4 weeks ago)."
     ],
     "data_until": "2026-12-20",
-    "made_on": "2026-12-24",
+    "made_on": "2026-12-25",
     "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
   },
   {
@@ -606,7 +606,7 @@
       "Mainz's defence has improved over the last 4 weeks (they allow about 10% less xG than 4 weeks ago)."
     ],
     "data_until": "2026-12-20",
-    "made_on": "2026-12-24",
+    "made_on": "2026-12-25",
     "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
   },
   {
@@ -693,7 +693,7 @@
       "Union Berlin have the 3rd weakest defence in the league: they allow about 17% more xG than an average team."
     ],
     "data_until": "2026-12-20",
-    "made_on": "2026-12-24",
+    "made_on": "2026-12-25",
     "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
   },
   {
@@ -781,7 +781,7 @@
       "Paderborn have the 2nd weakest defence in the league: they allow about 19% more xG than an average team."
     ],
     "data_until": "2026-12-20",
-    "made_on": "2026-12-24",
+    "made_on": "2026-12-25",
     "xg_sources": "understat_archive + football_data_scaled (football-data x 1.102)"
   }
 ]

@@ -5,7 +5,7 @@
   "league": "D1",
   "season": "2026/27",
   "data_until": "2026-12-20",
-  "generated_on": "2026-12-24",
+  "generated_on": "2026-12-25",
   "explain": {
     "elo": "Elo from results only (start 1500); a win against a strong team gains more",
     "attack_pct": "% more xG created than the league average (negative = less)",
